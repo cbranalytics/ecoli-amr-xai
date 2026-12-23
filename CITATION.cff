@@ -4,7 +4,7 @@ title: "Leakage-aware explainable machine-learning prediction of antimicrobial r
 version: 1.0.0
 date-released: 2026-12-10
 license: MIT
-# After Zenodo publishes the record, add:  doi: 10.5281/zenodo.XXXXXXX
+doi: 10.5281/zenodo.25558051
 # and:  repository-code: "https://github.com/<user>/<repo>"
 authors:
   - given-names: Arif

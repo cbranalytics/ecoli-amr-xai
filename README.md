@@ -6,10 +6,9 @@ Code for the study:
 > machine-learning prediction of antimicrobial resistance in *Escherichia coli***
 > Arif Ullah, Muhammad Imran, Javed Muhammad, Waqas Ahmad. *Manuscript under review.*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
-<!-- Replace XXXXXXX with the Zenodo DOI after the record is published. -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25558051.svg)](https://doi.org/10.5281/zenodo.25558051)
 
-The data and trained models are archived on Zenodo: **https://doi.org/10.5281/zenodo.XXXXXXX**
+The data and trained models are archived on Zenodo: **https://doi.org/10.5281/zenodo.25558051**
 
 ## What this repository does
 
