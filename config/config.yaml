@@ -1,0 +1,17 @@
+random_seed: 42
+n_jobs: 6
+organism_taxgroup: "Escherichia_coli_Shigella"
+min_isolates_per_drug: 1500
+min_minority_class_count: 250
+target_drugs_priority:
+  - "ciprofloxacin"
+  - "ceftriaxone"
+  - "cefotaxime"
+  - "gentamicin"
+  - "trimethoprim-sulfamethoxazole"
+  - "ampicillin"
+  - "meropenem"
+intermediate_policy: "exclude_primary_sensitivity_secondary"
+temporal_cutoff_year: 2023
+cv_folds: 5
+bootstrap_iterations: 1000

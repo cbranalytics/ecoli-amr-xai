@@ -1,0 +1,16 @@
+antibiotic,tier,n_isolates,n_features,n_acquired_gene,n_point_mutation,n_derived,n_features_count_ge5,n_singleton_features,density,median_features_per_isolate,isolates_with_zero_features
+ciprofloxacin,tier1_acquired_only,7912,231,231,0,0,127,56,0.01529,2.0,2663
+ciprofloxacin,tier2_acquired_plus_point,7912,726,231,495,0,237,313,0.00718,3.0,1294
+ciprofloxacin,tier3_full_engineered,7912,748,231,495,22,259,313,0.01399,9.0,1294
+ceftriaxone,tier1_acquired_only,7028,204,204,0,0,112,51,0.01623,2.0,2473
+ceftriaxone,tier2_acquired_plus_point,7028,649,204,445,0,217,283,0.00764,3.0,1217
+ceftriaxone,tier3_full_engineered,7028,671,204,445,22,239,283,0.01491,8.0,1217
+gentamicin,tier1_acquired_only,7590,230,230,0,0,130,54,0.01557,2.0,2517
+gentamicin,tier2_acquired_plus_point,7590,707,230,477,0,238,300,0.0074,4.0,1236
+gentamicin,tier3_full_engineered,7590,729,230,477,22,260,300,0.01443,9.0,1236
+trimethoprim-sulfamethoxazole,tier1_acquired_only,7357,212,212,0,0,112,52,0.01566,2.0,2591
+trimethoprim-sulfamethoxazole,tier2_acquired_plus_point,7357,675,212,463,0,218,293,0.00742,3.0,1251
+trimethoprim-sulfamethoxazole,tier3_full_engineered,7357,697,212,463,22,240,293,0.01448,8.0,1251
+ampicillin,tier1_acquired_only,7992,225,225,0,0,129,48,0.01577,2.0,2640
+ampicillin,tier2_acquired_plus_point,7992,719,225,494,0,238,306,0.00726,4.0,1265
+ampicillin,tier3_full_engineered,7992,741,225,494,22,260,306,0.0142,9.0,1265

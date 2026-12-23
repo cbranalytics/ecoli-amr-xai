@@ -1,0 +1,21 @@
+antibiotic,model_name,dataset,split_type,feature_tier,n,n_I_added,CA_pct,VME_pct,ME_pct,I_isolates_called_R_pct
+ciprofloxacin,random_forest,primary (I excluded),B_snp_cluster_cv,tier2,7912,0,96.62537917087968,5.19653564290473,2.9480580252690687,47.16981132075472
+ciprofloxacin,random_forest,sensitivity (I -> R),B_snp_cluster_cv,tier2,8071,159,95.65109651839921,9.759036144578314,2.9480580252690687,47.16981132075472
+ciprofloxacin,rule_based,primary (I excluded),B_snp_cluster_cv,tier2,7912,0,88.94084934277048,2.3984010659560293,13.086881921697083,96.85534591194968
+ciprofloxacin,rule_based,sensitivity (I -> R),B_snp_cluster_cv,tier2,8071,159,89.09676619997522,2.4698795180722892,13.086881921697083,96.85534591194968
+ceftriaxone,xgboost,primary (I excluded),B_snp_cluster_cv,tier2,7028,0,98.13602731929426,3.8860103626943006,1.2946754194018963,50.0
+ceftriaxone,xgboost,sensitivity (I -> R),B_snp_cluster_cv,tier2,7038,10,98.06763285024155,4.1827541827541825,1.2946754194018963,50.0
+ceftriaxone,rule_based,primary (I excluded),B_snp_cluster_cv,tier2,7028,0,97.46727376209448,2.266839378238342,2.6075857038657912,90.0
+ceftriaxone,rule_based,sensitivity (I -> R),B_snp_cluster_cv,tier2,7038,10,97.45666382495027,2.3166023166023164,2.6075857038657912,90.0
+gentamicin,random_forest,primary (I excluded),B_snp_cluster_cv,tier2,7590,0,96.6403162055336,5.179282868525896,2.999210734017364,81.55339805825243
+gentamicin,random_forest,sensitivity (I -> R),B_snp_cluster_cv,tier2,7693,103,96.4383205511504,6.185567010309279,2.999210734017364,81.55339805825243
+gentamicin,rule_based,primary (I excluded),B_snp_cluster_cv,tier2,7590,0,98.57707509881423,6.135458167330677,0.489344909234412,78.64077669902912
+gentamicin,rule_based,sensitivity (I -> R),B_snp_cluster_cv,tier2,7693,103,98.31015208631223,7.2901325478645065,0.489344909234412,78.64077669902912
+trimethoprim-sulfamethoxazole,xgboost,primary (I excluded),B_snp_cluster_cv,tier2,7357,0,97.37664809025418,5.3097345132743365,1.953125,100.0
+trimethoprim-sulfamethoxazole,xgboost,sensitivity (I -> R),B_snp_cluster_cv,tier2,7358,1,97.37700462082087,5.3061224489795915,1.953125,100.0
+trimethoprim-sulfamethoxazole,rule_based,primary (I excluded),B_snp_cluster_cv,tier2,7357,0,97.8116079923882,7.488087134104833,0.8661684782608695,0.0
+trimethoprim-sulfamethoxazole,rule_based,sensitivity (I -> R),B_snp_cluster_cv,tier2,7358,1,97.7983147594455,7.551020408163265,0.8661684782608695,0.0
+ampicillin,xgboost,primary (I excluded),B_snp_cluster_cv,tier2,7992,0,97.17217217217217,3.918007265179035,1.8124697921701305,29.411764705882355
+ampicillin,xgboost,sensitivity (I -> R),B_snp_cluster_cv,tier2,8009,17,97.02834311399675,4.2107982433479725,1.8124697921701305,29.411764705882355
+ampicillin,rule_based,primary (I excluded),B_snp_cluster_cv,tier2,7992,0,96.02102102102103,6.408925791385573,1.7158047365877236,41.17647058823529
+ampicillin,rule_based,sensitivity (I -> R),B_snp_cluster_cv,tier2,8009,17,95.90460731676863,6.639111340738827,1.7158047365877236,41.17647058823529

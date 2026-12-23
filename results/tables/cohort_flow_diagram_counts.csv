@@ -1,0 +1,43 @@
+step,description,antibiotic,n_removed,n_remaining
+S0,Isolates (targets) in release,ALL,0,598007
+S1,With non-null AST_phenotypes,ALL,586900,11107
+S2,Target-level AST call for drug (ND excluded),ciprofloxacin,2749,8358
+S3,Removed: missing assembly accession,ciprofloxacin,210,8148
+S4,Removed: missing AMR_genotypes,ciprofloxacin,0,8148
+S5a,Removed: discordant calls within BioSample (1 BioSamples),ciprofloxacin,2,8146
+S5b,Removed: duplicate targets of same BioSample (concordant),ciprofloxacin,0,8146
+S6,Removed: Shigella spp.,ciprofloxacin,58,8088
+S7,Removed: non-R/S phenotypes (I=159 -> sensitivity set; other={'NS': 17}),ciprofloxacin,176,7912
+FINAL,"Primary cohort (R=1501, S=6411)",ciprofloxacin,0,7912
+S2,Target-level AST call for drug (ND excluded),ceftriaxone,3795,7312
+S3,Removed: missing assembly accession,ceftriaxone,203,7109
+S4,Removed: missing AMR_genotypes,ceftriaxone,0,7109
+S5a,Removed: discordant calls within BioSample (0 BioSamples),ceftriaxone,0,7109
+S5b,Removed: duplicate targets of same BioSample (concordant),ceftriaxone,0,7109
+S6,Removed: Shigella spp.,ceftriaxone,71,7038
+S7,Removed: non-R/S phenotypes (I=10 -> sensitivity set; other={}),ceftriaxone,10,7028
+FINAL,"Primary cohort (R=1544, S=5484)",ceftriaxone,0,7028
+S2,Target-level AST call for drug (ND excluded),gentamicin,3147,7960
+S3,Removed: missing assembly accession,gentamicin,209,7751
+S4,Removed: missing AMR_genotypes,gentamicin,0,7751
+S5a,Removed: discordant calls within BioSample (0 BioSamples),gentamicin,0,7751
+S5b,Removed: duplicate targets of same BioSample (concordant),gentamicin,0,7751
+S6,Removed: Shigella spp.,gentamicin,58,7693
+S7,Removed: non-R/S phenotypes (I=103 -> sensitivity set; other={}),gentamicin,103,7590
+FINAL,"Primary cohort (R=1255, S=6335)",gentamicin,0,7590
+S2,Target-level AST call for drug (ND excluded),trimethoprim-sulfamethoxazole,3510,7597
+S3,Removed: missing assembly accession,trimethoprim-sulfamethoxazole,210,7387
+S4,Removed: missing AMR_genotypes,trimethoprim-sulfamethoxazole,0,7387
+S5a,Removed: discordant calls within BioSample (0 BioSamples),trimethoprim-sulfamethoxazole,0,7387
+S5b,Removed: duplicate targets of same BioSample (concordant),trimethoprim-sulfamethoxazole,0,7387
+S6,Removed: Shigella spp.,trimethoprim-sulfamethoxazole,29,7358
+S7,Removed: non-R/S phenotypes (I=1 -> sensitivity set; other={}),trimethoprim-sulfamethoxazole,1,7357
+FINAL,"Primary cohort (R=1469, S=5888)",trimethoprim-sulfamethoxazole,0,7357
+S2,Target-level AST call for drug (ND excluded),ampicillin,2827,8280
+S3,Removed: missing assembly accession,ampicillin,203,8077
+S4,Removed: missing AMR_genotypes,ampicillin,0,8077
+S5a,Removed: discordant calls within BioSample (1 BioSamples),ampicillin,2,8075
+S5b,Removed: duplicate targets of same BioSample (concordant),ampicillin,0,8075
+S6,Removed: Shigella spp.,ampicillin,66,8009
+S7,Removed: non-R/S phenotypes (I=17 -> sensitivity set; other={}),ampicillin,17,7992
+FINAL,"Primary cohort (R=3854, S=4138)",ampicillin,0,7992

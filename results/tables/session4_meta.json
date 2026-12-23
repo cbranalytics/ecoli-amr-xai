@@ -1,0 +1,122 @@
+{
+ "trimethoprim-sulfamethoxazole": {
+  "top_tree_model": "xgboost",
+  "top_tree_scores": {
+   "xgboost": 0.956458016070634,
+   "lightgbm": 0.9555702738615572,
+   "random_forest": 0.9526526456480698
+  },
+  "saved_models": {
+   "tier2/B_snp_cluster_cv/fold0": "models/trimethoprim-sulfamethoxazole__xgboost__tier2__B_snp_cluster_cv__fold0.joblib",
+   "tier2/B_snp_cluster_cv/fold1": "models/trimethoprim-sulfamethoxazole__xgboost__tier2__B_snp_cluster_cv__fold1.joblib",
+   "tier2/B_snp_cluster_cv/fold2": "models/trimethoprim-sulfamethoxazole__xgboost__tier2__B_snp_cluster_cv__fold2.joblib",
+   "tier2/B_snp_cluster_cv/fold3": "models/trimethoprim-sulfamethoxazole__xgboost__tier2__B_snp_cluster_cv__fold3.joblib",
+   "tier2/B_snp_cluster_cv/fold4": "models/trimethoprim-sulfamethoxazole__xgboost__tier2__B_snp_cluster_cv__fold4.joblib",
+   "tier2/C_temporal/fold0": "models/trimethoprim-sulfamethoxazole__xgboost__tier2__C_temporal__fold0.joblib",
+   "tier2/D_geographic/fold0": "models/trimethoprim-sulfamethoxazole__xgboost__tier2__D_geographic__fold0.joblib",
+   "tier3/B_snp_cluster_cv/fold0": "models/trimethoprim-sulfamethoxazole__xgboost__tier3__B_snp_cluster_cv__fold0.joblib",
+   "tier3/B_snp_cluster_cv/fold1": "models/trimethoprim-sulfamethoxazole__xgboost__tier3__B_snp_cluster_cv__fold1.joblib",
+   "tier3/B_snp_cluster_cv/fold2": "models/trimethoprim-sulfamethoxazole__xgboost__tier3__B_snp_cluster_cv__fold2.joblib",
+   "tier3/B_snp_cluster_cv/fold3": "models/trimethoprim-sulfamethoxazole__xgboost__tier3__B_snp_cluster_cv__fold3.joblib",
+   "tier3/B_snp_cluster_cv/fold4": "models/trimethoprim-sulfamethoxazole__xgboost__tier3__B_snp_cluster_cv__fold4.joblib",
+   "tier3/C_temporal/fold0": "models/trimethoprim-sulfamethoxazole__xgboost__tier3__C_temporal__fold0.joblib",
+   "tier3/D_geographic/fold0": "models/trimethoprim-sulfamethoxazole__xgboost__tier3__D_geographic__fold0.joblib"
+  }
+ },
+ "ciprofloxacin": {
+  "top_tree_model": "random_forest",
+  "top_tree_scores": {
+   "random_forest": 0.9649316485855809,
+   "xgboost": 0.9634478670839379,
+   "lightgbm": 0.9607917490087466
+  },
+  "saved_models": {
+   "tier2/B_snp_cluster_cv/fold0": "models/ciprofloxacin__random_forest__tier2__B_snp_cluster_cv__fold0.joblib",
+   "tier2/B_snp_cluster_cv/fold1": "models/ciprofloxacin__random_forest__tier2__B_snp_cluster_cv__fold1.joblib",
+   "tier2/B_snp_cluster_cv/fold2": "models/ciprofloxacin__random_forest__tier2__B_snp_cluster_cv__fold2.joblib",
+   "tier2/B_snp_cluster_cv/fold3": "models/ciprofloxacin__random_forest__tier2__B_snp_cluster_cv__fold3.joblib",
+   "tier2/B_snp_cluster_cv/fold4": "models/ciprofloxacin__random_forest__tier2__B_snp_cluster_cv__fold4.joblib",
+   "tier2/C_temporal/fold0": "models/ciprofloxacin__random_forest__tier2__C_temporal__fold0.joblib",
+   "tier2/D_geographic/fold0": "models/ciprofloxacin__random_forest__tier2__D_geographic__fold0.joblib",
+   "tier3/B_snp_cluster_cv/fold0": "models/ciprofloxacin__random_forest__tier3__B_snp_cluster_cv__fold0.joblib",
+   "tier3/B_snp_cluster_cv/fold1": "models/ciprofloxacin__random_forest__tier3__B_snp_cluster_cv__fold1.joblib",
+   "tier3/B_snp_cluster_cv/fold2": "models/ciprofloxacin__random_forest__tier3__B_snp_cluster_cv__fold2.joblib",
+   "tier3/B_snp_cluster_cv/fold3": "models/ciprofloxacin__random_forest__tier3__B_snp_cluster_cv__fold3.joblib",
+   "tier3/B_snp_cluster_cv/fold4": "models/ciprofloxacin__random_forest__tier3__B_snp_cluster_cv__fold4.joblib",
+   "tier3/C_temporal/fold0": "models/ciprofloxacin__random_forest__tier3__C_temporal__fold0.joblib",
+   "tier3/D_geographic/fold0": "models/ciprofloxacin__random_forest__tier3__D_geographic__fold0.joblib"
+  }
+ },
+ "ampicillin": {
+  "top_tree_model": "xgboost",
+  "top_tree_scores": {
+   "xgboost": 0.9854948440743667,
+   "lightgbm": 0.9847889626074207,
+   "random_forest": 0.9808043589136262
+  },
+  "saved_models": {
+   "tier2/B_snp_cluster_cv/fold0": "models/ampicillin__xgboost__tier2__B_snp_cluster_cv__fold0.joblib",
+   "tier2/B_snp_cluster_cv/fold1": "models/ampicillin__xgboost__tier2__B_snp_cluster_cv__fold1.joblib",
+   "tier2/B_snp_cluster_cv/fold2": "models/ampicillin__xgboost__tier2__B_snp_cluster_cv__fold2.joblib",
+   "tier2/B_snp_cluster_cv/fold3": "models/ampicillin__xgboost__tier2__B_snp_cluster_cv__fold3.joblib",
+   "tier2/B_snp_cluster_cv/fold4": "models/ampicillin__xgboost__tier2__B_snp_cluster_cv__fold4.joblib",
+   "tier2/C_temporal/fold0": "models/ampicillin__xgboost__tier2__C_temporal__fold0.joblib",
+   "tier2/D_geographic/fold0": "models/ampicillin__xgboost__tier2__D_geographic__fold0.joblib",
+   "tier3/B_snp_cluster_cv/fold0": "models/ampicillin__xgboost__tier3__B_snp_cluster_cv__fold0.joblib",
+   "tier3/B_snp_cluster_cv/fold1": "models/ampicillin__xgboost__tier3__B_snp_cluster_cv__fold1.joblib",
+   "tier3/B_snp_cluster_cv/fold2": "models/ampicillin__xgboost__tier3__B_snp_cluster_cv__fold2.joblib",
+   "tier3/B_snp_cluster_cv/fold3": "models/ampicillin__xgboost__tier3__B_snp_cluster_cv__fold3.joblib",
+   "tier3/B_snp_cluster_cv/fold4": "models/ampicillin__xgboost__tier3__B_snp_cluster_cv__fold4.joblib",
+   "tier3/C_temporal/fold0": "models/ampicillin__xgboost__tier3__C_temporal__fold0.joblib",
+   "tier3/D_geographic/fold0": "models/ampicillin__xgboost__tier3__D_geographic__fold0.joblib"
+  }
+ },
+ "gentamicin": {
+  "top_tree_model": "random_forest",
+  "top_tree_scores": {
+   "random_forest": 0.9560673815770624,
+   "xgboost": 0.9520190168807593,
+   "lightgbm": 0.9482471953787094
+  },
+  "saved_models": {
+   "tier2/B_snp_cluster_cv/fold0": "models/gentamicin__random_forest__tier2__B_snp_cluster_cv__fold0.joblib",
+   "tier2/B_snp_cluster_cv/fold1": "models/gentamicin__random_forest__tier2__B_snp_cluster_cv__fold1.joblib",
+   "tier2/B_snp_cluster_cv/fold2": "models/gentamicin__random_forest__tier2__B_snp_cluster_cv__fold2.joblib",
+   "tier2/B_snp_cluster_cv/fold3": "models/gentamicin__random_forest__tier2__B_snp_cluster_cv__fold3.joblib",
+   "tier2/B_snp_cluster_cv/fold4": "models/gentamicin__random_forest__tier2__B_snp_cluster_cv__fold4.joblib",
+   "tier2/C_temporal/fold0": "models/gentamicin__random_forest__tier2__C_temporal__fold0.joblib",
+   "tier2/D_geographic/fold0": "models/gentamicin__random_forest__tier2__D_geographic__fold0.joblib",
+   "tier3/B_snp_cluster_cv/fold0": "models/gentamicin__random_forest__tier3__B_snp_cluster_cv__fold0.joblib",
+   "tier3/B_snp_cluster_cv/fold1": "models/gentamicin__random_forest__tier3__B_snp_cluster_cv__fold1.joblib",
+   "tier3/B_snp_cluster_cv/fold2": "models/gentamicin__random_forest__tier3__B_snp_cluster_cv__fold2.joblib",
+   "tier3/B_snp_cluster_cv/fold3": "models/gentamicin__random_forest__tier3__B_snp_cluster_cv__fold3.joblib",
+   "tier3/B_snp_cluster_cv/fold4": "models/gentamicin__random_forest__tier3__B_snp_cluster_cv__fold4.joblib",
+   "tier3/C_temporal/fold0": "models/gentamicin__random_forest__tier3__C_temporal__fold0.joblib",
+   "tier3/D_geographic/fold0": "models/gentamicin__random_forest__tier3__D_geographic__fold0.joblib"
+  }
+ },
+ "ceftriaxone": {
+  "top_tree_model": "xgboost",
+  "top_tree_scores": {
+   "xgboost": 0.9693092131177095,
+   "lightgbm": 0.9669913596983709,
+   "random_forest": 0.9611390028321258
+  },
+  "saved_models": {
+   "tier2/B_snp_cluster_cv/fold0": "models/ceftriaxone__xgboost__tier2__B_snp_cluster_cv__fold0.joblib",
+   "tier2/B_snp_cluster_cv/fold1": "models/ceftriaxone__xgboost__tier2__B_snp_cluster_cv__fold1.joblib",
+   "tier2/B_snp_cluster_cv/fold2": "models/ceftriaxone__xgboost__tier2__B_snp_cluster_cv__fold2.joblib",
+   "tier2/B_snp_cluster_cv/fold3": "models/ceftriaxone__xgboost__tier2__B_snp_cluster_cv__fold3.joblib",
+   "tier2/B_snp_cluster_cv/fold4": "models/ceftriaxone__xgboost__tier2__B_snp_cluster_cv__fold4.joblib",
+   "tier2/C_temporal/fold0": "models/ceftriaxone__xgboost__tier2__C_temporal__fold0.joblib",
+   "tier2/D_geographic/fold0": "models/ceftriaxone__xgboost__tier2__D_geographic__fold0.joblib",
+   "tier3/B_snp_cluster_cv/fold0": "models/ceftriaxone__xgboost__tier3__B_snp_cluster_cv__fold0.joblib",
+   "tier3/B_snp_cluster_cv/fold1": "models/ceftriaxone__xgboost__tier3__B_snp_cluster_cv__fold1.joblib",
+   "tier3/B_snp_cluster_cv/fold2": "models/ceftriaxone__xgboost__tier3__B_snp_cluster_cv__fold2.joblib",
+   "tier3/B_snp_cluster_cv/fold3": "models/ceftriaxone__xgboost__tier3__B_snp_cluster_cv__fold3.joblib",
+   "tier3/B_snp_cluster_cv/fold4": "models/ceftriaxone__xgboost__tier3__B_snp_cluster_cv__fold4.joblib",
+   "tier3/C_temporal/fold0": "models/ceftriaxone__xgboost__tier3__C_temporal__fold0.joblib",
+   "tier3/D_geographic/fold0": "models/ceftriaxone__xgboost__tier3__D_geographic__fold0.joblib"
+  }
+ }
+}

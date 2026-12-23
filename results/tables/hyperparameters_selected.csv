@@ -1,0 +1,581 @@
+antibiotic,split_type,feature_tier,fold,model_name,best_params,inner_cv_average_precision,n_features_after_filter,n_train,n_test,fit_seconds
+ampicillin,B_snp_cluster_cv,tier1,0,logreg,"{""logisticregression__C"": 0.01}",0.9766732140679363,118,6393,1599,0.9
+ampicillin,B_snp_cluster_cv,tier1,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.972741173929878,118,6393,1599,7.1
+ampicillin,B_snp_cluster_cv,tier1,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9740750482897167,118,6393,1599,2.7
+ampicillin,B_snp_cluster_cv,tier1,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9694513603928955,118,6393,1599,1.9
+ampicillin,B_snp_cluster_cv,tier1,1,logreg,"{""logisticregression__C"": 0.01}",0.9752479476024863,119,6393,1599,1.0
+ampicillin,B_snp_cluster_cv,tier1,1,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9712258683317497,119,6393,1599,7.1
+ampicillin,B_snp_cluster_cv,tier1,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9727817007854044,119,6393,1599,2.7
+ampicillin,B_snp_cluster_cv,tier1,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9691250912794441,119,6393,1599,1.9
+ampicillin,B_snp_cluster_cv,tier1,2,logreg,"{""logisticregression__C"": 0.01}",0.9786066739121058,119,6393,1599,1.0
+ampicillin,B_snp_cluster_cv,tier1,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9731839116523368,119,6393,1599,7.1
+ampicillin,B_snp_cluster_cv,tier1,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9758613943126525,119,6393,1599,2.8
+ampicillin,B_snp_cluster_cv,tier1,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9730229707671163,119,6393,1599,1.9
+ampicillin,B_snp_cluster_cv,tier1,3,logreg,"{""logisticregression__C"": 0.1}",0.9766559988344469,119,6395,1597,1.0
+ampicillin,B_snp_cluster_cv,tier1,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9724084037547164,119,6395,1597,7.2
+ampicillin,B_snp_cluster_cv,tier1,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9737350343291723,119,6395,1597,3.4
+ampicillin,B_snp_cluster_cv,tier1,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9715359376998703,119,6395,1597,1.9
+ampicillin,B_snp_cluster_cv,tier1,4,logreg,"{""logisticregression__C"": 0.01}",0.9767648695897698,117,6394,1598,0.9
+ampicillin,B_snp_cluster_cv,tier1,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9724439027110972,117,6394,1598,7.1
+ampicillin,B_snp_cluster_cv,tier1,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9748376794652991,117,6394,1598,3.1
+ampicillin,B_snp_cluster_cv,tier1,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9723820836249666,117,6394,1598,2.1
+ampicillin,A_random_cv,tier2,0,logreg,"{""logisticregression__C"": 0.1}",0.9865388507028618,211,6393,1599,1.8
+ampicillin,A_random_cv,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9788152218976872,211,6393,1599,8.5
+ampicillin,A_random_cv,tier2,0,xgboost,"{""learning_rate"": 0.1, ""max_depth"": 4}",0.9839204020054457,211,6393,1599,3.8
+ampicillin,A_random_cv,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.980848832317916,211,6393,1599,2.1
+ampicillin,A_random_cv,tier2,1,logreg,"{""logisticregression__C"": 0.1}",0.9847419874317057,208,6393,1599,1.8
+ampicillin,A_random_cv,tier2,1,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9773046396433953,208,6393,1599,8.5
+ampicillin,A_random_cv,tier2,1,xgboost,"{""learning_rate"": 0.1, ""max_depth"": 4}",0.9830947417797803,208,6393,1599,3.8
+ampicillin,A_random_cv,tier2,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9802469443305123,208,6393,1599,2.2
+ampicillin,A_random_cv,tier2,2,logreg,"{""logisticregression__C"": 0.01}",0.9838381868073384,221,6394,1598,1.9
+ampicillin,A_random_cv,tier2,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9785641429350592,221,6394,1598,8.8
+ampicillin,A_random_cv,tier2,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9839235540005912,221,6394,1598,3.9
+ampicillin,A_random_cv,tier2,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.982970235373421,221,6394,1598,2.5
+ampicillin,A_random_cv,tier2,3,logreg,"{""logisticregression__C"": 0.01}",0.9848777622998458,211,6394,1598,1.8
+ampicillin,A_random_cv,tier2,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9777836627665432,211,6394,1598,9.4
+ampicillin,A_random_cv,tier2,3,xgboost,"{""learning_rate"": 0.1, ""max_depth"": 4}",0.9833483462976278,211,6394,1598,3.8
+ampicillin,A_random_cv,tier2,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9821716896194123,211,6394,1598,2.1
+ampicillin,A_random_cv,tier2,4,logreg,"{""logisticregression__C"": 0.01}",0.9853323242728722,221,6394,1598,2.1
+ampicillin,A_random_cv,tier2,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9789835334697944,221,6394,1598,8.6
+ampicillin,A_random_cv,tier2,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9843603207691363,221,6394,1598,3.9
+ampicillin,A_random_cv,tier2,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9811030846206888,221,6394,1598,2.5
+ampicillin,B_snp_cluster_cv,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9852901336335411,212,6393,1599,1.7
+ampicillin,B_snp_cluster_cv,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9799910673016387,212,6393,1599,8.5
+ampicillin,B_snp_cluster_cv,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9834257019384557,212,6393,1599,3.8
+ampicillin,B_snp_cluster_cv,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9799721225079194,212,6393,1599,2.2
+ampicillin,B_snp_cluster_cv,tier2,1,logreg,"{""logisticregression__C"": 0.01}",0.9841531839445617,218,6393,1599,2.1
+ampicillin,B_snp_cluster_cv,tier2,1,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9748949454590209,218,6393,1599,8.6
+ampicillin,B_snp_cluster_cv,tier2,1,xgboost,"{""learning_rate"": 0.1, ""max_depth"": 4}",0.9825872610153606,218,6393,1599,3.8
+ampicillin,B_snp_cluster_cv,tier2,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.982349942122759,218,6393,1599,2.2
+ampicillin,B_snp_cluster_cv,tier2,2,logreg,"{""logisticregression__C"": 0.1}",0.9870273509807869,217,6393,1599,2.1
+ampicillin,B_snp_cluster_cv,tier2,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9779379717744603,217,6393,1599,8.5
+ampicillin,B_snp_cluster_cv,tier2,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9860148185644664,217,6393,1599,3.9
+ampicillin,B_snp_cluster_cv,tier2,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.983442732266533,217,6393,1599,2.9
+ampicillin,B_snp_cluster_cv,tier2,3,logreg,"{""logisticregression__C"": 0.01}",0.9849662007098244,218,6395,1597,2.1
+ampicillin,B_snp_cluster_cv,tier2,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9787925881822477,218,6395,1597,8.6
+ampicillin,B_snp_cluster_cv,tier2,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.983019489370641,218,6395,1597,4.0
+ampicillin,B_snp_cluster_cv,tier2,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9811958459722975,218,6395,1597,2.1
+ampicillin,B_snp_cluster_cv,tier2,4,logreg,"{""logisticregression__C"": 0.01}",0.9853123156993772,210,6394,1598,1.6
+ampicillin,B_snp_cluster_cv,tier2,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9779296730707557,210,6394,1598,8.7
+ampicillin,B_snp_cluster_cv,tier2,4,xgboost,"{""learning_rate"": 0.1, ""max_depth"": 6}",0.9848645049386259,210,6394,1598,3.9
+ampicillin,B_snp_cluster_cv,tier2,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9829143636562713,210,6394,1598,2.2
+ampicillin,C_temporal,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9857574873250693,210,7180,758,2.3
+ampicillin,C_temporal,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9799055768417348,210,7180,758,9.2
+ampicillin,C_temporal,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9857410971469305,210,7180,758,4.1
+ampicillin,C_temporal,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9826720052479566,210,7180,758,2.5
+ampicillin,D_geographic,tier2,0,logreg,"{""logisticregression__C"": 0.1}",0.9854618526257974,205,6700,1292,1.7
+ampicillin,D_geographic,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9785376890046522,205,6700,1292,12.2
+ampicillin,D_geographic,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9839282473787142,205,6700,1292,4.2
+ampicillin,D_geographic,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9813856708586224,205,6700,1292,2.4
+ampicillin,A_random_cv,tier3,0,logreg,"{""logisticregression__C"": 0.1}",0.9879163913004851,233,6393,1599,2.2
+ampicillin,A_random_cv,tier3,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9851281553307278,233,6393,1599,8.8
+ampicillin,A_random_cv,tier3,0,xgboost,"{""learning_rate"": 0.1, ""max_depth"": 6}",0.9867511611589778,233,6393,1599,5.0
+ampicillin,A_random_cv,tier3,0,lightgbm,"{""learning_rate"": 0.1, ""num_leaves"": 31}",0.9870513896257095,233,6393,1599,2.4
+ampicillin,A_random_cv,tier3,1,logreg,"{""logisticregression__C"": 0.01}",0.9864399737601156,230,6393,1599,2.3
+ampicillin,A_random_cv,tier3,1,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9830015925337997,230,6393,1599,8.4
+ampicillin,A_random_cv,tier3,1,xgboost,"{""learning_rate"": 0.1, ""max_depth"": 8}",0.9857043709566516,230,6393,1599,5.0
+ampicillin,A_random_cv,tier3,1,lightgbm,"{""learning_rate"": 0.1, ""num_leaves"": 31}",0.9843012417709294,230,6393,1599,2.4
+ampicillin,A_random_cv,tier3,2,logreg,"{""logisticregression__C"": 0.01}",0.9854480907157795,243,6394,1598,2.1
+ampicillin,A_random_cv,tier3,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9855112975273056,243,6394,1598,8.4
+ampicillin,A_random_cv,tier3,2,xgboost,"{""learning_rate"": 0.1, ""max_depth"": 8}",0.987764845041951,243,6394,1598,5.1
+ampicillin,A_random_cv,tier3,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.987939086818045,243,6394,1598,2.3
+ampicillin,A_random_cv,tier3,3,logreg,"{""logisticregression__C"": 0.01}",0.9856267827055385,233,6394,1598,2.1
+ampicillin,A_random_cv,tier3,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9846664657226576,233,6394,1598,8.7
+ampicillin,A_random_cv,tier3,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9860388353124842,233,6394,1598,4.8
+ampicillin,A_random_cv,tier3,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9862925137549287,233,6394,1598,2.3
+ampicillin,A_random_cv,tier3,4,logreg,"{""logisticregression__C"": 0.01}",0.9863148313328874,243,6394,1598,2.3
+ampicillin,A_random_cv,tier3,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9862571986471235,243,6394,1598,8.5
+ampicillin,A_random_cv,tier3,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9854590594886039,243,6394,1598,5.1
+ampicillin,A_random_cv,tier3,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 31}",0.9852725784015668,243,6394,1598,2.5
+ampicillin,B_snp_cluster_cv,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9860707284652191,234,6393,1599,2.1
+ampicillin,B_snp_cluster_cv,tier3,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9854400214578695,234,6393,1599,8.6
+ampicillin,B_snp_cluster_cv,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.985568432909842,234,6393,1599,4.9
+ampicillin,B_snp_cluster_cv,tier3,0,lightgbm,"{""learning_rate"": 0.1, ""num_leaves"": 63}",0.9828231667894719,234,6393,1599,2.6
+ampicillin,B_snp_cluster_cv,tier3,1,logreg,"{""logisticregression__C"": 0.01}",0.9856711107835955,240,6393,1599,2.1
+ampicillin,B_snp_cluster_cv,tier3,1,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9850869352953607,240,6393,1599,8.4
+ampicillin,B_snp_cluster_cv,tier3,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9876627060080025,240,6393,1599,5.1
+ampicillin,B_snp_cluster_cv,tier3,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9866712562503106,240,6393,1599,2.4
+ampicillin,B_snp_cluster_cv,tier3,2,logreg,"{""logisticregression__C"": 0.01}",0.9880302084826935,239,6393,1599,2.2
+ampicillin,B_snp_cluster_cv,tier3,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9867173145747378,239,6393,1599,8.4
+ampicillin,B_snp_cluster_cv,tier3,2,xgboost,"{""learning_rate"": 0.1, ""max_depth"": 6}",0.9885815025581923,239,6393,1599,5.1
+ampicillin,B_snp_cluster_cv,tier3,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9875096542745926,239,6393,1599,2.6
+ampicillin,B_snp_cluster_cv,tier3,3,logreg,"{""logisticregression__C"": 0.01}",0.9858874877950882,240,6395,1597,2.7
+ampicillin,B_snp_cluster_cv,tier3,3,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.986745205402614,240,6395,1597,8.8
+ampicillin,B_snp_cluster_cv,tier3,3,xgboost,"{""learning_rate"": 0.1, ""max_depth"": 4}",0.9851064791720493,240,6395,1597,4.9
+ampicillin,B_snp_cluster_cv,tier3,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 31}",0.9869821179919662,240,6395,1597,2.3
+ampicillin,B_snp_cluster_cv,tier3,4,logreg,"{""logisticregression__C"": 0.01}",0.986833992796118,232,6394,1598,2.1
+ampicillin,B_snp_cluster_cv,tier3,4,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.986191976763798,232,6394,1598,8.3
+ampicillin,B_snp_cluster_cv,tier3,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9875102829359244,232,6394,1598,5.0
+ampicillin,B_snp_cluster_cv,tier3,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 31}",0.9877163780658634,232,6394,1598,2.4
+ampicillin,C_temporal,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9871759882055509,232,7180,758,2.5
+ampicillin,C_temporal,tier3,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9878812392618769,232,7180,758,9.0
+ampicillin,C_temporal,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9885226013803345,232,7180,758,5.3
+ampicillin,C_temporal,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9882621233968246,232,7180,758,2.4
+ampicillin,D_geographic,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9863746269201314,227,6700,1292,2.0
+ampicillin,D_geographic,tier3,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9851415481907121,227,6700,1292,8.4
+ampicillin,D_geographic,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9867509265154618,227,6700,1292,4.9
+ampicillin,D_geographic,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.984380097532914,227,6700,1292,2.3
+ceftriaxone,B_snp_cluster_cv,tier1,0,logreg,"{""logisticregression__C"": 0.01}",0.9652263311527438,101,5624,1404,0.9
+ceftriaxone,B_snp_cluster_cv,tier1,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9608998909286224,101,5624,1404,7.4
+ceftriaxone,B_snp_cluster_cv,tier1,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9625863067338211,101,5624,1404,2.9
+ceftriaxone,B_snp_cluster_cv,tier1,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9616406414978621,101,5624,1404,2.4
+ceftriaxone,B_snp_cluster_cv,tier1,1,logreg,"{""logisticregression__C"": 0.01}",0.9647744502119456,102,5623,1405,0.9
+ceftriaxone,B_snp_cluster_cv,tier1,1,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9654717190884905,102,5623,1405,7.7
+ceftriaxone,B_snp_cluster_cv,tier1,1,xgboost,"{""learning_rate"": 0.1, ""max_depth"": 8}",0.9656857724384311,102,5623,1405,2.8
+ceftriaxone,B_snp_cluster_cv,tier1,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9664548550362677,102,5623,1405,1.9
+ceftriaxone,B_snp_cluster_cv,tier1,2,logreg,"{""logisticregression__C"": 0.01}",0.9654672124437367,103,5619,1409,1.0
+ceftriaxone,B_snp_cluster_cv,tier1,2,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9588025458382293,103,5619,1409,7.8
+ceftriaxone,B_snp_cluster_cv,tier1,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9609213697299378,103,5619,1409,2.8
+ceftriaxone,B_snp_cluster_cv,tier1,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9602827302550896,103,5619,1409,1.8
+ceftriaxone,B_snp_cluster_cv,tier1,3,logreg,"{""logisticregression__C"": 0.01}",0.960489212951321,106,5623,1405,1.0
+ceftriaxone,B_snp_cluster_cv,tier1,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9559129163316819,106,5623,1405,7.7
+ceftriaxone,B_snp_cluster_cv,tier1,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9598763701360346,106,5623,1405,2.9
+ceftriaxone,B_snp_cluster_cv,tier1,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9612868543205053,106,5623,1405,2.0
+ceftriaxone,B_snp_cluster_cv,tier1,4,logreg,"{""logisticregression__C"": 0.01}",0.9606208485332616,104,5623,1405,1.0
+ceftriaxone,B_snp_cluster_cv,tier1,4,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9598787272093022,104,5623,1405,7.7
+ceftriaxone,B_snp_cluster_cv,tier1,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9641804012517143,104,5623,1405,2.9
+ceftriaxone,B_snp_cluster_cv,tier1,4,lightgbm,"{""learning_rate"": 0.1, ""num_leaves"": 63}",0.9598116293062908,104,5623,1405,2.2
+ceftriaxone,A_random_cv,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9683803523631163,193,5622,1406,2.1
+ceftriaxone,A_random_cv,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9540026594848551,193,5622,1406,8.3
+ceftriaxone,A_random_cv,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9705299159735313,193,5622,1406,4.0
+ceftriaxone,A_random_cv,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9651399755087923,193,5622,1406,2.3
+ceftriaxone,A_random_cv,tier2,1,logreg,"{""logisticregression__C"": 0.01}",0.9732836882800703,194,5622,1406,1.9
+ceftriaxone,A_random_cv,tier2,1,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9568171241797637,194,5622,1406,9.8
+ceftriaxone,A_random_cv,tier2,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9711528428390773,194,5622,1406,4.4
+ceftriaxone,A_random_cv,tier2,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9691177521436227,194,5622,1406,2.1
+ceftriaxone,A_random_cv,tier2,2,logreg,"{""logisticregression__C"": 0.01}",0.9642835918147091,200,5622,1406,1.9
+ceftriaxone,A_random_cv,tier2,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9538736627637445,200,5622,1406,9.0
+ceftriaxone,A_random_cv,tier2,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9698459232901085,200,5622,1406,4.0
+ceftriaxone,A_random_cv,tier2,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9688817096918957,200,5622,1406,2.6
+ceftriaxone,A_random_cv,tier2,3,logreg,"{""logisticregression__C"": 0.01}",0.9686875576850654,201,5623,1405,1.7
+ceftriaxone,A_random_cv,tier2,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9541254272156591,201,5623,1405,8.7
+ceftriaxone,A_random_cv,tier2,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9708038960973123,201,5623,1405,4.5
+ceftriaxone,A_random_cv,tier2,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9680572360302913,201,5623,1405,2.0
+ceftriaxone,A_random_cv,tier2,4,logreg,"{""logisticregression__C"": 0.01}",0.9651790867380091,192,5623,1405,1.8
+ceftriaxone,A_random_cv,tier2,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9482774955638379,192,5623,1405,8.9
+ceftriaxone,A_random_cv,tier2,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9655295198801124,192,5623,1405,3.6
+ceftriaxone,A_random_cv,tier2,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9615439117656687,192,5623,1405,2.4
+ceftriaxone,B_snp_cluster_cv,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9690227520533684,192,5624,1404,1.7
+ceftriaxone,B_snp_cluster_cv,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9540917402264443,192,5624,1404,8.2
+ceftriaxone,B_snp_cluster_cv,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9684041127691376,192,5624,1404,3.7
+ceftriaxone,B_snp_cluster_cv,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9643377553922564,192,5624,1404,2.1
+ceftriaxone,B_snp_cluster_cv,tier2,1,logreg,"{""logisticregression__C"": 0.01}",0.9681081759692943,196,5623,1405,1.9
+ceftriaxone,B_snp_cluster_cv,tier2,1,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9586646580846048,196,5623,1405,7.9
+ceftriaxone,B_snp_cluster_cv,tier2,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9701835762621555,196,5623,1405,3.4
+ceftriaxone,B_snp_cluster_cv,tier2,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9711388847197381,196,5623,1405,1.9
+ceftriaxone,B_snp_cluster_cv,tier2,2,logreg,"{""logisticregression__C"": 0.01}",0.9721029445312972,192,5619,1409,1.9
+ceftriaxone,B_snp_cluster_cv,tier2,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9542157473928373,192,5619,1409,8.0
+ceftriaxone,B_snp_cluster_cv,tier2,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9675643087050831,192,5619,1409,3.3
+ceftriaxone,B_snp_cluster_cv,tier2,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 31}",0.9653239807732786,192,5619,1409,2.0
+ceftriaxone,B_snp_cluster_cv,tier2,3,logreg,"{""logisticregression__C"": 0.01}",0.9656405727346306,199,5623,1405,1.8
+ceftriaxone,B_snp_cluster_cv,tier2,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9537113110390582,199,5623,1405,8.5
+ceftriaxone,B_snp_cluster_cv,tier2,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9714106157404697,199,5623,1405,3.9
+ceftriaxone,B_snp_cluster_cv,tier2,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9701634684528342,199,5623,1405,2.2
+ceftriaxone,B_snp_cluster_cv,tier2,4,logreg,"{""logisticregression__C"": 0.01}",0.9634920259751588,198,5623,1405,1.8
+ceftriaxone,B_snp_cluster_cv,tier2,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.952506986381476,198,5623,1405,8.0
+ceftriaxone,B_snp_cluster_cv,tier2,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.964864627525697,198,5623,1405,3.8
+ceftriaxone,B_snp_cluster_cv,tier2,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9621976911810958,198,5623,1405,2.1
+ceftriaxone,C_temporal,tier2,0,logreg,"{""logisticregression__C"": 0.1}",0.976132896080674,170,4957,2020,1.4
+ceftriaxone,C_temporal,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.954283147840519,170,4957,2020,7.4
+ceftriaxone,C_temporal,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9738727619970581,170,4957,2020,3.0
+ceftriaxone,C_temporal,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9677911522808319,170,4957,2020,1.8
+ceftriaxone,D_geographic,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.96450374405871,180,5740,1288,1.7
+ceftriaxone,D_geographic,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9389640140564767,180,5740,1288,7.7
+ceftriaxone,D_geographic,tier2,0,xgboost,"{""learning_rate"": 0.1, ""max_depth"": 8}",0.9555484059356868,180,5740,1288,4.3
+ceftriaxone,D_geographic,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9492082920305421,180,5740,1288,2.0
+ceftriaxone,A_random_cv,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9725223613345113,215,5622,1406,2.1
+ceftriaxone,A_random_cv,tier3,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9720929637217469,215,5622,1406,8.1
+ceftriaxone,A_random_cv,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9740216407547674,215,5622,1406,4.6
+ceftriaxone,A_random_cv,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9703666386343844,215,5622,1406,2.2
+ceftriaxone,A_random_cv,tier3,1,logreg,"{""logisticregression__C"": 0.01}",0.9786540973626963,216,5622,1406,2.2
+ceftriaxone,A_random_cv,tier3,1,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9776412221080694,216,5622,1406,8.3
+ceftriaxone,A_random_cv,tier3,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9739107885504895,216,5622,1406,4.9
+ceftriaxone,A_random_cv,tier3,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.971105132739995,216,5622,1406,2.2
+ceftriaxone,A_random_cv,tier3,2,logreg,"{""logisticregression__C"": 0.01}",0.9704963154205823,222,5622,1406,2.2
+ceftriaxone,A_random_cv,tier3,2,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9744081607106422,222,5622,1406,8.2
+ceftriaxone,A_random_cv,tier3,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9755644339478923,222,5622,1406,5.0
+ceftriaxone,A_random_cv,tier3,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9757244588536196,222,5622,1406,2.3
+ceftriaxone,A_random_cv,tier3,3,logreg,"{""logisticregression__C"": 0.01}",0.9734848410531498,223,5623,1405,2.1
+ceftriaxone,A_random_cv,tier3,3,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 5}",0.9745981820380099,223,5623,1405,9.2
+ceftriaxone,A_random_cv,tier3,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9739716698712555,223,5623,1405,4.7
+ceftriaxone,A_random_cv,tier3,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 31}",0.975295597694206,223,5623,1405,2.4
+ceftriaxone,A_random_cv,tier3,4,logreg,"{""logisticregression__C"": 0.01}",0.9707946209886581,214,5623,1405,2.2
+ceftriaxone,A_random_cv,tier3,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9698812384888242,214,5623,1405,12.0
+ceftriaxone,A_random_cv,tier3,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9672378430862946,214,5623,1405,7.5
+ceftriaxone,A_random_cv,tier3,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9674376106159971,214,5623,1405,2.8
+ceftriaxone,B_snp_cluster_cv,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.971847017701449,214,5624,1404,2.2
+ceftriaxone,B_snp_cluster_cv,tier3,0,random_forest,"{""max_depth"": 10, ""min_samples_leaf"": 2}",0.971632459767131,214,5624,1404,15.4
+ceftriaxone,B_snp_cluster_cv,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9720096109172793,214,5624,1404,8.4
+ceftriaxone,B_snp_cluster_cv,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9715761837037715,214,5624,1404,2.8
+ceftriaxone,B_snp_cluster_cv,tier3,1,logreg,"{""logisticregression__C"": 0.01}",0.9733985357861199,218,5623,1405,2.2
+ceftriaxone,B_snp_cluster_cv,tier3,1,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9785632748026356,218,5623,1405,9.2
+ceftriaxone,B_snp_cluster_cv,tier3,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9714064811971159,218,5623,1405,5.1
+ceftriaxone,B_snp_cluster_cv,tier3,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9724030063874839,218,5623,1405,2.5
+ceftriaxone,B_snp_cluster_cv,tier3,2,logreg,"{""logisticregression__C"": 0.01}",0.977477160725471,214,5619,1409,1.9
+ceftriaxone,B_snp_cluster_cv,tier3,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9741472237531902,214,5619,1409,8.7
+ceftriaxone,B_snp_cluster_cv,tier3,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9758174768813155,214,5619,1409,4.6
+ceftriaxone,B_snp_cluster_cv,tier3,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9720390023876999,214,5619,1409,2.2
+ceftriaxone,B_snp_cluster_cv,tier3,3,logreg,"{""logisticregression__C"": 0.01}",0.9710599786304798,221,5623,1405,2.6
+ceftriaxone,B_snp_cluster_cv,tier3,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9748148409580367,221,5623,1405,9.6
+ceftriaxone,B_snp_cluster_cv,tier3,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9718535928630025,221,5623,1405,5.1
+ceftriaxone,B_snp_cluster_cv,tier3,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9733278449078085,221,5623,1405,2.6
+ceftriaxone,B_snp_cluster_cv,tier3,4,logreg,"{""logisticregression__C"": 0.01}",0.9694460771931155,220,5623,1405,2.6
+ceftriaxone,B_snp_cluster_cv,tier3,4,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9734937715632048,220,5623,1405,9.8
+ceftriaxone,B_snp_cluster_cv,tier3,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9664365910575926,220,5623,1405,5.0
+ceftriaxone,B_snp_cluster_cv,tier3,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.967521570357078,220,5623,1405,2.3
+ceftriaxone,C_temporal,tier3,0,logreg,"{""logisticregression__C"": 0.1}",0.9807318471462535,192,4957,2020,1.9
+ceftriaxone,C_temporal,tier3,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9766303035414238,192,4957,2020,8.0
+ceftriaxone,C_temporal,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9753279341197784,192,4957,2020,4.1
+ceftriaxone,C_temporal,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9742337499423801,192,4957,2020,2.3
+ceftriaxone,D_geographic,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9720970780457465,202,5740,1288,1.9
+ceftriaxone,D_geographic,tier3,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 5}",0.9696776594029067,202,5740,1288,7.4
+ceftriaxone,D_geographic,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9589334384174135,202,5740,1288,4.0
+ceftriaxone,D_geographic,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9611029277152792,202,5740,1288,2.0
+ciprofloxacin,B_snp_cluster_cv,tier1,0,logreg,"{""logisticregression__C"": 0.01}",0.7738953542080335,121,6328,1584,9.8
+ciprofloxacin,B_snp_cluster_cv,tier1,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.7850911553357874,121,6328,1584,7.9
+ciprofloxacin,B_snp_cluster_cv,tier1,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.7950626426702465,121,6328,1584,3.1
+ciprofloxacin,B_snp_cluster_cv,tier1,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.7938415558844913,121,6328,1584,2.0
+ciprofloxacin,B_snp_cluster_cv,tier1,1,logreg,"{""logisticregression__C"": 0.01}",0.7565828027236732,121,6330,1582,1.5
+ciprofloxacin,B_snp_cluster_cv,tier1,1,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.7717287202374467,121,6330,1582,7.1
+ciprofloxacin,B_snp_cluster_cv,tier1,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.7754404579764472,121,6330,1582,2.7
+ciprofloxacin,B_snp_cluster_cv,tier1,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.7669572405012736,121,6330,1582,1.8
+ciprofloxacin,B_snp_cluster_cv,tier1,2,logreg,"{""logisticregression__C"": 0.01}",0.7731097004031816,121,6330,1582,1.3
+ciprofloxacin,B_snp_cluster_cv,tier1,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.7904879576457727,121,6330,1582,7.3
+ciprofloxacin,B_snp_cluster_cv,tier1,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.7954273631793125,121,6330,1582,2.9
+ciprofloxacin,B_snp_cluster_cv,tier1,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.7901249380785345,121,6330,1582,1.9
+ciprofloxacin,B_snp_cluster_cv,tier1,3,logreg,"{""logisticregression__C"": 0.01}",0.7525988040088482,116,6330,1582,1.4
+ciprofloxacin,B_snp_cluster_cv,tier1,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.7781799649643469,116,6330,1582,7.6
+ciprofloxacin,B_snp_cluster_cv,tier1,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.7788662778058429,116,6330,1582,2.8
+ciprofloxacin,B_snp_cluster_cv,tier1,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.7779374525549025,116,6330,1582,1.8
+ciprofloxacin,B_snp_cluster_cv,tier1,4,logreg,"{""logisticregression__C"": 0.01}",0.7616650747675081,116,6330,1582,1.4
+ciprofloxacin,B_snp_cluster_cv,tier1,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.7791464582103224,116,6330,1582,6.9
+ciprofloxacin,B_snp_cluster_cv,tier1,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.7836027573783827,116,6330,1582,2.7
+ciprofloxacin,B_snp_cluster_cv,tier1,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 31}",0.7779205210469713,116,6330,1582,1.9
+ciprofloxacin,A_random_cv,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9636951317750873,216,6329,1583,2.4
+ciprofloxacin,A_random_cv,tier2,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9683296275173253,216,6329,1583,8.2
+ciprofloxacin,A_random_cv,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9668429507724131,216,6329,1583,4.7
+ciprofloxacin,A_random_cv,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 31}",0.9631905386243357,216,6329,1583,2.1
+ciprofloxacin,A_random_cv,tier2,1,logreg,"{""logisticregression__C"": 0.01}",0.9581070220430866,216,6329,1583,2.1
+ciprofloxacin,A_random_cv,tier2,1,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9633099721272758,216,6329,1583,7.9
+ciprofloxacin,A_random_cv,tier2,1,xgboost,"{""learning_rate"": 0.1, ""max_depth"": 4}",0.9664470806464438,216,6329,1583,4.1
+ciprofloxacin,A_random_cv,tier2,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.965788113170484,216,6329,1583,2.0
+ciprofloxacin,A_random_cv,tier2,2,logreg,"{""logisticregression__C"": 0.01}",0.9596677743283767,208,6330,1582,1.9
+ciprofloxacin,A_random_cv,tier2,2,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9628571946629089,208,6330,1582,7.9
+ciprofloxacin,A_random_cv,tier2,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9597263955641283,208,6330,1582,3.8
+ciprofloxacin,A_random_cv,tier2,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9580100186172079,208,6330,1582,2.0
+ciprofloxacin,A_random_cv,tier2,3,logreg,"{""logisticregression__C"": 0.01}",0.9578555166608633,218,6330,1582,2.1
+ciprofloxacin,A_random_cv,tier2,3,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9591157434338636,218,6330,1582,7.9
+ciprofloxacin,A_random_cv,tier2,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9585563650821559,218,6330,1582,3.9
+ciprofloxacin,A_random_cv,tier2,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9570291461590029,218,6330,1582,1.9
+ciprofloxacin,A_random_cv,tier2,4,logreg,"{""logisticregression__C"": 0.01}",0.961952391662107,207,6330,1582,2.0
+ciprofloxacin,A_random_cv,tier2,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.961372987241608,207,6330,1582,8.4
+ciprofloxacin,A_random_cv,tier2,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9612132195163156,207,6330,1582,4.1
+ciprofloxacin,A_random_cv,tier2,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9597978595608784,207,6330,1582,2.7
+ciprofloxacin,B_snp_cluster_cv,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9615586695561286,219,6328,1584,2.6
+ciprofloxacin,B_snp_cluster_cv,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.964304497076689,219,6328,1584,8.4
+ciprofloxacin,B_snp_cluster_cv,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9639279141199149,219,6328,1584,4.1
+ciprofloxacin,B_snp_cluster_cv,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9630773575470805,219,6328,1584,2.0
+ciprofloxacin,B_snp_cluster_cv,tier2,1,logreg,"{""logisticregression__C"": 0.01}",0.9600667395017469,219,6330,1582,2.4
+ciprofloxacin,B_snp_cluster_cv,tier2,1,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.964658393086013,219,6330,1582,8.1
+ciprofloxacin,B_snp_cluster_cv,tier2,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9625922411229456,219,6330,1582,4.0
+ciprofloxacin,B_snp_cluster_cv,tier2,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9626068567501984,219,6330,1582,2.0
+ciprofloxacin,B_snp_cluster_cv,tier2,2,logreg,"{""logisticregression__C"": 0.01}",0.9600149241347283,210,6330,1582,2.0
+ciprofloxacin,B_snp_cluster_cv,tier2,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9626604631408181,210,6330,1582,8.0
+ciprofloxacin,B_snp_cluster_cv,tier2,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9583755334617122,210,6330,1582,4.0
+ciprofloxacin,B_snp_cluster_cv,tier2,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9575587740566242,210,6330,1582,2.0
+ciprofloxacin,B_snp_cluster_cv,tier2,3,logreg,"{""logisticregression__C"": 0.01}",0.9568247689357934,214,6330,1582,2.0
+ciprofloxacin,B_snp_cluster_cv,tier2,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9626800441010875,214,6330,1582,8.5
+ciprofloxacin,B_snp_cluster_cv,tier2,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.963366470307402,214,6330,1582,3.9
+ciprofloxacin,B_snp_cluster_cv,tier2,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9581343019045789,214,6330,1582,2.0
+ciprofloxacin,B_snp_cluster_cv,tier2,4,logreg,"{""logisticregression__C"": 0.01}",0.9618419719929042,210,6330,1582,2.0
+ciprofloxacin,B_snp_cluster_cv,tier2,4,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9641084487343443,210,6330,1582,8.1
+ciprofloxacin,B_snp_cluster_cv,tier2,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9680137984787563,210,6330,1582,3.9
+ciprofloxacin,B_snp_cluster_cv,tier2,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9645949292830021,210,6330,1582,2.1
+ciprofloxacin,C_temporal,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9558999089436547,213,7177,676,2.5
+ciprofloxacin,C_temporal,tier2,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9625953102905083,213,7177,676,8.6
+ciprofloxacin,C_temporal,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9588069812928398,213,7177,676,4.2
+ciprofloxacin,C_temporal,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9557894220010619,213,7177,676,2.1
+ciprofloxacin,D_geographic,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9598531286858902,169,5851,2061,1.4
+ciprofloxacin,D_geographic,tier2,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.967174689255846,169,5851,2061,7.2
+ciprofloxacin,D_geographic,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9625956297427206,169,5851,2061,3.4
+ciprofloxacin,D_geographic,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9636267074312889,169,5851,2061,1.8
+ciprofloxacin,A_random_cv,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9640935376478867,238,6329,1583,2.9
+ciprofloxacin,A_random_cv,tier3,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9694224047975893,238,6329,1583,8.2
+ciprofloxacin,A_random_cv,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9671853562947433,238,6329,1583,4.8
+ciprofloxacin,A_random_cv,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9689366854852813,238,6329,1583,2.2
+ciprofloxacin,A_random_cv,tier3,1,logreg,"{""logisticregression__C"": 0.01}",0.9591152507760655,238,6329,1583,2.9
+ciprofloxacin,A_random_cv,tier3,1,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9662440258498272,238,6329,1583,8.1
+ciprofloxacin,A_random_cv,tier3,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9656184883339272,238,6329,1583,4.7
+ciprofloxacin,A_random_cv,tier3,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9641003223966944,238,6329,1583,2.2
+ciprofloxacin,A_random_cv,tier3,2,logreg,"{""logisticregression__C"": 0.01}",0.9604973209096364,230,6330,1582,3.2
+ciprofloxacin,A_random_cv,tier3,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9629823656886719,230,6330,1582,8.1
+ciprofloxacin,A_random_cv,tier3,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9582760692033023,230,6330,1582,4.8
+ciprofloxacin,A_random_cv,tier3,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9585268798802534,230,6330,1582,2.2
+ciprofloxacin,A_random_cv,tier3,3,logreg,"{""logisticregression__C"": 0.01}",0.9587553275547656,240,6330,1582,2.7
+ciprofloxacin,A_random_cv,tier3,3,random_forest,"{""max_depth"": 10, ""min_samples_leaf"": 2}",0.9601532365771326,240,6330,1582,8.2
+ciprofloxacin,A_random_cv,tier3,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.954831292075625,240,6330,1582,4.9
+ciprofloxacin,A_random_cv,tier3,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.957151753869565,240,6330,1582,2.2
+ciprofloxacin,A_random_cv,tier3,4,logreg,"{""logisticregression__C"": 0.01}",0.9625825110858518,229,6330,1582,2.6
+ciprofloxacin,A_random_cv,tier3,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9635310539920106,229,6330,1582,8.6
+ciprofloxacin,A_random_cv,tier3,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9589060110082578,229,6330,1582,4.9
+ciprofloxacin,A_random_cv,tier3,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.957311012993546,229,6330,1582,2.4
+ciprofloxacin,B_snp_cluster_cv,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9625480744835423,241,6328,1584,2.9
+ciprofloxacin,B_snp_cluster_cv,tier3,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9652904287887574,241,6328,1584,8.2
+ciprofloxacin,B_snp_cluster_cv,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9602703176268333,241,6328,1584,4.8
+ciprofloxacin,B_snp_cluster_cv,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9576138199836763,241,6328,1584,2.2
+ciprofloxacin,B_snp_cluster_cv,tier3,1,logreg,"{""logisticregression__C"": 0.01}",0.9606844852907986,241,6330,1582,2.8
+ciprofloxacin,B_snp_cluster_cv,tier3,1,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9674627571807389,241,6330,1582,8.2
+ciprofloxacin,B_snp_cluster_cv,tier3,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9661274954156193,241,6330,1582,5.0
+ciprofloxacin,B_snp_cluster_cv,tier3,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9632294340692643,241,6330,1582,2.5
+ciprofloxacin,B_snp_cluster_cv,tier3,2,logreg,"{""logisticregression__C"": 0.01}",0.9606362857953828,232,6330,1582,2.7
+ciprofloxacin,B_snp_cluster_cv,tier3,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9649029290921359,232,6330,1582,10.4
+ciprofloxacin,B_snp_cluster_cv,tier3,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9546863891589493,232,6330,1582,5.4
+ciprofloxacin,B_snp_cluster_cv,tier3,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9572747797485043,232,6330,1582,2.2
+ciprofloxacin,B_snp_cluster_cv,tier3,3,logreg,"{""logisticregression__C"": 0.01}",0.9584322411750236,236,6330,1582,3.0
+ciprofloxacin,B_snp_cluster_cv,tier3,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.963312025963611,236,6330,1582,8.4
+ciprofloxacin,B_snp_cluster_cv,tier3,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.960015811880746,236,6330,1582,4.7
+ciprofloxacin,B_snp_cluster_cv,tier3,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9581295817466403,236,6330,1582,2.2
+ciprofloxacin,B_snp_cluster_cv,tier3,4,logreg,"{""logisticregression__C"": 0.01}",0.9630450033099898,232,6330,1582,2.8
+ciprofloxacin,B_snp_cluster_cv,tier3,4,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9616552139304074,232,6330,1582,8.3
+ciprofloxacin,B_snp_cluster_cv,tier3,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9582265457456817,232,6330,1582,4.6
+ciprofloxacin,B_snp_cluster_cv,tier3,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9580971703317482,232,6330,1582,2.2
+ciprofloxacin,C_temporal,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9564896557552061,235,7177,676,3.7
+ciprofloxacin,C_temporal,tier3,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9647494684489769,235,7177,676,9.3
+ciprofloxacin,C_temporal,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9557292824004362,235,7177,676,5.2
+ciprofloxacin,C_temporal,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9567693921376645,235,7177,676,2.4
+ciprofloxacin,D_geographic,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9611323627661935,191,5851,2061,1.7
+ciprofloxacin,D_geographic,tier3,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9677787715181628,191,5851,2061,7.6
+ciprofloxacin,D_geographic,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9587813883545984,191,5851,2061,3.9
+ciprofloxacin,D_geographic,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9568327538801306,191,5851,2061,2.0
+gentamicin,B_snp_cluster_cv,tier1,0,logreg,"{""logisticregression__C"": 0.01}",0.9532341088179659,122,6072,1518,1.2
+gentamicin,B_snp_cluster_cv,tier1,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9554133775482342,122,6072,1518,7.2
+gentamicin,B_snp_cluster_cv,tier1,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9527701421342413,122,6072,1518,3.0
+gentamicin,B_snp_cluster_cv,tier1,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9418026632135108,122,6072,1518,1.8
+gentamicin,B_snp_cluster_cv,tier1,1,logreg,"{""logisticregression__C"": 0.01}",0.9476265179797027,116,6072,1518,1.1
+gentamicin,B_snp_cluster_cv,tier1,1,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9511996168208086,116,6072,1518,6.8
+gentamicin,B_snp_cluster_cv,tier1,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9495279063747147,116,6072,1518,2.9
+gentamicin,B_snp_cluster_cv,tier1,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9396068869530958,116,6072,1518,1.9
+gentamicin,B_snp_cluster_cv,tier1,2,logreg,"{""logisticregression__C"": 0.01}",0.9496703182289016,115,6072,1518,1.1
+gentamicin,B_snp_cluster_cv,tier1,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.951858286587076,115,6072,1518,7.0
+gentamicin,B_snp_cluster_cv,tier1,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.947805692474291,115,6072,1518,2.8
+gentamicin,B_snp_cluster_cv,tier1,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9354754950468182,115,6072,1518,1.9
+gentamicin,B_snp_cluster_cv,tier1,3,logreg,"{""logisticregression__C"": 0.01}",0.9559197280929833,118,6072,1518,1.2
+gentamicin,B_snp_cluster_cv,tier1,3,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9562003195167327,118,6072,1518,6.8
+gentamicin,B_snp_cluster_cv,tier1,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9507027112272722,118,6072,1518,2.7
+gentamicin,B_snp_cluster_cv,tier1,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9439653771021161,118,6072,1518,2.2
+gentamicin,B_snp_cluster_cv,tier1,4,logreg,"{""logisticregression__C"": 0.01}",0.9488902063590087,121,6072,1518,1.2
+gentamicin,B_snp_cluster_cv,tier1,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9532136563305826,121,6072,1518,6.8
+gentamicin,B_snp_cluster_cv,tier1,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9521036018899798,121,6072,1518,3.4
+gentamicin,B_snp_cluster_cv,tier1,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9442655984012848,121,6072,1518,1.8
+gentamicin,A_random_cv,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9483318339968307,213,6072,1518,2.3
+gentamicin,A_random_cv,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9506261718368236,213,6072,1518,7.9
+gentamicin,A_random_cv,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9470507979635815,213,6072,1518,3.8
+gentamicin,A_random_cv,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 31}",0.943195498200026,213,6072,1518,2.1
+gentamicin,A_random_cv,tier2,1,logreg,"{""logisticregression__C"": 0.01}",0.9571381066254591,216,6072,1518,2.1
+gentamicin,A_random_cv,tier2,1,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9563147847086024,216,6072,1518,7.8
+gentamicin,A_random_cv,tier2,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9603864175080186,216,6072,1518,3.7
+gentamicin,A_random_cv,tier2,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9481782431332754,216,6072,1518,2.4
+gentamicin,A_random_cv,tier2,2,logreg,"{""logisticregression__C"": 0.01}",0.9610306011677089,212,6072,1518,2.7
+gentamicin,A_random_cv,tier2,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9565620763484578,212,6072,1518,7.9
+gentamicin,A_random_cv,tier2,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9605646133577204,212,6072,1518,4.2
+gentamicin,A_random_cv,tier2,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9485892391173154,212,6072,1518,2.3
+gentamicin,A_random_cv,tier2,3,logreg,"{""logisticregression__C"": 0.01}",0.9475901938246142,209,6072,1518,2.4
+gentamicin,A_random_cv,tier2,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9554664081472244,209,6072,1518,7.8
+gentamicin,A_random_cv,tier2,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9550449377323783,209,6072,1518,3.8
+gentamicin,A_random_cv,tier2,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9492087425630061,209,6072,1518,2.1
+gentamicin,A_random_cv,tier2,4,logreg,"{""logisticregression__C"": 0.01}",0.9442741480330659,217,6072,1518,2.5
+gentamicin,A_random_cv,tier2,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9499398615192148,217,6072,1518,7.8
+gentamicin,A_random_cv,tier2,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9506939209347199,217,6072,1518,3.9
+gentamicin,A_random_cv,tier2,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9475254037876909,217,6072,1518,2.3
+gentamicin,B_snp_cluster_cv,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9558237283539844,222,6072,1518,2.6
+gentamicin,B_snp_cluster_cv,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9529847639187422,222,6072,1518,7.9
+gentamicin,B_snp_cluster_cv,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9587994962641195,222,6072,1518,3.9
+gentamicin,B_snp_cluster_cv,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 31}",0.9486020896968643,222,6072,1518,2.2
+gentamicin,B_snp_cluster_cv,tier2,1,logreg,"{""logisticregression__C"": 0.01}",0.9485109850720179,212,6072,1518,2.6
+gentamicin,B_snp_cluster_cv,tier2,1,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9474587720755868,212,6072,1518,7.8
+gentamicin,B_snp_cluster_cv,tier2,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9527793986532056,212,6072,1518,3.7
+gentamicin,B_snp_cluster_cv,tier2,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.943075813352916,212,6072,1518,2.0
+gentamicin,B_snp_cluster_cv,tier2,2,logreg,"{""logisticregression__C"": 0.01}",0.9534936961912216,210,6072,1518,2.0
+gentamicin,B_snp_cluster_cv,tier2,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9517853218884684,210,6072,1518,8.4
+gentamicin,B_snp_cluster_cv,tier2,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9522329086992875,210,6072,1518,3.9
+gentamicin,B_snp_cluster_cv,tier2,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9426938250230407,210,6072,1518,2.1
+gentamicin,B_snp_cluster_cv,tier2,3,logreg,"{""logisticregression__C"": 0.01}",0.9588435732898969,217,6072,1518,2.9
+gentamicin,B_snp_cluster_cv,tier2,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9575304308429621,217,6072,1518,8.0
+gentamicin,B_snp_cluster_cv,tier2,3,xgboost,"{""learning_rate"": 0.1, ""max_depth"": 4}",0.9576939559910217,217,6072,1518,3.8
+gentamicin,B_snp_cluster_cv,tier2,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 31}",0.9536081771745774,217,6072,1518,2.1
+gentamicin,B_snp_cluster_cv,tier2,4,logreg,"{""logisticregression__C"": 0.01}",0.9512097997520375,212,6072,1518,2.2
+gentamicin,B_snp_cluster_cv,tier2,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9473096318203922,212,6072,1518,8.1
+gentamicin,B_snp_cluster_cv,tier2,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9517174853236788,212,6072,1518,3.8
+gentamicin,B_snp_cluster_cv,tier2,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9442826836682546,212,6072,1518,2.1
+gentamicin,C_temporal,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9507461573413662,217,7153,378,3.2
+gentamicin,C_temporal,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.954799256979466,217,7153,378,9.0
+gentamicin,C_temporal,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9521627535610137,217,7153,378,7.8
+gentamicin,C_temporal,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9456109487807077,217,7153,378,3.5
+gentamicin,D_geographic,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9520751326553044,206,6314,1276,2.7
+gentamicin,D_geographic,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9478065831764054,206,6314,1276,8.7
+gentamicin,D_geographic,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9579936539119731,206,6314,1276,3.8
+gentamicin,D_geographic,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9508091749921963,206,6314,1276,2.0
+gentamicin,A_random_cv,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9509788995689835,235,6072,1518,2.6
+gentamicin,A_random_cv,tier3,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9581318733265795,235,6072,1518,8.0
+gentamicin,A_random_cv,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9496254055768677,235,6072,1518,4.7
+gentamicin,A_random_cv,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9453426906513819,235,6072,1518,2.2
+gentamicin,A_random_cv,tier3,1,logreg,"{""logisticregression__C"": 0.01}",0.9595536530508771,238,6072,1518,3.1
+gentamicin,A_random_cv,tier3,1,random_forest,"{""max_depth"": 10, ""min_samples_leaf"": 2}",0.9630623538182636,238,6072,1518,7.9
+gentamicin,A_random_cv,tier3,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9565220247262074,238,6072,1518,4.7
+gentamicin,A_random_cv,tier3,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9518184715600326,238,6072,1518,2.2
+gentamicin,A_random_cv,tier3,2,logreg,"{""logisticregression__C"": 0.01}",0.9643074912629547,234,6072,1518,3.1
+gentamicin,A_random_cv,tier3,2,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9603832685328664,234,6072,1518,8.0
+gentamicin,A_random_cv,tier3,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9650524726992797,234,6072,1518,4.5
+gentamicin,A_random_cv,tier3,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9571028969443579,234,6072,1518,2.2
+gentamicin,A_random_cv,tier3,3,logreg,"{""logisticregression__C"": 0.01}",0.9517226661810897,231,6072,1518,2.9
+gentamicin,A_random_cv,tier3,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9598552323929361,231,6072,1518,8.0
+gentamicin,A_random_cv,tier3,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9556140914910441,231,6072,1518,4.5
+gentamicin,A_random_cv,tier3,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.949557235811023,231,6072,1518,3.0
+gentamicin,A_random_cv,tier3,4,logreg,"{""logisticregression__C"": 0.01}",0.9485403323743244,239,6072,1518,3.0
+gentamicin,A_random_cv,tier3,4,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9582276389395714,239,6072,1518,9.2
+gentamicin,A_random_cv,tier3,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9477572703520405,239,6072,1518,4.7
+gentamicin,A_random_cv,tier3,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 31}",0.9499966554526681,239,6072,1518,2.3
+gentamicin,B_snp_cluster_cv,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9584343375955054,244,6072,1518,3.2
+gentamicin,B_snp_cluster_cv,tier3,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9594315020346583,244,6072,1518,8.0
+gentamicin,B_snp_cluster_cv,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9567850789406322,244,6072,1518,4.9
+gentamicin,B_snp_cluster_cv,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9519899038281663,244,6072,1518,2.2
+gentamicin,B_snp_cluster_cv,tier3,1,logreg,"{""logisticregression__C"": 0.01}",0.9542155902016329,234,6072,1518,3.2
+gentamicin,B_snp_cluster_cv,tier3,1,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9539328135939477,234,6072,1518,7.9
+gentamicin,B_snp_cluster_cv,tier3,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9543076560403531,234,6072,1518,4.6
+gentamicin,B_snp_cluster_cv,tier3,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9437160517457311,234,6072,1518,2.2
+gentamicin,B_snp_cluster_cv,tier3,2,logreg,"{""logisticregression__C"": 0.01}",0.9557978399594401,232,6072,1518,2.4
+gentamicin,B_snp_cluster_cv,tier3,2,random_forest,"{""max_depth"": 10, ""min_samples_leaf"": 2}",0.9524072694080042,232,6072,1518,7.9
+gentamicin,B_snp_cluster_cv,tier3,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9496487451006175,232,6072,1518,4.6
+gentamicin,B_snp_cluster_cv,tier3,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 31}",0.938587810444964,232,6072,1518,2.3
+gentamicin,B_snp_cluster_cv,tier3,3,logreg,"{""logisticregression__C"": 0.01}",0.9618978636212833,239,6072,1518,3.8
+gentamicin,B_snp_cluster_cv,tier3,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9624815150201259,239,6072,1518,7.9
+gentamicin,B_snp_cluster_cv,tier3,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9583649567903381,239,6072,1518,4.9
+gentamicin,B_snp_cluster_cv,tier3,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9540296510812976,239,6072,1518,2.5
+gentamicin,B_snp_cluster_cv,tier3,4,logreg,"{""logisticregression__C"": 0.01}",0.9536976017088858,234,6072,1518,3.2
+gentamicin,B_snp_cluster_cv,tier3,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9544790025983554,234,6072,1518,7.9
+gentamicin,B_snp_cluster_cv,tier3,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9573408675810917,234,6072,1518,4.6
+gentamicin,B_snp_cluster_cv,tier3,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9508857310916214,234,6072,1518,2.2
+gentamicin,C_temporal,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9548007738675942,239,7153,378,3.4
+gentamicin,C_temporal,tier3,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.961018218818171,239,7153,378,9.0
+gentamicin,C_temporal,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9554926129288379,239,7153,378,5.5
+gentamicin,C_temporal,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9475548432513762,239,7153,378,3.1
+gentamicin,D_geographic,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9560164631034079,228,6314,1276,3.6
+gentamicin,D_geographic,tier3,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9605277587967563,228,6314,1276,8.1
+gentamicin,D_geographic,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9588635646150939,228,6314,1276,4.9
+gentamicin,D_geographic,tier3,0,lightgbm,"{""learning_rate"": 0.1, ""num_leaves"": 15}",0.9473954286346838,228,6314,1276,2.2
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,0,logreg,"{""logisticregression__C"": 0.01}",0.9471798382871901,100,5886,1471,1.0
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9452218114123409,100,5886,1471,6.5
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9486857252697408,100,5886,1471,2.5
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9436012027789009,100,5886,1471,1.7
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,1,logreg,"{""logisticregression__C"": 0.1}",0.9505656397989156,102,5884,1473,1.2
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,1,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9486117432832238,102,5884,1473,6.5
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9555410782006101,102,5884,1473,2.5
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9480910069739038,102,5884,1473,1.8
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,2,logreg,"{""logisticregression__C"": 0.01}",0.9488922077774408,101,5884,1473,1.0
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9517318660012007,101,5884,1473,6.6
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9542660329608194,101,5884,1473,2.6
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9492330385826114,101,5884,1473,1.7
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,3,logreg,"{""logisticregression__C"": 0.1}",0.9521518161070496,107,5887,1470,1.1
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9524251849140057,107,5887,1470,6.6
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9603435237840933,107,5887,1470,2.7
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9522623380486008,107,5887,1470,1.7
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,4,logreg,"{""logisticregression__C"": 0.01}",0.9488649800589367,103,5887,1470,0.9
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9456099054176109,103,5887,1470,6.6
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9513145645178156,103,5887,1470,2.5
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier1,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9426451007578928,103,5887,1470,1.8
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9380748302955402,190,5885,1472,2.0
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.941182392942331,190,5885,1472,7.5
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9493770682252176,190,5885,1472,3.5
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9418479120325315,190,5885,1472,2.0
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,1,logreg,"{""logisticregression__C"": 0.01}",0.9393588501038611,201,5885,1472,1.9
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,1,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9471172714459669,201,5885,1472,7.8
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9519034018251572,201,5885,1472,3.7
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9399949505576176,201,5885,1472,2.0
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,2,logreg,"{""logisticregression__C"": 0.01}",0.9501412641828999,196,5886,1471,1.9
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,2,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9489891838342247,196,5886,1471,7.7
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9540511494350322,196,5886,1471,3.5
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.948969312400742,196,5886,1471,2.0
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,3,logreg,"{""logisticregression__C"": 0.01}",0.9485023352982277,196,5886,1471,2.2
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,3,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9496718076822042,196,5886,1471,7.8
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 6}",0.9561661769667826,196,5886,1471,3.6
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9482841602916127,196,5886,1471,2.0
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,4,logreg,"{""logisticregression__C"": 0.01}",0.9507044393507726,197,5886,1471,2.4
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9569559734422034,197,5886,1471,7.8
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9627275911376297,197,5886,1471,3.7
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9558383662651609,197,5886,1471,2.0
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9353297414148587,192,5886,1471,2.0
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9421601818099248,192,5886,1471,7.7
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9494526199251719,192,5886,1471,3.6
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9472185274428288,192,5886,1471,2.2
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,1,logreg,"{""logisticregression__C"": 0.01}",0.9429263500141883,196,5884,1473,2.4
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,1,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9444923324543041,196,5884,1473,7.7
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9524020881675876,196,5884,1473,3.5
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9437768155539606,196,5884,1473,2.0
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,2,logreg,"{""logisticregression__C"": 0.01}",0.9456140647976922,196,5884,1473,2.0
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9525098672383239,196,5884,1473,7.7
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.955508886322681,196,5884,1473,3.5
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9498545601817061,196,5884,1473,2.1
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,3,logreg,"{""logisticregression__C"": 0.01}",0.9494486717082872,198,5887,1470,2.0
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9550317341701137,198,5887,1470,7.6
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.965060227749976,198,5887,1470,3.7
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9557215164435117,198,5887,1470,2.0
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,4,logreg,"{""logisticregression__C"": 0.01}",0.9488414728894989,194,5887,1470,2.0
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9442711120913779,194,5887,1470,7.9
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9509498366634505,194,5887,1470,3.8
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 31}",0.943883948838535,194,5887,1470,2.5
+trimethoprim-sulfamethoxazole,C_temporal,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9438265327685383,200,6775,526,2.4
+trimethoprim-sulfamethoxazole,C_temporal,tier2,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9531656028162968,200,6775,526,8.3
+trimethoprim-sulfamethoxazole,C_temporal,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.955810417690966,200,6775,526,4.5
+trimethoprim-sulfamethoxazole,C_temporal,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9523382279971493,200,6775,526,2.5
+trimethoprim-sulfamethoxazole,D_geographic,tier2,0,logreg,"{""logisticregression__C"": 0.01}",0.9492950382849455,185,6065,1292,1.9
+trimethoprim-sulfamethoxazole,D_geographic,tier2,0,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9492807225771384,185,6065,1292,7.6
+trimethoprim-sulfamethoxazole,D_geographic,tier2,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9492021549284565,185,6065,1292,3.5
+trimethoprim-sulfamethoxazole,D_geographic,tier2,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9504692385128024,185,6065,1292,2.0
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9400562494545204,212,5885,1472,2.3
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9506779313954276,212,5885,1472,7.6
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9501726417897615,212,5885,1472,4.5
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9455393295185482,212,5885,1472,2.4
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,1,logreg,"{""logisticregression__C"": 0.01}",0.9425131719347632,223,5885,1472,2.3
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,1,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9585339408957374,223,5885,1472,7.9
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9530552601430792,223,5885,1472,4.6
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9464551643540146,223,5885,1472,2.2
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,2,logreg,"{""logisticregression__C"": 0.01}",0.9523898845976095,218,5886,1471,2.1
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9600987968925749,218,5886,1471,8.8
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.964591636485704,218,5886,1471,4.5
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9593379759799147,218,5886,1471,2.1
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,3,logreg,"{""logisticregression__C"": 0.01}",0.949499806254701,218,5886,1471,2.1
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.961099335142945,218,5886,1471,7.7
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9547608044850451,218,5886,1471,4.5
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9516663361152938,218,5886,1471,2.1
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,4,logreg,"{""logisticregression__C"": 0.01}",0.9526525627467025,219,5886,1471,2.3
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9641778125453957,219,5886,1471,7.7
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9639682075323494,219,5886,1471,4.5
+trimethoprim-sulfamethoxazole,A_random_cv,tier3,4,lightgbm,"{""learning_rate"": 0.1, ""num_leaves"": 15}",0.9563422099083431,219,5886,1471,2.1
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9360609944183209,214,5886,1471,2.3
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9522575093801496,214,5886,1471,7.7
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 8}",0.9540352788982189,214,5886,1471,4.5
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9505750719765965,214,5886,1471,2.4
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,1,logreg,"{""logisticregression__C"": 0.01}",0.9462118652696008,218,5884,1473,2.3
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,1,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9558102639154811,218,5884,1473,7.7
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,1,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.950774327955786,218,5884,1473,4.5
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,1,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9460735049472477,218,5884,1473,2.1
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,2,logreg,"{""logisticregression__C"": 0.01}",0.947189636429712,218,5884,1473,2.2
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,2,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9598723032842528,218,5884,1473,7.7
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,2,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9545655380372445,218,5884,1473,4.6
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,2,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 63}",0.9461016431582171,218,5884,1473,2.4
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,3,logreg,"{""logisticregression__C"": 0.01}",0.9514940606133612,220,5887,1470,2.3
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,3,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9655869256082372,220,5887,1470,7.6
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,3,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9648676597866817,220,5887,1470,5.0
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,3,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 31}",0.9630329851263015,220,5887,1470,2.2
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,4,logreg,"{""logisticregression__C"": 0.01}",0.9485427987764429,216,5887,1470,2.5
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,4,random_forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.952133430514274,216,5887,1470,7.7
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,4,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9520568596565182,216,5887,1470,4.4
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier3,4,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9512581917999946,216,5887,1470,2.1
+trimethoprim-sulfamethoxazole,C_temporal,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9441079644153708,222,6775,526,3.3
+trimethoprim-sulfamethoxazole,C_temporal,tier3,0,random_forest,"{""max_depth"": 20, ""min_samples_leaf"": 2}",0.9603522927278559,222,6775,526,9.0
+trimethoprim-sulfamethoxazole,C_temporal,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.9592051059313702,222,6775,526,5.0
+trimethoprim-sulfamethoxazole,C_temporal,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9530430967263396,222,6775,526,2.3
+trimethoprim-sulfamethoxazole,D_geographic,tier3,0,logreg,"{""logisticregression__C"": 0.01}",0.9505465096205326,207,6065,1292,2.1
+trimethoprim-sulfamethoxazole,D_geographic,tier3,0,random_forest,"{""max_depth"": 10, ""min_samples_leaf"": 2}",0.9570845597690546,207,6065,1292,7.8
+trimethoprim-sulfamethoxazole,D_geographic,tier3,0,xgboost,"{""learning_rate"": 0.05, ""max_depth"": 4}",0.95201420296616,207,6065,1292,4.5
+trimethoprim-sulfamethoxazole,D_geographic,tier3,0,lightgbm,"{""learning_rate"": 0.05, ""num_leaves"": 15}",0.9486527967194546,207,6065,1292,2.2

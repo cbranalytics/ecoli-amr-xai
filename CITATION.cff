@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article (when published) and this archive."
+title: "Leakage-aware explainable machine-learning prediction of antimicrobial resistance in Escherichia coli: code, data and models"
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+# After Zenodo publishes the record, add:  doi: 10.5281/zenodo.XXXXXXX
+# and:  repository-code: "https://github.com/<user>/<repo>"
+authors:
+  - given-names: Arif
+    family-names: Ullah
+    email: arif.ullah@uoh.edu.pk
+    affiliation: "Department of Microbiology, The University of Haripur, Haripur, Khyber Pakhtunkhwa, Pakistan"
+  - given-names: Muhammad
+    family-names: Imran
+    affiliation: "Institute of Biochemistry and Biotechnology, University of Veterinary and Animal Sciences, Lahore, Punjab, Pakistan"
+  - given-names: Javed
+    family-names: Muhammad
+    affiliation: "Department of Microbiology, The University of Haripur, Haripur, Khyber Pakhtunkhwa, Pakistan"
+  - given-names: Waqas
+    family-names: Ahmad
+    affiliation: "Department of Microbiology, The University of Haripur, Haripur, Khyber Pakhtunkhwa, Pakistan"
+keywords:
+  - Escherichia coli
+  - antimicrobial resistance
+  - machine learning
+  - whole genome sequencing
+  - SHAP
+  - data leakage

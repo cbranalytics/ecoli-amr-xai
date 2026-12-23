@@ -1,0 +1,101 @@
+antibiotic,split_type,feature_tier,test,comparison,n,effect,effect_name,statistic,p_value,n_ml_right_rule_wrong,n_ml_wrong_rule_right,p_value_bh_fdr,significant_fdr_0.05
+ciprofloxacin,A_random_cv,tier2,DeLong,random_forest vs logreg,7912.0,0.0006315656457801522,delta_auc,0.7601734999782342,0.44715088300113925,,,0.558938603751424,False
+ciprofloxacin,A_random_cv,tier2,McNemar (exact),random_forest vs rule_based [overall (CA)],7912.0,8.013144590495447,delta_CA_pct,634.0,1.3359207889946985e-134,700.0,66.0,4.4530692966489955e-133,True
+ciprofloxacin,A_random_cv,tier2,McNemar (exact),random_forest vs rule_based [resistant isolates (VME)],1501.0,2.331778814123917,delta_VME_pct,-35.0,3.6245783263666453e-07,7.0,42.0,1.0068273128796238e-06,True
+ciprofloxacin,A_random_cv,tier2,McNemar (exact),random_forest vs rule_based [susceptible isolates (ME)],6411.0,-10.43518951801591,delta_ME_pct,669.0,1.1181623592242035e-171,693.0,24.0,1.1181623592242035e-169,True
+ciprofloxacin,B_snp_cluster_cv,tier2,DeLong,random_forest vs logreg,7912.0,0.00037899134679719726,delta_auc,0.4028431190393014,0.6870636381908762,,,0.7387781055815873,False
+ciprofloxacin,B_snp_cluster_cv,tier2,McNemar (exact),random_forest vs rule_based [overall (CA)],7912.0,7.6845298281091985,delta_CA_pct,608.0,1.2778315769727646e-123,683.0,75.0,3.1945789424319115e-122,True
+ciprofloxacin,B_snp_cluster_cv,tier2,McNemar (exact),random_forest vs rule_based [resistant isolates (VME)],1501.0,2.798134576948701,delta_VME_pct,-42.0,1.312585595769633e-10,3.0,45.0,4.861428132480122e-10,True
+ciprofloxacin,B_snp_cluster_cv,tier2,McNemar (exact),random_forest vs rule_based [susceptible isolates (ME)],6411.0,-10.138823896428015,delta_ME_pct,650.0,2.7133895438329904e-161,680.0,30.0,1.3566947719164952e-159,True
+ciprofloxacin,C_temporal,tier2,DeLong,random_forest vs logreg,676.0,0.00536979479232913,delta_auc,1.1932738737828206,0.23276213103152488,,,0.32328073754378456,False
+ciprofloxacin,C_temporal,tier2,McNemar (exact),random_forest vs rule_based [overall (CA)],676.0,3.2544378698224796,delta_CA_pct,22.0,0.026301665131122268,56.0,34.0,0.049625783266268424,True
+ciprofloxacin,C_temporal,tier2,McNemar (exact),random_forest vs rule_based [resistant isolates (VME)],389.0,8.740359897172237,delta_VME_pct,-34.0,1.1641532182693481e-10,0.0,34.0,4.477512377959031e-10,True
+ciprofloxacin,C_temporal,tier2,McNemar (exact),random_forest vs rule_based [susceptible isolates (ME)],287.0,-19.512195121951223,delta_ME_pct,56.0,2.7755575615628914e-17,56.0,0.0,1.6326809185664065e-16,True
+ciprofloxacin,D_geographic,tier2,DeLong,random_forest vs logreg,2061.0,0.005629057976300977,delta_auc,1.4250612190784147,0.1541395055857718,,,0.2233905878054664,False
+ciprofloxacin,D_geographic,tier2,McNemar (exact),random_forest vs rule_based [overall (CA)],2061.0,0.38816108685104656,delta_CA_pct,8.0,0.6514690904071154,124.0,116.0,0.7238545448967949,False
+ciprofloxacin,D_geographic,tier2,McNemar (exact),random_forest vs rule_based [resistant isolates (VME)],488.0,23.77049180327869,delta_VME_pct,-116.0,2.407412430484045e-35,0.0,116.0,2.006177025403371e-34,True
+ciprofloxacin,D_geographic,tier2,McNemar (exact),random_forest vs rule_based [susceptible isolates (ME)],1573.0,-7.8830260648442465,delta_ME_pct,124.0,9.4039548065783e-38,124.0,0.0,8.549049824162092e-37,True
+ceftriaxone,A_random_cv,tier2,DeLong,xgboost vs logreg,7028.0,0.0007338234071420091,delta_auc,0.7777436484201766,0.43672015467429737,,,0.5528103223725283,False
+ceftriaxone,A_random_cv,tier2,McNemar (exact),xgboost vs rule_based [overall (CA)],7028.0,0.8394991462720602,delta_CA_pct,59.0,1.4920913863662092e-06,104.0,45.0,3.926556279911076e-06,True
+ceftriaxone,A_random_cv,tier2,McNemar (exact),xgboost vs rule_based [resistant isolates (VME)],1544.0,1.8134715025906738,delta_VME_pct,-28.0,1.941574737429619e-06,4.0,32.0,4.978396762640048e-06,True
+ceftriaxone,A_random_cv,tier2,McNemar (exact),xgboost vs rule_based [susceptible isolates (ME)],5484.0,-1.586433260393873,delta_ME_pct,87.0,8.471157872064742e-18,100.0,13.0,5.294473670040464e-17,True
+ceftriaxone,B_snp_cluster_cv,tier2,DeLong,xgboost vs logreg,7028.0,-0.00010050434046471324,delta_auc,-0.21236574739937358,0.8318217059258756,,,0.857548150439047,False
+ceftriaxone,B_snp_cluster_cv,tier2,McNemar (exact),xgboost vs rule_based [overall (CA)],7028.0,0.6687535571997749,delta_CA_pct,47.0,0.0002187649988710087,102.0,55.0,0.0004654574444064015,True
+ceftriaxone,B_snp_cluster_cv,tier2,McNemar (exact),xgboost vs rule_based [resistant isolates (VME)],1544.0,1.6191709844559585,delta_VME_pct,-25.0,1.0928604751825333e-05,4.0,29.0,2.541535988796589e-05,True
+ceftriaxone,B_snp_cluster_cv,tier2,McNemar (exact),xgboost vs rule_based [susceptible isolates (ME)],5484.0,-1.312910284463895,delta_ME_pct,72.0,5.023293083821095e-11,98.0,26.0,2.184040471226563e-10,True
+ceftriaxone,C_temporal,tier2,DeLong,xgboost vs logreg,2020.0,0.0007319101608332934,delta_auc,0.6241950703684966,0.532499483924681,,,0.6339279570531917,False
+ceftriaxone,C_temporal,tier2,McNemar (exact),xgboost vs rule_based [overall (CA)],2020.0,-0.3960396039603964,delta_CA_pct,-8.0,0.40296307504607976,31.0,39.0,0.5166193269821535,False
+ceftriaxone,C_temporal,tier2,McNemar (exact),xgboost vs rule_based [resistant isolates (VME)],543.0,2.0257826887661143,delta_VME_pct,-11.0,0.0009765625,0.0,11.0,0.001992984693877551,True
+ceftriaxone,C_temporal,tier2,McNemar (exact),xgboost vs rule_based [susceptible isolates (ME)],1477.0,-0.20311442112389955,delta_ME_pct,3.0,0.794843653982861,31.0,28.0,0.8279621395654803,False
+ceftriaxone,D_geographic,tier2,DeLong,xgboost vs logreg,1288.0,-0.003034647550776648,delta_auc,-1.8604683197770011,0.06281929656291671,,,0.10298245338183068,False
+ceftriaxone,D_geographic,tier2,McNemar (exact),xgboost vs rule_based [overall (CA)],1288.0,0.38819875776398005,delta_CA_pct,5.0,0.5113757815852296,21.0,16.0,0.6161153995002766,False
+ceftriaxone,D_geographic,tier2,McNemar (exact),xgboost vs rule_based [resistant isolates (VME)],513.0,3.1189083820662766,delta_VME_pct,-16.0,3.0517578125e-05,0.0,16.0,6.935813210227273e-05,True
+ceftriaxone,D_geographic,tier2,McNemar (exact),xgboost vs rule_based [susceptible isolates (ME)],775.0,-2.7096774193548385,delta_ME_pct,21.0,9.5367431640625e-07,21.0,0.0,2.5774981524493243e-06,True
+gentamicin,A_random_cv,tier2,DeLong,random_forest vs logreg,7590.0,0.0010274922409808651,delta_auc,0.7084144328542918,0.4786879322211298,,,0.5837657710013778,False
+gentamicin,A_random_cv,tier2,McNemar (exact),random_forest vs rule_based [overall (CA)],7590.0,-1.8577075098814233,delta_CA_pct,-141.0,9.150920375086123e-26,28.0,169.0,6.536371696490087e-25,True
+gentamicin,A_random_cv,tier2,McNemar (exact),random_forest vs rule_based [resistant isolates (VME)],1255.0,-0.8764940239043817,delta_VME_pct,11.0,0.11727520595741225,26.0,15.0,0.17246353817266508,False
+gentamicin,A_random_cv,tier2,McNemar (exact),random_forest vs rule_based [susceptible isolates (ME)],6335.0,2.399368587213891,delta_ME_pct,-152.0,2.681515983216568e-43,2.0,154.0,2.681515983216568e-42,True
+gentamicin,B_snp_cluster_cv,tier2,DeLong,random_forest vs logreg,7590.0,0.0011879868057368403,delta_auc,0.8728954386075447,0.38272007275612174,,,0.49703905552743083,False
+gentamicin,B_snp_cluster_cv,tier2,McNemar (exact),random_forest vs rule_based [overall (CA)],7590.0,-1.9367588932806323,delta_CA_pct,-147.0,7.21548528059385e-27,29.0,176.0,5.550373292764499e-26,True
+gentamicin,B_snp_cluster_cv,tier2,McNemar (exact),random_forest vs rule_based [resistant isolates (VME)],1255.0,-0.9561752988047809,delta_VME_pct,12.0,0.08842954698775429,27.0,15.0,0.133984162102658,False
+gentamicin,B_snp_cluster_cv,tier2,McNemar (exact),random_forest vs rule_based [susceptible isolates (ME)],6335.0,2.5098658247829517,delta_ME_pct,-159.0,2.2865181363073523e-45,2.0,161.0,2.540575707008169e-44,True
+gentamicin,C_temporal,tier2,DeLong,random_forest vs logreg,378.0,0.0035513749580073917,delta_auc,0.2964253263215277,0.766905286349052,,,0.8072687224726863,False
+gentamicin,C_temporal,tier2,McNemar (exact),random_forest vs rule_based [overall (CA)],378.0,-8.201058201058197,delta_CA_pct,-31.0,3.6729034036397934e-08,2.0,33.0,1.0494009724685124e-07,True
+gentamicin,C_temporal,tier2,McNemar (exact),random_forest vs rule_based [resistant isolates (VME)],67.0,0.0,delta_VME_pct,0.0,1.0,2.0,2.0,1.0,False
+gentamicin,C_temporal,tier2,McNemar (exact),random_forest vs rule_based [susceptible isolates (ME)],311.0,9.967845659163988,delta_ME_pct,-31.0,9.313225746154785e-10,0.0,31.0,3.0042663697273503e-09,True
+gentamicin,D_geographic,tier2,DeLong,random_forest vs logreg,1276.0,0.004808583153859458,delta_auc,2.0164451056902273,0.0437534529331324,,,0.07676044374233755,False
+gentamicin,D_geographic,tier2,McNemar (exact),random_forest vs rule_based [overall (CA)],1276.0,-3.683385579937304,delta_CA_pct,-47.0,4.042104433067336e-09,10.0,57.0,1.2631576353335424e-08,True
+gentamicin,D_geographic,tier2,McNemar (exact),random_forest vs rule_based [resistant isolates (VME)],359.0,-1.949860724233984,delta_VME_pct,7.0,0.09228515625,10.0,3.0,0.13773903917910446,False
+gentamicin,D_geographic,tier2,McNemar (exact),random_forest vs rule_based [susceptible isolates (ME)],917.0,5.88876772082879,delta_ME_pct,-54.0,1.1102230246251565e-16,0.0,54.0,6.167905692361981e-16,True
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,DeLong,xgboost vs logreg,7357.0,0.0013252832080385968,delta_auc,1.29122258462039,0.19662650589105668,,,0.27693874069162916,False
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,McNemar (exact),xgboost vs rule_based [overall (CA)],7357.0,-0.2854424357754515,delta_CA_pct,-21.0,0.07090166737501427,51.0,72.0,0.11254232916668931,False
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,McNemar (exact),xgboost vs rule_based [resistant isolates (VME)],1469.0,-2.382573179033356,delta_VME_pct,35.0,2.0572645155203517e-06,45.0,10.0,5.143161288800879e-06,True
+trimethoprim-sulfamethoxazole,A_random_cv,tier2,McNemar (exact),xgboost vs rule_based [susceptible isolates (ME)],5888.0,0.9510869565217392,delta_ME_pct,-56.0,8.181953378705309e-13,6.0,62.0,3.8961682755739565e-12,True
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,DeLong,xgboost vs logreg,7357.0,0.0005417093667682282,delta_auc,0.5078958766386098,0.6115263665778812,,,0.7029038696297485,False
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,McNemar (exact),xgboost vs rule_based [overall (CA)],7357.0,-0.43495990213402447,delta_CA_pct,-32.0,0.003216939951651848,40.0,72.0,0.00630772539539578,True
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,McNemar (exact),xgboost vs rule_based [resistant isolates (VME)],1469.0,-2.1783526208304966,delta_VME_pct,32.0,3.3052667092192682e-06,40.0,8.0,8.061626120046997e-06,True
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2,McNemar (exact),xgboost vs rule_based [susceptible isolates (ME)],5888.0,1.0869565217391304,delta_ME_pct,-64.0,1.0842021724855044e-19,0.0,64.0,7.228014483236697e-19,True
+trimethoprim-sulfamethoxazole,C_temporal,tier2,DeLong,xgboost vs logreg,526.0,0.004157631047633226,delta_auc,0.8937895661815014,0.3714344927556933,,,0.48872959573117536,False
+trimethoprim-sulfamethoxazole,C_temporal,tier2,McNemar (exact),xgboost vs rule_based [overall (CA)],526.0,-2.6615969581749055,delta_CA_pct,-14.0,0.012540951371192932,7.0,21.0,0.02411721417537102,True
+trimethoprim-sulfamethoxazole,C_temporal,tier2,McNemar (exact),xgboost vs rule_based [resistant isolates (VME)],215.0,-2.325581395348837,delta_VME_pct,5.0,0.1796875,7.0,2.0,0.2566964285714286,False
+trimethoprim-sulfamethoxazole,C_temporal,tier2,McNemar (exact),xgboost vs rule_based [susceptible isolates (ME)],311.0,6.109324758842444,delta_ME_pct,-19.0,3.814697265625e-06,0.0,19.0,9.082612537202381e-06,True
+trimethoprim-sulfamethoxazole,D_geographic,tier2,DeLong,xgboost vs logreg,1292.0,0.03203840832706806,delta_auc,3.805117547735778,0.00014173686298081184,,,0.0003081236151756779,True
+trimethoprim-sulfamethoxazole,D_geographic,tier2,McNemar (exact),xgboost vs rule_based [overall (CA)],1292.0,-2.7089783281733726,delta_CA_pct,-35.0,5.529727786779404e-10,1.0,36.0,1.8432425955931346e-09,True
+trimethoprim-sulfamethoxazole,D_geographic,tier2,McNemar (exact),xgboost vs rule_based [resistant isolates (VME)],291.0,10.309278350515466,delta_VME_pct,-30.0,1.5366822481155396e-08,1.0,31.0,4.5358448508443907e-08,True
+trimethoprim-sulfamethoxazole,D_geographic,tier2,McNemar (exact),xgboost vs rule_based [susceptible isolates (ME)],1001.0,0.4995004995004995,delta_ME_pct,-5.0,0.0625,0.0,5.0,0.10298245338183068,False
+ampicillin,A_random_cv,tier2,DeLong,xgboost vs logreg,7992.0,-0.0004557667076419136,delta_auc,-0.5899877630218564,0.5551988535297365,,,0.6531751217996901,False
+ampicillin,A_random_cv,tier2,McNemar (exact),xgboost vs rule_based [overall (CA)],7992.0,1.3763763763763759,delta_CA_pct,110.0,6.719840002433466e-12,185.0,75.0,3.0544727283788485e-11,True
+ampicillin,A_random_cv,tier2,McNemar (exact),xgboost vs rule_based [resistant isolates (VME)],3854.0,-2.542812662169175,delta_VME_pct,98.0,1.012156380411826e-10,165.0,67.0,4.048625521647304e-10,True
+ampicillin,A_random_cv,tier2,McNemar (exact),xgboost vs rule_based [susceptible isolates (ME)],4138.0,-0.2899951667472207,delta_ME_pct,12.0,0.03569813817739487,20.0,8.0,0.06486899937299269,False
+ampicillin,B_snp_cluster_cv,tier2,DeLong,xgboost vs logreg,7992.0,-0.0009148880990367259,delta_auc,-1.035084314983912,0.3006295369448615,,,0.4017745033514181,False
+ampicillin,B_snp_cluster_cv,tier2,McNemar (exact),xgboost vs rule_based [overall (CA)],7992.0,1.151151151151153,delta_CA_pct,92.0,1.542187249287093e-08,178.0,86.0,4.5358448508443907e-08,True
+ampicillin,B_snp_cluster_cv,tier2,McNemar (exact),xgboost vs rule_based [resistant isolates (VME)],3854.0,-2.4909185262065394,delta_VME_pct,96.0,2.4901315206630154e-10,164.0,68.0,8.893326859510768e-10,True
+ampicillin,B_snp_cluster_cv,tier2,McNemar (exact),xgboost vs rule_based [susceptible isolates (ME)],4138.0,0.09666505558240712,delta_ME_pct,-4.0,0.5966148958541453,14.0,18.0,0.6937382509931922,False
+ampicillin,C_temporal,tier2,DeLong,xgboost vs logreg,758.0,-0.004222553402881246,delta_auc,-1.0335835829257733,0.3013308775135636,,,0.4017745033514181,False
+ampicillin,C_temporal,tier2,McNemar (exact),xgboost vs rule_based [overall (CA)],758.0,-0.395778364116095,delta_CA_pct,-3.0,0.6776394844055176,10.0,13.0,0.736564656962519,False
+ampicillin,C_temporal,tier2,McNemar (exact),xgboost vs rule_based [resistant isolates (VME)],549.0,0.5464480874316942,delta_VME_pct,-3.0,0.6776394844055176,10.0,13.0,0.736564656962519,False
+ampicillin,C_temporal,tier2,McNemar (exact),xgboost vs rule_based [susceptible isolates (ME)],209.0,0.0,delta_ME_pct,0.0,1.0,0.0,0.0,1.0,False
+ampicillin,D_geographic,tier2,DeLong,xgboost vs logreg,1292.0,0.0013662255549237168,delta_auc,0.48184286131010867,0.6299175788902573,,,0.7077725605508509,False
+ampicillin,D_geographic,tier2,McNemar (exact),xgboost vs rule_based [overall (CA)],1292.0,-0.07739938080495445,delta_CA_pct,-1.0,1.0,19.0,20.0,1.0,False
+ampicillin,D_geographic,tier2,McNemar (exact),xgboost vs rule_based [resistant isolates (VME)],694.0,0.43227665706051877,delta_VME_pct,-3.0,0.735878800856881,16.0,19.0,0.7828497881456181,False
+ampicillin,D_geographic,tier2,McNemar (exact),xgboost vs rule_based [susceptible isolates (ME)],598.0,-0.3344481605351173,delta_ME_pct,2.0,0.625,3.0,1.0,0.7077725605508509,False
+ciprofloxacin,B_snp_cluster_cv,tier2 vs tier1,DeLong,logreg: tier2 vs tier1,,0.07693264543338285,delta_auc,17.0854862818569,1.903497124497268e-65,,,3.806994248994536e-64,True
+ciprofloxacin,B_snp_cluster_cv,tier2 vs tier1,DeLong,random_forest: tier2 vs tier1,,0.07414326080746247,delta_auc,16.355585853636207,3.9687314159770233e-60,,,6.614552359961706e-59,True
+ciprofloxacin,B_snp_cluster_cv,tier2 vs tier1,DeLong,xgboost: tier2 vs tier1,,0.0692336237963751,delta_auc,15.757185367794547,6.130303294890307e-56,,,8.75757613555758e-55,True
+ciprofloxacin,B_snp_cluster_cv,tier2 vs tier1,DeLong,lightgbm: tier2 vs tier1,,0.0763615604467297,delta_auc,15.703343556144189,1.4347645604174586e-55,,,1.793455700521823e-54,True
+ceftriaxone,B_snp_cluster_cv,tier2 vs tier1,DeLong,logreg: tier2 vs tier1,,0.005275592113468064,delta_auc,3.505059092025636,0.00045650594703887214,,,0.0009510540563309836,True
+ceftriaxone,B_snp_cluster_cv,tier2 vs tier1,DeLong,random_forest: tier2 vs tier1,,0.0026555703261111896,delta_auc,1.8420378437859253,0.0654696145042746,,,0.10559615242624937,False
+ceftriaxone,B_snp_cluster_cv,tier2 vs tier1,DeLong,xgboost: tier2 vs tier1,,0.006957593073396717,delta_auc,3.954127608535467,7.681440704303558e-05,,,0.00017069868231785684,True
+ceftriaxone,B_snp_cluster_cv,tier2 vs tier1,DeLong,lightgbm: tier2 vs tier1,,0.006984520205742251,delta_auc,3.2446440247894106,0.0011759753143459626,,,0.002351950628691925,True
+gentamicin,B_snp_cluster_cv,tier2 vs tier1,DeLong,logreg: tier2 vs tier1,,0.0018598376816333362,delta_auc,1.0704904961143575,0.2843985845996976,,,0.38958710219136655,False
+gentamicin,B_snp_cluster_cv,tier2 vs tier1,DeLong,random_forest: tier2 vs tier1,,0.0022054795812802563,delta_auc,1.7134027297026533,0.08663847446368735,,,0.13328996071336513,False
+gentamicin,B_snp_cluster_cv,tier2 vs tier1,DeLong,xgboost: tier2 vs tier1,,0.0028375841543061275,delta_auc,1.750386448870515,0.08005165272794575,,,0.12508070738741522,False
+gentamicin,B_snp_cluster_cv,tier2 vs tier1,DeLong,lightgbm: tier2 vs tier1,,0.004389953996170037,delta_auc,1.9117299773247154,0.05591083722771244,,,0.09639799522019386,False
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2 vs tier1,DeLong,logreg: tier2 vs tier1,,0.002581602668925931,delta_auc,1.8772344673125283,0.06048596546580885,,,0.10251858553526924,False
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2 vs tier1,DeLong,random_forest: tier2 vs tier1,,0.0015548347922278438,delta_auc,2.0932522845146484,0.03632663964887591,,,0.06486899937299269,False
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2 vs tier1,DeLong,xgboost: tier2 vs tier1,,0.0030512845177138592,delta_auc,2.15709376132106,0.03099835961633597,,,0.057404369659881424,False
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv,tier2 vs tier1,DeLong,lightgbm: tier2 vs tier1,,0.0008852563485955978,delta_auc,0.7244198330344813,0.46880802743927175,,,0.5787753425176194,False
+ampicillin,B_snp_cluster_cv,tier2 vs tier1,DeLong,logreg: tier2 vs tier1,,0.009913748886056784,delta_auc,6.518513787996785,7.100741151746101e-11,,,2.9586421465608757e-10,True
+ampicillin,B_snp_cluster_cv,tier2 vs tier1,DeLong,random_forest: tier2 vs tier1,,0.008838274897459586,delta_auc,6.25992880784959,3.8515326061787497e-10,,,1.328114691785776e-09,True
+ampicillin,B_snp_cluster_cv,tier2 vs tier1,DeLong,xgboost: tier2 vs tier1,,0.01156246621802115,delta_auc,7.6140857388668435,2.655644778645456e-14,,,1.327822389322728e-13,True
+ampicillin,B_snp_cluster_cv,tier2 vs tier1,DeLong,lightgbm: tier2 vs tier1,,0.01351551920597216,delta_auc,8.041647209193187,8.863877682188533e-16,,,4.665198780099228e-15,True

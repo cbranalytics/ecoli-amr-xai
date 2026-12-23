@@ -1,0 +1,39 @@
+{
+  "pdg_release": "PDG000000004.6484",
+  "source_file": "PDG000000004.6484.amr.metadata.tsv",
+  "cluster_file": "PDG000000004.6484.reference_target.all_isolates.tsv",
+  "generated": "2026-12-02T00:38:09.942451",
+  "completeness": {
+    "n_isolates": 598007,
+    "n_biosamples": 597858,
+    "n_ast_nonnull": 11107,
+    "n_amr_genotypes": 597989,
+    "n_snp_cluster": 386596,
+    "n_unique_snp_clusters": 60303,
+    "n_valid_year": 496142,
+    "n_valid_country": 519825,
+    "n_countries": 186,
+    "n_ast_real_biosamples": 8753,
+    "n_ast_tokens_nd": 36843,
+    "n_conflict_dropped": 8,
+    "n_ast_long_rows": 134900,
+    "n_ast_long_biosamples": 8753
+  },
+  "phenotype_vocabulary": {
+    "S": 103430,
+    "ND": 36843,
+    "R": 28899,
+    "I": 2514,
+    "DD": 54,
+    "NS": 21
+  },
+  "selected_drugs": [
+    "ciprofloxacin",
+    "ceftriaxone",
+    "gentamicin",
+    "trimethoprim-sulfamethoxazole",
+    "ampicillin"
+  ],
+  "has_mutation_driven": true,
+  "has_acquired_gene_driven": true
+}

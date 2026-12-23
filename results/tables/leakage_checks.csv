@@ -1,0 +1,101 @@
+antibiotic,check,value,passed
+ciprofloxacin,A_random_cv fold0: BioSample overlap,0,True
+ciprofloxacin,A_random_cv fold1: BioSample overlap,0,True
+ciprofloxacin,A_random_cv fold2: BioSample overlap,0,True
+ciprofloxacin,A_random_cv fold3: BioSample overlap,0,True
+ciprofloxacin,A_random_cv fold4: BioSample overlap,0,True
+ciprofloxacin,B_snp_cluster_cv fold0: BioSample overlap,0,True
+ciprofloxacin,B_snp_cluster_cv fold0: SNP-cluster overlap,0,True
+ciprofloxacin,B_snp_cluster_cv fold1: BioSample overlap,0,True
+ciprofloxacin,B_snp_cluster_cv fold1: SNP-cluster overlap,0,True
+ciprofloxacin,B_snp_cluster_cv fold2: BioSample overlap,0,True
+ciprofloxacin,B_snp_cluster_cv fold2: SNP-cluster overlap,0,True
+ciprofloxacin,B_snp_cluster_cv fold3: BioSample overlap,0,True
+ciprofloxacin,B_snp_cluster_cv fold3: SNP-cluster overlap,0,True
+ciprofloxacin,B_snp_cluster_cv fold4: BioSample overlap,0,True
+ciprofloxacin,B_snp_cluster_cv fold4: SNP-cluster overlap,0,True
+ciprofloxacin,C_temporal: BioSample overlap,0,True
+ciprofloxacin,D_geographic: BioSample overlap,0,True
+ciprofloxacin,D_geographic: BioProject overlap,0,True
+ciprofloxacin,A: unassigned isolates,0,True
+ciprofloxacin,B: unassigned isolates,0,True
+ceftriaxone,A_random_cv fold0: BioSample overlap,0,True
+ceftriaxone,A_random_cv fold1: BioSample overlap,0,True
+ceftriaxone,A_random_cv fold2: BioSample overlap,0,True
+ceftriaxone,A_random_cv fold3: BioSample overlap,0,True
+ceftriaxone,A_random_cv fold4: BioSample overlap,0,True
+ceftriaxone,B_snp_cluster_cv fold0: BioSample overlap,0,True
+ceftriaxone,B_snp_cluster_cv fold0: SNP-cluster overlap,0,True
+ceftriaxone,B_snp_cluster_cv fold1: BioSample overlap,0,True
+ceftriaxone,B_snp_cluster_cv fold1: SNP-cluster overlap,0,True
+ceftriaxone,B_snp_cluster_cv fold2: BioSample overlap,0,True
+ceftriaxone,B_snp_cluster_cv fold2: SNP-cluster overlap,0,True
+ceftriaxone,B_snp_cluster_cv fold3: BioSample overlap,0,True
+ceftriaxone,B_snp_cluster_cv fold3: SNP-cluster overlap,0,True
+ceftriaxone,B_snp_cluster_cv fold4: BioSample overlap,0,True
+ceftriaxone,B_snp_cluster_cv fold4: SNP-cluster overlap,0,True
+ceftriaxone,C_temporal: BioSample overlap,0,True
+ceftriaxone,D_geographic: BioSample overlap,0,True
+ceftriaxone,D_geographic: BioProject overlap,0,True
+ceftriaxone,A: unassigned isolates,0,True
+ceftriaxone,B: unassigned isolates,0,True
+gentamicin,A_random_cv fold0: BioSample overlap,0,True
+gentamicin,A_random_cv fold1: BioSample overlap,0,True
+gentamicin,A_random_cv fold2: BioSample overlap,0,True
+gentamicin,A_random_cv fold3: BioSample overlap,0,True
+gentamicin,A_random_cv fold4: BioSample overlap,0,True
+gentamicin,B_snp_cluster_cv fold0: BioSample overlap,0,True
+gentamicin,B_snp_cluster_cv fold0: SNP-cluster overlap,0,True
+gentamicin,B_snp_cluster_cv fold1: BioSample overlap,0,True
+gentamicin,B_snp_cluster_cv fold1: SNP-cluster overlap,0,True
+gentamicin,B_snp_cluster_cv fold2: BioSample overlap,0,True
+gentamicin,B_snp_cluster_cv fold2: SNP-cluster overlap,0,True
+gentamicin,B_snp_cluster_cv fold3: BioSample overlap,0,True
+gentamicin,B_snp_cluster_cv fold3: SNP-cluster overlap,0,True
+gentamicin,B_snp_cluster_cv fold4: BioSample overlap,0,True
+gentamicin,B_snp_cluster_cv fold4: SNP-cluster overlap,0,True
+gentamicin,C_temporal: BioSample overlap,0,True
+gentamicin,D_geographic: BioSample overlap,0,True
+gentamicin,D_geographic: BioProject overlap,0,True
+gentamicin,A: unassigned isolates,0,True
+gentamicin,B: unassigned isolates,0,True
+trimethoprim-sulfamethoxazole,A_random_cv fold0: BioSample overlap,0,True
+trimethoprim-sulfamethoxazole,A_random_cv fold1: BioSample overlap,0,True
+trimethoprim-sulfamethoxazole,A_random_cv fold2: BioSample overlap,0,True
+trimethoprim-sulfamethoxazole,A_random_cv fold3: BioSample overlap,0,True
+trimethoprim-sulfamethoxazole,A_random_cv fold4: BioSample overlap,0,True
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv fold0: BioSample overlap,0,True
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv fold0: SNP-cluster overlap,0,True
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv fold1: BioSample overlap,0,True
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv fold1: SNP-cluster overlap,0,True
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv fold2: BioSample overlap,0,True
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv fold2: SNP-cluster overlap,0,True
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv fold3: BioSample overlap,0,True
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv fold3: SNP-cluster overlap,0,True
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv fold4: BioSample overlap,0,True
+trimethoprim-sulfamethoxazole,B_snp_cluster_cv fold4: SNP-cluster overlap,0,True
+trimethoprim-sulfamethoxazole,C_temporal: BioSample overlap,0,True
+trimethoprim-sulfamethoxazole,D_geographic: BioSample overlap,0,True
+trimethoprim-sulfamethoxazole,D_geographic: BioProject overlap,0,True
+trimethoprim-sulfamethoxazole,A: unassigned isolates,0,True
+trimethoprim-sulfamethoxazole,B: unassigned isolates,0,True
+ampicillin,A_random_cv fold0: BioSample overlap,0,True
+ampicillin,A_random_cv fold1: BioSample overlap,0,True
+ampicillin,A_random_cv fold2: BioSample overlap,0,True
+ampicillin,A_random_cv fold3: BioSample overlap,0,True
+ampicillin,A_random_cv fold4: BioSample overlap,0,True
+ampicillin,B_snp_cluster_cv fold0: BioSample overlap,0,True
+ampicillin,B_snp_cluster_cv fold0: SNP-cluster overlap,0,True
+ampicillin,B_snp_cluster_cv fold1: BioSample overlap,0,True
+ampicillin,B_snp_cluster_cv fold1: SNP-cluster overlap,0,True
+ampicillin,B_snp_cluster_cv fold2: BioSample overlap,0,True
+ampicillin,B_snp_cluster_cv fold2: SNP-cluster overlap,0,True
+ampicillin,B_snp_cluster_cv fold3: BioSample overlap,0,True
+ampicillin,B_snp_cluster_cv fold3: SNP-cluster overlap,0,True
+ampicillin,B_snp_cluster_cv fold4: BioSample overlap,0,True
+ampicillin,B_snp_cluster_cv fold4: SNP-cluster overlap,0,True
+ampicillin,C_temporal: BioSample overlap,0,True
+ampicillin,D_geographic: BioSample overlap,0,True
+ampicillin,D_geographic: BioProject overlap,0,True
+ampicillin,A: unassigned isolates,0,True
+ampicillin,B: unassigned isolates,0,True

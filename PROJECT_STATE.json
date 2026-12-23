@@ -1,0 +1,283 @@
+{
+  "project": "Ecoli_AMR_XAI",
+  "seed": 42,
+  "env_path": "~/amr_ecoli_ml/.venv/bin/python",
+  "completed_sessions": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    "8A"
+  ],
+  "gates": {
+    "session_0_env_passed": true,
+    "session_1_data_audit_passed": true,
+    "session_2_splits_passed": true,
+    "session_3_features_passed": true,
+    "session_4_models_passed": true,
+    "session_5_stats_passed": true,
+    "session_6_shap_wetlab_passed": true,
+    "session_7_figures_manuscript_passed": true,
+    "session_8a_manuscript_comp_only_passed": true
+  },
+  "artifacts": {
+    "raw_amr_metadata": "data/raw/PDG000000004.6484.amr.metadata.tsv",
+    "raw_cluster_assignments": "data/raw/PDG000000004.6484.reference_target.all_isolates.tsv",
+    "raw_checksums": "data/raw/SHA256SUMS",
+    "isolates_clean": "data/processed/isolates_clean.parquet",
+    "ast_long": "data/processed/ast_long.parquet",
+    "antibiotic_feasibility_summary": "data/audit/antibiotic_feasibility_summary.csv",
+    "geographic_temporal_summary": "data/audit/geographic_temporal_summary.csv",
+    "country_summary": "data/audit/country_summary.csv",
+    "audit_summary": "data/audit/audit_summary.json",
+    "feasibility_report": "data/audit/feasibility_report.md",
+    "modeling_primary": "data/processed/modeling_primary.parquet",
+    "modeling_sensitivity_I_as_R": "data/processed/modeling_sensitivity_I_as_R.parquet",
+    "cohort_flow_diagram_counts": "results/tables/cohort_flow_diagram_counts.csv",
+    "split_diagnostics": "results/tables/split_diagnostics.csv",
+    "split_selection_log": "results/tables/split_selection_log.csv",
+    "leakage_checks": "results/tables/leakage_checks.csv",
+    "session2_manifest": "data/processed/session2_manifest.json",
+    "splits": {
+      "ciprofloxacin": "data/splits/ciprofloxacin_splits.parquet",
+      "ceftriaxone": "data/splits/ceftriaxone_splits.parquet",
+      "gentamicin": "data/splits/gentamicin_splits.parquet",
+      "trimethoprim-sulfamethoxazole": "data/splits/trimethoprim-sulfamethoxazole_splits.parquet",
+      "ampicillin": "data/splits/ampicillin_splits.parquet"
+    },
+    "genotype_long": "data/processed/features/genotype_long.parquet",
+    "feature_catalog": "data/processed/features/feature_catalog.csv",
+    "feature_manifest": "data/processed/features/feature_manifest.json",
+    "feature_tier_summary": "results/tables/feature_tier_summary.csv",
+    "feature_matrices": {
+      "ciprofloxacin": {
+        "tier1_acquired_only": "data/processed/features/ciprofloxacin__tier1_acquired_only.npz",
+        "tier2_acquired_plus_point": "data/processed/features/ciprofloxacin__tier2_acquired_plus_point.npz",
+        "tier3_full_engineered": "data/processed/features/ciprofloxacin__tier3_full_engineered.npz"
+      },
+      "ceftriaxone": {
+        "tier1_acquired_only": "data/processed/features/ceftriaxone__tier1_acquired_only.npz",
+        "tier2_acquired_plus_point": "data/processed/features/ceftriaxone__tier2_acquired_plus_point.npz",
+        "tier3_full_engineered": "data/processed/features/ceftriaxone__tier3_full_engineered.npz"
+      },
+      "gentamicin": {
+        "tier1_acquired_only": "data/processed/features/gentamicin__tier1_acquired_only.npz",
+        "tier2_acquired_plus_point": "data/processed/features/gentamicin__tier2_acquired_plus_point.npz",
+        "tier3_full_engineered": "data/processed/features/gentamicin__tier3_full_engineered.npz"
+      },
+      "trimethoprim-sulfamethoxazole": {
+        "tier1_acquired_only": "data/processed/features/trimethoprim-sulfamethoxazole__tier1_acquired_only.npz",
+        "tier2_acquired_plus_point": "data/processed/features/trimethoprim-sulfamethoxazole__tier2_acquired_plus_point.npz",
+        "tier3_full_engineered": "data/processed/features/trimethoprim-sulfamethoxazole__tier3_full_engineered.npz"
+      },
+      "ampicillin": {
+        "tier1_acquired_only": "data/processed/features/ampicillin__tier1_acquired_only.npz",
+        "tier2_acquired_plus_point": "data/processed/features/ampicillin__tier2_acquired_plus_point.npz",
+        "tier3_full_engineered": "data/processed/features/ampicillin__tier3_full_engineered.npz"
+      }
+    },
+    "all_predictions": "results/tables/all_predictions.parquet",
+    "calibrated_predictions": "results/tables/calibrated_predictions.parquet",
+    "model_performance_summary": "results/tables/model_performance_summary.csv",
+    "hyperparameters_selected": "results/tables/hyperparameters_selected.csv",
+    "session4_meta": "results/tables/session4_meta.json",
+    "saved_models": {
+      "trimethoprim-sulfamethoxazole": {
+        "tier2/B_snp_cluster_cv/fold0": "models/trimethoprim-sulfamethoxazole__xgboost__tier2__B_snp_cluster_cv__fold0.joblib",
+        "tier2/B_snp_cluster_cv/fold1": "models/trimethoprim-sulfamethoxazole__xgboost__tier2__B_snp_cluster_cv__fold1.joblib",
+        "tier2/B_snp_cluster_cv/fold2": "models/trimethoprim-sulfamethoxazole__xgboost__tier2__B_snp_cluster_cv__fold2.joblib",
+        "tier2/B_snp_cluster_cv/fold3": "models/trimethoprim-sulfamethoxazole__xgboost__tier2__B_snp_cluster_cv__fold3.joblib",
+        "tier2/B_snp_cluster_cv/fold4": "models/trimethoprim-sulfamethoxazole__xgboost__tier2__B_snp_cluster_cv__fold4.joblib",
+        "tier2/C_temporal/fold0": "models/trimethoprim-sulfamethoxazole__xgboost__tier2__C_temporal__fold0.joblib",
+        "tier2/D_geographic/fold0": "models/trimethoprim-sulfamethoxazole__xgboost__tier2__D_geographic__fold0.joblib",
+        "tier3/B_snp_cluster_cv/fold0": "models/trimethoprim-sulfamethoxazole__xgboost__tier3__B_snp_cluster_cv__fold0.joblib",
+        "tier3/B_snp_cluster_cv/fold1": "models/trimethoprim-sulfamethoxazole__xgboost__tier3__B_snp_cluster_cv__fold1.joblib",
+        "tier3/B_snp_cluster_cv/fold2": "models/trimethoprim-sulfamethoxazole__xgboost__tier3__B_snp_cluster_cv__fold2.joblib",
+        "tier3/B_snp_cluster_cv/fold3": "models/trimethoprim-sulfamethoxazole__xgboost__tier3__B_snp_cluster_cv__fold3.joblib",
+        "tier3/B_snp_cluster_cv/fold4": "models/trimethoprim-sulfamethoxazole__xgboost__tier3__B_snp_cluster_cv__fold4.joblib",
+        "tier3/C_temporal/fold0": "models/trimethoprim-sulfamethoxazole__xgboost__tier3__C_temporal__fold0.joblib",
+        "tier3/D_geographic/fold0": "models/trimethoprim-sulfamethoxazole__xgboost__tier3__D_geographic__fold0.joblib"
+      },
+      "ciprofloxacin": {
+        "tier2/B_snp_cluster_cv/fold0": "models/ciprofloxacin__random_forest__tier2__B_snp_cluster_cv__fold0.joblib",
+        "tier2/B_snp_cluster_cv/fold1": "models/ciprofloxacin__random_forest__tier2__B_snp_cluster_cv__fold1.joblib",
+        "tier2/B_snp_cluster_cv/fold2": "models/ciprofloxacin__random_forest__tier2__B_snp_cluster_cv__fold2.joblib",
+        "tier2/B_snp_cluster_cv/fold3": "models/ciprofloxacin__random_forest__tier2__B_snp_cluster_cv__fold3.joblib",
+        "tier2/B_snp_cluster_cv/fold4": "models/ciprofloxacin__random_forest__tier2__B_snp_cluster_cv__fold4.joblib",
+        "tier2/C_temporal/fold0": "models/ciprofloxacin__random_forest__tier2__C_temporal__fold0.joblib",
+        "tier2/D_geographic/fold0": "models/ciprofloxacin__random_forest__tier2__D_geographic__fold0.joblib",
+        "tier3/B_snp_cluster_cv/fold0": "models/ciprofloxacin__random_forest__tier3__B_snp_cluster_cv__fold0.joblib",
+        "tier3/B_snp_cluster_cv/fold1": "models/ciprofloxacin__random_forest__tier3__B_snp_cluster_cv__fold1.joblib",
+        "tier3/B_snp_cluster_cv/fold2": "models/ciprofloxacin__random_forest__tier3__B_snp_cluster_cv__fold2.joblib",
+        "tier3/B_snp_cluster_cv/fold3": "models/ciprofloxacin__random_forest__tier3__B_snp_cluster_cv__fold3.joblib",
+        "tier3/B_snp_cluster_cv/fold4": "models/ciprofloxacin__random_forest__tier3__B_snp_cluster_cv__fold4.joblib",
+        "tier3/C_temporal/fold0": "models/ciprofloxacin__random_forest__tier3__C_temporal__fold0.joblib",
+        "tier3/D_geographic/fold0": "models/ciprofloxacin__random_forest__tier3__D_geographic__fold0.joblib"
+      },
+      "ampicillin": {
+        "tier2/B_snp_cluster_cv/fold0": "models/ampicillin__xgboost__tier2__B_snp_cluster_cv__fold0.joblib",
+        "tier2/B_snp_cluster_cv/fold1": "models/ampicillin__xgboost__tier2__B_snp_cluster_cv__fold1.joblib",
+        "tier2/B_snp_cluster_cv/fold2": "models/ampicillin__xgboost__tier2__B_snp_cluster_cv__fold2.joblib",
+        "tier2/B_snp_cluster_cv/fold3": "models/ampicillin__xgboost__tier2__B_snp_cluster_cv__fold3.joblib",
+        "tier2/B_snp_cluster_cv/fold4": "models/ampicillin__xgboost__tier2__B_snp_cluster_cv__fold4.joblib",
+        "tier2/C_temporal/fold0": "models/ampicillin__xgboost__tier2__C_temporal__fold0.joblib",
+        "tier2/D_geographic/fold0": "models/ampicillin__xgboost__tier2__D_geographic__fold0.joblib",
+        "tier3/B_snp_cluster_cv/fold0": "models/ampicillin__xgboost__tier3__B_snp_cluster_cv__fold0.joblib",
+        "tier3/B_snp_cluster_cv/fold1": "models/ampicillin__xgboost__tier3__B_snp_cluster_cv__fold1.joblib",
+        "tier3/B_snp_cluster_cv/fold2": "models/ampicillin__xgboost__tier3__B_snp_cluster_cv__fold2.joblib",
+        "tier3/B_snp_cluster_cv/fold3": "models/ampicillin__xgboost__tier3__B_snp_cluster_cv__fold3.joblib",
+        "tier3/B_snp_cluster_cv/fold4": "models/ampicillin__xgboost__tier3__B_snp_cluster_cv__fold4.joblib",
+        "tier3/C_temporal/fold0": "models/ampicillin__xgboost__tier3__C_temporal__fold0.joblib",
+        "tier3/D_geographic/fold0": "models/ampicillin__xgboost__tier3__D_geographic__fold0.joblib"
+      },
+      "gentamicin": {
+        "tier2/B_snp_cluster_cv/fold0": "models/gentamicin__random_forest__tier2__B_snp_cluster_cv__fold0.joblib",
+        "tier2/B_snp_cluster_cv/fold1": "models/gentamicin__random_forest__tier2__B_snp_cluster_cv__fold1.joblib",
+        "tier2/B_snp_cluster_cv/fold2": "models/gentamicin__random_forest__tier2__B_snp_cluster_cv__fold2.joblib",
+        "tier2/B_snp_cluster_cv/fold3": "models/gentamicin__random_forest__tier2__B_snp_cluster_cv__fold3.joblib",
+        "tier2/B_snp_cluster_cv/fold4": "models/gentamicin__random_forest__tier2__B_snp_cluster_cv__fold4.joblib",
+        "tier2/C_temporal/fold0": "models/gentamicin__random_forest__tier2__C_temporal__fold0.joblib",
+        "tier2/D_geographic/fold0": "models/gentamicin__random_forest__tier2__D_geographic__fold0.joblib",
+        "tier3/B_snp_cluster_cv/fold0": "models/gentamicin__random_forest__tier3__B_snp_cluster_cv__fold0.joblib",
+        "tier3/B_snp_cluster_cv/fold1": "models/gentamicin__random_forest__tier3__B_snp_cluster_cv__fold1.joblib",
+        "tier3/B_snp_cluster_cv/fold2": "models/gentamicin__random_forest__tier3__B_snp_cluster_cv__fold2.joblib",
+        "tier3/B_snp_cluster_cv/fold3": "models/gentamicin__random_forest__tier3__B_snp_cluster_cv__fold3.joblib",
+        "tier3/B_snp_cluster_cv/fold4": "models/gentamicin__random_forest__tier3__B_snp_cluster_cv__fold4.joblib",
+        "tier3/C_temporal/fold0": "models/gentamicin__random_forest__tier3__C_temporal__fold0.joblib",
+        "tier3/D_geographic/fold0": "models/gentamicin__random_forest__tier3__D_geographic__fold0.joblib"
+      },
+      "ceftriaxone": {
+        "tier2/B_snp_cluster_cv/fold0": "models/ceftriaxone__xgboost__tier2__B_snp_cluster_cv__fold0.joblib",
+        "tier2/B_snp_cluster_cv/fold1": "models/ceftriaxone__xgboost__tier2__B_snp_cluster_cv__fold1.joblib",
+        "tier2/B_snp_cluster_cv/fold2": "models/ceftriaxone__xgboost__tier2__B_snp_cluster_cv__fold2.joblib",
+        "tier2/B_snp_cluster_cv/fold3": "models/ceftriaxone__xgboost__tier2__B_snp_cluster_cv__fold3.joblib",
+        "tier2/B_snp_cluster_cv/fold4": "models/ceftriaxone__xgboost__tier2__B_snp_cluster_cv__fold4.joblib",
+        "tier2/C_temporal/fold0": "models/ceftriaxone__xgboost__tier2__C_temporal__fold0.joblib",
+        "tier2/D_geographic/fold0": "models/ceftriaxone__xgboost__tier2__D_geographic__fold0.joblib",
+        "tier3/B_snp_cluster_cv/fold0": "models/ceftriaxone__xgboost__tier3__B_snp_cluster_cv__fold0.joblib",
+        "tier3/B_snp_cluster_cv/fold1": "models/ceftriaxone__xgboost__tier3__B_snp_cluster_cv__fold1.joblib",
+        "tier3/B_snp_cluster_cv/fold2": "models/ceftriaxone__xgboost__tier3__B_snp_cluster_cv__fold2.joblib",
+        "tier3/B_snp_cluster_cv/fold3": "models/ceftriaxone__xgboost__tier3__B_snp_cluster_cv__fold3.joblib",
+        "tier3/B_snp_cluster_cv/fold4": "models/ceftriaxone__xgboost__tier3__B_snp_cluster_cv__fold4.joblib",
+        "tier3/C_temporal/fold0": "models/ceftriaxone__xgboost__tier3__C_temporal__fold0.joblib",
+        "tier3/D_geographic/fold0": "models/ceftriaxone__xgboost__tier3__D_geographic__fold0.joblib"
+      }
+    },
+    "master_performance_table": "results/tables/master_performance_table.csv",
+    "leakage_inflation_table": "results/tables/leakage_inflation_table.csv",
+    "feature_ablation_table": "results/tables/feature_ablation_table.csv",
+    "calibration_table": "results/tables/calibration_table.csv",
+    "statistical_tests": "results/tables/statistical_tests.csv",
+    "intermediate_sensitivity": "results/tables/intermediate_sensitivity.csv",
+    "headline_numbers": "results/tables/headline_numbers.json",
+    "shap_stability": "results/shap/shap_stability_summary.csv",
+    "discordant_error_analysis": "results/shap/discordant_error_analysis.csv",
+    "wetlab_pcr_targets": "results/wetlab/wetlab_pcr_target_recommendations.csv",
+    "shap_fold_agreement_pairs": "results/shap/shap_fold_agreement_pairs.csv",
+    "discordant_isolates": "results/shap/discordant_isolates.csv",
+    "wetlab_panel_coverage": "results/wetlab/wetlab_panel_coverage.csv",
+    "wetlab_expected_concordance_2x2": "results/wetlab/wetlab_expected_concordance_2x2.csv",
+    "shap_importance_long": "results/shap/shap_feature_importance_long.parquet",
+    "shap_computation_log": "results/shap/shap_computation_log.csv",
+    "shap_models_used": "results/shap/shap_models_used.csv",
+    "wetlab_protocol_guide": "results/wetlab/wetlab_protocol_guide.md",
+    "shap_arrays_dir": "results/shap/arrays",
+    "figures": {
+      "fig1_cohort_and_study_design": [
+        "results/figures/fig1_cohort_and_study_design.png",
+        "results/figures/fig1_cohort_and_study_design.pdf"
+      ],
+      "fig2_leakage_inflation_benchmark": [
+        "results/figures/fig2_leakage_inflation_benchmark.png",
+        "results/figures/fig2_leakage_inflation_benchmark.pdf"
+      ],
+      "fig3_feature_ablation_and_baselines": [
+        "results/figures/fig3_feature_ablation_and_baselines.png",
+        "results/figures/fig3_feature_ablation_and_baselines.pdf"
+      ],
+      "fig4_clinical_errors_and_calibration": [
+        "results/figures/fig4_clinical_errors_and_calibration.png",
+        "results/figures/fig4_clinical_errors_and_calibration.pdf"
+      ],
+      "fig5_shap_summary_and_stability": [
+        "results/figures/fig5_shap_summary_and_stability.png",
+        "results/figures/fig5_shap_summary_and_stability.pdf"
+      ],
+      "fig6_discordance_and_wetlab_targets": [
+        "results/figures/fig6_discordance_and_wetlab_targets.png",
+        "results/figures/fig6_discordance_and_wetlab_targets.pdf"
+      ]
+    },
+    "supplementary_tables": "results/Supplementary_Tables.xlsx",
+    "manuscript_draft": "manuscript/Methods_and_Results_Draft.md",
+    "reproducibility_manifest": "REPRODUCIBILITY_MANIFEST.md",
+    "run_all": "run_all.sh",
+    "manuscript_comp_only_docx": "manuscript/Manuscript_1_Computational_Only.docx",
+    "manuscript_builder": "src/09_build_manuscript_comp_only.py",
+    "session8a_gate": "src/verify_session8a.py"
+  },
+  "selected_drugs": [
+    "ciprofloxacin",
+    "ceftriaxone",
+    "gentamicin",
+    "trimethoprim-sulfamethoxazole",
+    "ampicillin"
+  ],
+  "pdg_release": "PDG000000004.6484",
+  "split_choices": {
+    "ampicillin": {
+      "C_cutoff_year": 2023,
+      "D_holdout": "region:Canada"
+    },
+    "ceftriaxone": {
+      "C_cutoff_year": 2020,
+      "D_holdout": "region:Canada"
+    },
+    "ciprofloxacin": {
+      "C_cutoff_year": 2023,
+      "D_holdout": "region:non-USA (all international BioProjects)"
+    },
+    "gentamicin": {
+      "C_cutoff_year": 2023,
+      "D_holdout": "region:Canada"
+    },
+    "trimethoprim-sulfamethoxazole": {
+      "C_cutoff_year": 2023,
+      "D_holdout": "region:Canada"
+    }
+  },
+  "feature_tiers": [
+    "tier1_acquired_only",
+    "tier2_acquired_plus_point",
+    "tier3_full_engineered"
+  ],
+  "top_tree_model": {
+    "trimethoprim-sulfamethoxazole": "xgboost",
+    "ciprofloxacin": "random_forest",
+    "ampicillin": "xgboost",
+    "gentamicin": "random_forest",
+    "ceftriaxone": "xgboost"
+  },
+  "shap_explained_model": {
+    "ciprofloxacin": "xgboost",
+    "ceftriaxone": "xgboost",
+    "gentamicin": "xgboost",
+    "trimethoprim-sulfamethoxazole": "xgboost",
+    "ampicillin": "xgboost"
+  },
+  "pipeline_complete": true,
+  "pending_external": [
+    "wet-lab PCR/AST validation of 40-50 local isolates (manuscript placeholders)"
+  ],
+  "manuscript_1": {
+    "status": "computational-only draft ready; author/affiliation/funding placeholders and [VERIFY_CITATION] items pending",
+    "main_text_words": 4623,
+    "figures": 6,
+    "tables": 4,
+    "references": 38
+  }
+}

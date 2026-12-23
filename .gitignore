@@ -1,0 +1,18 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+# large or regenerable data (archived on Zenodo)
+data/raw/*.tsv
+data/processed/
+data/splits/
+models/
+results/shap/arrays/
+results/shap/*.parquet
+results/tables/*.parquet
+results/tables/_session4_partial/
+logs/
+# local notes and manuscripts
+EXECUTION_LOG.md
+manuscript/
+~$*

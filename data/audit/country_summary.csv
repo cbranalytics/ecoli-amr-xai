@@ -1,0 +1,188 @@
+country,income_group,south_asia,n_isolates_total,n_biosamples_with_ast,n_biosamples_selected_drugs
+USA,HIC,False,205778,6031,6028
+Canada,HIC,False,16583,1292,1292
+Netherlands,HIC,False,13127,508,338
+Mexico,LMIC (approx.),False,1031,154,154
+(missing),missing,False,78182,131,131
+Thailand,LMIC (approx.),False,3400,108,87
+Germany,HIC,False,10142,91,90
+Australia,HIC,False,16625,89,89
+Brazil,LMIC (approx.),False,1813,63,63
+Pakistan,South Asia,True,1728,60,57
+Portugal,HIC,False,1261,39,39
+Zambia,LMIC (approx.),False,238,36,36
+Ireland,HIC,False,2453,31,20
+Guadeloupe,HIC,False,197,28,28
+Algeria,LMIC (approx.),False,137,25,25
+Chile,HIC,False,1602,13,13
+Greece,HIC,False,216,8,8
+Nepal,South Asia,True,274,8,8
+Nigeria,LMIC (approx.),False,998,7,7
+Kazakhstan,LMIC (approx.),False,17,6,6
+Egypt,LMIC (approx.),False,485,5,5
+Ecuador,LMIC (approx.),False,2424,4,4
+Tunisia,LMIC (approx.),False,208,3,3
+South Africa,LMIC (approx.),False,1846,2,2
+India,South Asia,True,4130,2,2
+France,HIC,False,12580,1,0
+Botswana,LMIC (approx.),False,650,1,1
+China,LMIC (approx.),False,27454,1,1
+Hong Kong,HIC,False,321,1,1
+United Arab Emirates,HIC,False,461,1,1
+Spain,HIC,False,4775,1,1
+Sweden,HIC,False,3173,1,1
+Taiwan,HIC,False,771,1,1
+Italy,HIC,False,2460,1,1
+Burundi,LMIC (approx.),False,22,0,0
+Croatia,HIC,False,188,0,0
+Cuba,LMIC (approx.),False,36,0,0
+Burkina Faso,LMIC (approx.),False,83,0,0
+Bulgaria,HIC,False,100,0,0
+Brunei,HIC,False,1,0,0
+Bosnia and Herzegovina,LMIC (approx.),False,2,0,0
+Bhutan,South Asia,True,27,0,0
+Cameroon,LMIC (approx.),False,152,0,0
+Cambodia,LMIC (approx.),False,1443,0,0
+Austria,HIC,False,366,0,0
+Bahrain,HIC,False,56,0,0
+Baltic Sea,LMIC (approx.),False,30,0,0
+Belgium,HIC,False,5690,0,0
+Benin,LMIC (approx.),False,51,0,0
+Bangladesh,South Asia,True,4975,0,0
+Belarus,LMIC (approx.),False,1,0,0
+Bolivia,LMIC (approx.),False,77,0,0
+Atlantic Ocean,LMIC (approx.),False,1,0,0
+Albania,LMIC (approx.),False,18,0,0
+Afghanistan,South Asia,True,98,0,0
+Argentina,LMIC (approx.),False,602,0,0
+Armenia,LMIC (approx.),False,9,0,0
+Antarctica,LMIC (approx.),False,12,0,0
+Angola,LMIC (approx.),False,2,0,0
+Georgia,LMIC (approx.),False,21,0,0
+Gaza Strip,LMIC (approx.),False,8,0,0
+Gambia,LMIC (approx.),False,676,0,0
+Gabon,LMIC (approx.),False,10,0,0
+France and Algeria,LMIC (approx.),False,1,0,0
+French Guiana,HIC,False,3,0,0
+Fiji,LMIC (approx.),False,293,0,0
+Finland,HIC,False,853,0,0
+Djibouti,LMIC (approx.),False,1,0,0
+Dominican Republic,LMIC (approx.),False,77,0,0
+Ethiopia,LMIC (approx.),False,975,0,0
+Estonia,HIC,False,293,0,0
+Czechia,HIC,False,1637,0,0
+Czechoslovakia,LMIC (approx.),False,10,0,0
+Democratic Republic of the Congo,LMIC (approx.),False,30,0,0
+Denmark,HIC,False,8316,0,0
+Cote d'Ivoire,LMIC (approx.),False,1,0,0
+Costa Rica,LMIC (approx.),False,165,0,0
+Colombia,LMIC (approx.),False,549,0,0
+Central African Republic,LMIC (approx.),False,158,0,0
+Czech Republic,HIC,False,2609,0,0
+Cyprus,HIC,False,52,0,0
+Iran,LMIC (approx.),False,84,0,0
+Guyana,HIC,False,255,0,0
+Hungary,HIC,False,744,0,0
+Honduras,LMIC (approx.),False,49,0,0
+Haiti,LMIC (approx.),False,11,0,0
+Guinea,LMIC (approx.),False,50,0,0
+Greenland,HIC,False,23,0,0
+Guatemala,LMIC (approx.),False,1555,0,0
+Guinea-Bissau,LMIC (approx.),False,27,0,0
+"Germany, , Tübingen",LMIC (approx.),False,13,0,0
+Kuwait,HIC,False,100,0,0
+Kosovo,LMIC (approx.),False,5,0,0
+Korea,LMIC (approx.),False,20,0,0
+Kenya,LMIC (approx.),False,4545,0,0
+Kyrgyzstan,LMIC (approx.),False,1,0,0
+Laos,LMIC (approx.),False,493,0,0
+Latvia,HIC,False,152,0,0
+Lebanon,LMIC (approx.),False,794,0,0
+Macedonia,LMIC (approx.),False,4,0,0
+Madagascar,LMIC (approx.),False,1052,0,0
+Malawi,LMIC (approx.),False,5365,0,0
+Malaysia,LMIC (approx.),False,284,0,0
+Liberia,LMIC (approx.),False,1,0,0
+Libya,LMIC (approx.),False,5,0,0
+Lithuania,HIC,False,98,0,0
+Luxembourg,HIC,False,16,0,0
+Mauritius,LMIC (approx.),False,1,0,0
+Malta,HIC,False,9,0,0
+Mali,LMIC (approx.),False,349,0,0
+Maldives,South Asia,True,120,0,0
+Montenegro,LMIC (approx.),False,6,0,0
+Indonesia,LMIC (approx.),False,714,0,0
+Iraq,LMIC (approx.),False,19,0,0
+Iceland,HIC,False,15,0,0
+Israel,HIC,False,1074,0,0
+Jamaica,LMIC (approx.),False,1,0,0
+Japan,HIC,False,12962,0,0
+Jordan,LMIC (approx.),False,169,0,0
+"Germany, B6, Tübingen",LMIC (approx.),False,1,0,0
+"Germany, B5, Tübingen",LMIC (approx.),False,1,0,0
+Ghana,LMIC (approx.),False,653,0,0
+"Germany, B4, Tübingen",LMIC (approx.),False,5,0,0
+Niger,LMIC (approx.),False,324,0,0
+Nicaragua,LMIC (approx.),False,2,0,0
+New Zealand,HIC,False,6655,0,0
+New Caledonia,HIC,False,41,0,0
+Namibia,LMIC (approx.),False,19,0,0
+Morocco,LMIC (approx.),False,93,0,0
+Mozambique,LMIC (approx.),False,358,0,0
+Myanmar,LMIC (approx.),False,134,0,0
+Mongolia,LMIC (approx.),False,49,0,0
+Moldova,LMIC (approx.),False,1,0,0
+Mayotte,HIC,False,36,0,0
+Oman,HIC,False,83,0,0
+Pacific Ocean,LMIC (approx.),False,1,0,0
+Panama,HIC,False,20,0,0
+Papua New Guinea,LMIC (approx.),False,4,0,0
+Norway,HIC,False,4722,0,0
+Reunion,HIC,False,93,0,0
+Romania,HIC,False,454,0,0
+Rwanda,LMIC (approx.),False,204,0,0
+Russia,HIC,False,873,0,0
+Samoa,LMIC (approx.),False,3,0,0
+Sao Tome and Principe,LMIC (approx.),False,108,0,0
+Saudi Arabia,HIC,False,175,0,0
+Saint Kitts and Nevis,HIC,False,5,0,0
+Paraguay,LMIC (approx.),False,262,0,0
+Peru,LMIC (approx.),False,1029,0,0
+Philippines,LMIC (approx.),False,17,0,0
+Poland,HIC,False,917,0,0
+Puerto Rico,HIC,False,5,0,0
+Qatar,HIC,False,503,0,0
+Republic of the Congo,LMIC (approx.),False,1,0,0
+OUTPATIENT,LMIC (approx.),False,1,0,0
+South Sudan,LMIC (approx.),False,7,0,0
+South Korea,HIC,False,1882,0,0
+Somalia,LMIC (approx.),False,4,0,0
+Slovenia,HIC,False,1796,0,0
+Singapore,HIC,False,2410,0,0
+Slovakia,HIC,False,91,0,0
+Serbia,LMIC (approx.),False,21,0,0
+Senegal,LMIC (approx.),False,240,0,0
+Syria,LMIC (approx.),False,2,0,0
+Switzerland,HIC,False,4432,0,0
+Swaziland,LMIC (approx.),False,15,0,0
+Tajikistan,LMIC (approx.),False,1,0,0
+Tanzania,LMIC (approx.),False,1823,0,0
+Svalbard,LMIC (approx.),False,4,0,0
+Sudan,LMIC (approx.),False,19,0,0
+Sri Lanka,South Asia,True,74,0,0
+Turkey,LMIC (approx.),False,465,0,0
+Tonga,LMIC (approx.),False,3,0,0
+Togo,LMIC (approx.),False,155,0,0
+USSR,LMIC (approx.),False,43,0,0
+Uganda,LMIC (approx.),False,877,0,0
+Ukraine,LMIC (approx.),False,71,0,0
+United Kingdom,HIC,False,84837,0,0
+UAE,LMIC (approx.),False,27,0,0
+Uruguay,HIC,False,82,0,0
+Uzbekistan,LMIC (approx.),False,4,0,0
+Viet Nam,LMIC (approx.),False,1061,0,0
+Venezuela,LMIC (approx.),False,51,0,0
+West Bank,LMIC (approx.),False,17,0,0
+Zaire,LMIC (approx.),False,1,0,0
+Zimbabwe,LMIC (approx.),False,107,0,0
+not determined,LMIC (approx.),False,28,0,0

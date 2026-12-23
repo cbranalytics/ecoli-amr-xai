@@ -1,0 +1,47 @@
+{
+  "title": "Leakage-aware explainable AMR prediction in Escherichia coli: analysis code",
+  "upload_type": "software",
+  "description": "<p>Background: Machine-learning (ML) models that predict antimicrobial resistance (AMR) from bacterial genomes frequently report near-perfect accuracy, but they are rarely validated against population structure, compared with rule-based genotyping, or judged by the very major error (VME) and major error (ME) criteria used to approve susceptibility tests. We benchmarked these issues in Escherichia coli.</p><p>Methods: We analysed 8,224 E. coli isolates with AMRFinderPlus genotypes and resistant/susceptible phenotypes for 5 antibiotics (ciprofloxacin, ceftriaxone, gentamicin, trimethoprim-sulfamethoxazole, ampicillin) from NCBI Pathogen Detection release PDG000000004.6484. A rule-based genotypic baseline and four ML models (L2 logistic regression, random forest, XGBoost, LightGBM) were trained on three nested feature tiers (acquired genes; plus chromosomal point mutations; plus engineered features) and evaluated under random, SNP-cluster-grouped, temporal and geographic validation with 1,000-resample bootstrap confidence intervals, DeLong and McNemar tests, probability calibration and exact SHAP stability analysis.</p><p>Results: Under SNP-cluster cross-validation the best models reached ROC-AUC 0.983–0.990, yet VME was 3.9–5.3% against the 1.5% regulatory limit. Adding point mutations raised ciprofloxacin ROC-AUC by 0.069–0.077 (versus ≤0.014 for other drugs), and logistic regression matched tree ensembles in 19 of 20 comparisons. Random versus SNP-cluster inflation of ROC-AUC was negligible (≤0.0007), but on a geographic holdout ciprofloxacin VME rose from 5.2% (SNP-cluster CV) to 27.5%. No configuration among 264 met the VME limit with confidence. Top-15 SHAP Jaccard stability was 0.51–0.79 across folds and 0.39–0.69 externally; 92 highly ranked features were cross-class co-resistance hitchhikers. Between 37.8% and 88.7% of very major errors carried no catalogued determinant.</p><p>Conclusions: For mutation-driven resistance, feature representation matters more than algorithm choice. High ROC-AUC does not imply clinical readiness: VME, calibration and explanations can degrade under geographic shift, and stable SHAP drivers must be separated from lineage- and plasmid-linked hitchhikers before genomic AST is deployed.</p><p>This record archives the analysis code (GitHub release). Derived data, results and trained models are in the companion Zenodo dataset record. Input data: NCBI Pathogen Detection, Escherichia coli/Shigella release PDG000000004.6484 (not redistributed; checksums and download script included). All work is computational.</p>",
+  "creators": [
+    {
+      "name": "Ullah, Arif",
+      "affiliation": "Department of Microbiology, The University of Haripur, Haripur, Khyber Pakhtunkhwa, Pakistan"
+    },
+    {
+      "name": "Imran, Muhammad",
+      "affiliation": "Institute of Biochemistry and Biotechnology, University of Veterinary and Animal Sciences, Lahore, Punjab, Pakistan"
+    },
+    {
+      "name": "Muhammad, Javed",
+      "affiliation": "Department of Microbiology, The University of Haripur, Haripur, Khyber Pakhtunkhwa, Pakistan"
+    },
+    {
+      "name": "Ahmad, Waqas",
+      "affiliation": "Department of Microbiology, The University of Haripur, Haripur, Khyber Pakhtunkhwa, Pakistan"
+    }
+  ],
+  "keywords": [
+    "Escherichia coli",
+    "Drug Resistance, Bacterial",
+    "Machine Learning",
+    "Whole Genome Sequencing",
+    "Fluoroquinolones",
+    "Microbial Sensitivity Tests",
+    "SHAP",
+    "antimicrobial resistance prediction",
+    "data leakage"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "publication_date": "2026-12-10",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Escherichia_coli_Shigella/PDG000000004.6484/",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Code is MIT-licensed."
+}

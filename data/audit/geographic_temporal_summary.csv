@@ -1,0 +1,2396 @@
+country,collection_year,n_isolates_total,n_biosamples_with_ast,n_biosamples_selected_drugs,south_asia,income_group,pre_post_cutoff
+(missing),1900,111,0,0,False,missing,pre
+(missing),1917,1,0,0,False,missing,pre
+(missing),1931,2,0,0,False,missing,pre
+(missing),1944,1,0,0,False,missing,pre
+(missing),1945,1,0,0,False,missing,pre
+(missing),1947,7,0,0,False,missing,pre
+(missing),1950,2,0,0,False,missing,pre
+(missing),1952,3,0,0,False,missing,pre
+(missing),1954,2,0,0,False,missing,pre
+(missing),1960,1,0,0,False,missing,pre
+(missing),1961,1,0,0,False,missing,pre
+(missing),1963,1,0,0,False,missing,pre
+(missing),1965,1,0,0,False,missing,pre
+(missing),1968,1,0,0,False,missing,pre
+(missing),1969,1,0,0,False,missing,pre
+(missing),1971,1,0,0,False,missing,pre
+(missing),1973,1,0,0,False,missing,pre
+(missing),1976,1,0,0,False,missing,pre
+(missing),1977,1,0,0,False,missing,pre
+(missing),1980,4,0,0,False,missing,pre
+(missing),1981,14,0,0,False,missing,pre
+(missing),1982,1,0,0,False,missing,pre
+(missing),1983,5,0,0,False,missing,pre
+(missing),1984,1,0,0,False,missing,pre
+(missing),1985,1,0,0,False,missing,pre
+(missing),1987,3,0,0,False,missing,pre
+(missing),1988,3,0,0,False,missing,pre
+(missing),1989,3,0,0,False,missing,pre
+(missing),1990,12,0,0,False,missing,pre
+(missing),1991,2,0,0,False,missing,pre
+(missing),1993,1,0,0,False,missing,pre
+(missing),1994,2,0,0,False,missing,pre
+(missing),1996,1,0,0,False,missing,pre
+(missing),1997,11,0,0,False,missing,pre
+(missing),1998,3,0,0,False,missing,pre
+(missing),1999,3,0,0,False,missing,pre
+(missing),2000,2,0,0,False,missing,pre
+(missing),2001,17,0,0,False,missing,pre
+(missing),2002,16,0,0,False,missing,pre
+(missing),2003,19,0,0,False,missing,pre
+(missing),2004,7,0,0,False,missing,pre
+(missing),2005,15,0,0,False,missing,pre
+(missing),2006,52,0,0,False,missing,pre
+(missing),2007,8,0,0,False,missing,pre
+(missing),2008,20,0,0,False,missing,pre
+(missing),2009,22,0,0,False,missing,pre
+(missing),2010,66,0,0,False,missing,pre
+(missing),2011,35,0,0,False,missing,pre
+(missing),2012,75,1,1,False,missing,pre
+(missing),2013,50,3,3,False,missing,pre
+(missing),2014,123,0,0,False,missing,pre
+(missing),2015,84,0,0,False,missing,pre
+(missing),2016,356,0,0,False,missing,pre
+(missing),2017,647,1,1,False,missing,pre
+(missing),2018,550,0,0,False,missing,pre
+(missing),2019,565,4,4,False,missing,pre
+(missing),2020,710,3,3,False,missing,pre
+(missing),2021,695,5,5,False,missing,pre
+(missing),2022,452,0,0,False,missing,pre
+(missing),2023,2181,0,0,False,missing,post
+(missing),2024,3062,0,0,False,missing,post
+(missing),2025,141,8,8,False,missing,post
+(missing),2026,29,0,0,False,missing,post
+(missing),,67973,106,106,False,missing,missing
+Afghanistan,2007,1,0,0,True,South Asia,pre
+Afghanistan,2010,1,0,0,True,South Asia,pre
+Afghanistan,2011,1,0,0,True,South Asia,pre
+Afghanistan,2013,1,0,0,True,South Asia,pre
+Afghanistan,2015,4,0,0,True,South Asia,pre
+Afghanistan,2018,2,0,0,True,South Asia,pre
+Afghanistan,2019,88,0,0,True,South Asia,pre
+Albania,2020,8,0,0,False,LMIC (approx.),pre
+Albania,2024,10,0,0,False,LMIC (approx.),post
+Algeria,2016,3,0,0,False,LMIC (approx.),pre
+Algeria,2017,1,0,0,False,LMIC (approx.),pre
+Algeria,2020,6,0,0,False,LMIC (approx.),pre
+Algeria,2021,3,0,0,False,LMIC (approx.),pre
+Algeria,2022,69,0,0,False,LMIC (approx.),pre
+Algeria,2023,24,21,21,False,LMIC (approx.),post
+Algeria,2024,8,0,0,False,LMIC (approx.),post
+Algeria,2025,19,0,0,False,LMIC (approx.),post
+Algeria,,4,4,4,False,LMIC (approx.),missing
+Angola,2011,1,0,0,False,LMIC (approx.),pre
+Angola,2014,1,0,0,False,LMIC (approx.),pre
+Antarctica,2008,1,0,0,False,LMIC (approx.),pre
+Antarctica,2010,8,0,0,False,LMIC (approx.),pre
+Antarctica,2023,3,0,0,False,LMIC (approx.),post
+Argentina,1988,1,0,0,False,LMIC (approx.),pre
+Argentina,1989,17,0,0,False,LMIC (approx.),pre
+Argentina,1998,9,0,0,False,LMIC (approx.),pre
+Argentina,1999,3,0,0,False,LMIC (approx.),pre
+Argentina,2000,14,0,0,False,LMIC (approx.),pre
+Argentina,2001,2,0,0,False,LMIC (approx.),pre
+Argentina,2002,5,0,0,False,LMIC (approx.),pre
+Argentina,2003,4,0,0,False,LMIC (approx.),pre
+Argentina,2004,6,0,0,False,LMIC (approx.),pre
+Argentina,2005,13,0,0,False,LMIC (approx.),pre
+Argentina,2006,11,0,0,False,LMIC (approx.),pre
+Argentina,2007,13,0,0,False,LMIC (approx.),pre
+Argentina,2008,19,0,0,False,LMIC (approx.),pre
+Argentina,2009,16,0,0,False,LMIC (approx.),pre
+Argentina,2010,15,0,0,False,LMIC (approx.),pre
+Argentina,2011,22,0,0,False,LMIC (approx.),pre
+Argentina,2012,9,0,0,False,LMIC (approx.),pre
+Argentina,2013,9,0,0,False,LMIC (approx.),pre
+Argentina,2014,18,0,0,False,LMIC (approx.),pre
+Argentina,2015,23,0,0,False,LMIC (approx.),pre
+Argentina,2016,65,0,0,False,LMIC (approx.),pre
+Argentina,2017,38,0,0,False,LMIC (approx.),pre
+Argentina,2018,5,0,0,False,LMIC (approx.),pre
+Argentina,2019,6,0,0,False,LMIC (approx.),pre
+Argentina,2020,159,0,0,False,LMIC (approx.),pre
+Argentina,2021,19,0,0,False,LMIC (approx.),pre
+Argentina,2022,57,0,0,False,LMIC (approx.),pre
+Argentina,2023,1,0,0,False,LMIC (approx.),post
+Argentina,,23,0,0,False,LMIC (approx.),missing
+Armenia,2019,8,0,0,False,LMIC (approx.),pre
+Armenia,2021,1,0,0,False,LMIC (approx.),pre
+Atlantic Ocean,2018,1,0,0,False,LMIC (approx.),pre
+Australia,1986,3,0,0,False,HIC,pre
+Australia,1987,1,0,0,False,HIC,pre
+Australia,1988,1,0,0,False,HIC,pre
+Australia,1989,2,0,0,False,HIC,pre
+Australia,1990,1,0,0,False,HIC,pre
+Australia,1991,2,0,0,False,HIC,pre
+Australia,1993,6,0,0,False,HIC,pre
+Australia,1994,5,0,0,False,HIC,pre
+Australia,1995,11,0,0,False,HIC,pre
+Australia,1996,9,0,0,False,HIC,pre
+Australia,1997,3,0,0,False,HIC,pre
+Australia,1998,5,0,0,False,HIC,pre
+Australia,1999,25,0,0,False,HIC,pre
+Australia,2000,6,0,0,False,HIC,pre
+Australia,2001,43,0,0,False,HIC,pre
+Australia,2002,17,0,0,False,HIC,pre
+Australia,2003,4,0,0,False,HIC,pre
+Australia,2004,8,0,0,False,HIC,pre
+Australia,2005,14,0,0,False,HIC,pre
+Australia,2006,352,0,0,False,HIC,pre
+Australia,2007,262,0,0,False,HIC,pre
+Australia,2008,162,0,0,False,HIC,pre
+Australia,2009,301,0,0,False,HIC,pre
+Australia,2010,167,0,0,False,HIC,pre
+Australia,2011,178,0,0,False,HIC,pre
+Australia,2012,381,0,0,False,HIC,pre
+Australia,2013,507,0,0,False,HIC,pre
+Australia,2014,543,0,0,False,HIC,pre
+Australia,2015,605,0,0,False,HIC,pre
+Australia,2016,809,0,0,False,HIC,pre
+Australia,2017,1659,0,0,False,HIC,pre
+Australia,2018,1935,0,0,False,HIC,pre
+Australia,2019,2463,0,0,False,HIC,pre
+Australia,2020,1274,0,0,False,HIC,pre
+Australia,2021,777,0,0,False,HIC,pre
+Australia,2022,1170,0,0,False,HIC,pre
+Australia,2023,1046,89,89,False,HIC,post
+Australia,2024,258,0,0,False,HIC,post
+Australia,2025,201,0,0,False,HIC,post
+Australia,2026,129,0,0,False,HIC,post
+Australia,,1280,0,0,False,HIC,missing
+Austria,1992,1,0,0,False,HIC,pre
+Austria,2008,1,0,0,False,HIC,pre
+Austria,2009,1,0,0,False,HIC,pre
+Austria,2013,3,0,0,False,HIC,pre
+Austria,2015,19,0,0,False,HIC,pre
+Austria,2016,61,0,0,False,HIC,pre
+Austria,2017,1,0,0,False,HIC,pre
+Austria,2018,19,0,0,False,HIC,pre
+Austria,2019,61,0,0,False,HIC,pre
+Austria,2020,93,0,0,False,HIC,pre
+Austria,2021,7,0,0,False,HIC,pre
+Austria,2022,37,0,0,False,HIC,pre
+Austria,2023,52,0,0,False,HIC,post
+Austria,2025,1,0,0,False,HIC,post
+Austria,,9,0,0,False,HIC,missing
+Bahrain,1967,1,0,0,False,HIC,pre
+Bahrain,2018,55,0,0,False,HIC,pre
+Baltic Sea,2021,17,0,0,False,LMIC (approx.),pre
+Baltic Sea,2022,13,0,0,False,LMIC (approx.),pre
+Bangladesh,1980,8,0,0,True,South Asia,pre
+Bangladesh,1983,1,0,0,True,South Asia,pre
+Bangladesh,1984,1,0,0,True,South Asia,pre
+Bangladesh,1985,2,0,0,True,South Asia,pre
+Bangladesh,1986,3,0,0,True,South Asia,pre
+Bangladesh,1987,1,0,0,True,South Asia,pre
+Bangladesh,1988,14,0,0,True,South Asia,pre
+Bangladesh,1990,2,0,0,True,South Asia,pre
+Bangladesh,2001,2,0,0,True,South Asia,pre
+Bangladesh,2002,4,0,0,True,South Asia,pre
+Bangladesh,2005,4,0,0,True,South Asia,pre
+Bangladesh,2006,11,0,0,True,South Asia,pre
+Bangladesh,2007,42,0,0,True,South Asia,pre
+Bangladesh,2008,201,0,0,True,South Asia,pre
+Bangladesh,2009,219,0,0,True,South Asia,pre
+Bangladesh,2010,153,0,0,True,South Asia,pre
+Bangladesh,2011,8,0,0,True,South Asia,pre
+Bangladesh,2012,20,0,0,True,South Asia,pre
+Bangladesh,2013,15,0,0,True,South Asia,pre
+Bangladesh,2014,15,0,0,True,South Asia,pre
+Bangladesh,2015,116,0,0,True,South Asia,pre
+Bangladesh,2016,355,0,0,True,South Asia,pre
+Bangladesh,2017,264,0,0,True,South Asia,pre
+Bangladesh,2018,416,0,0,True,South Asia,pre
+Bangladesh,2019,1872,0,0,True,South Asia,pre
+Bangladesh,2020,119,0,0,True,South Asia,pre
+Bangladesh,2021,49,0,0,True,South Asia,pre
+Bangladesh,2022,212,0,0,True,South Asia,pre
+Bangladesh,2023,217,0,0,True,South Asia,post
+Bangladesh,2024,224,0,0,True,South Asia,post
+Bangladesh,2025,120,0,0,True,South Asia,post
+Bangladesh,2026,7,0,0,True,South Asia,post
+Bangladesh,,278,0,0,True,South Asia,missing
+Belarus,2019,1,0,0,False,LMIC (approx.),pre
+Belgium,1967,1,0,0,False,HIC,pre
+Belgium,1984,1,0,0,False,HIC,pre
+Belgium,1985,10,0,0,False,HIC,pre
+Belgium,1986,1,0,0,False,HIC,pre
+Belgium,1987,3,0,0,False,HIC,pre
+Belgium,1989,2,0,0,False,HIC,pre
+Belgium,1990,11,0,0,False,HIC,pre
+Belgium,1991,3,0,0,False,HIC,pre
+Belgium,1992,1,0,0,False,HIC,pre
+Belgium,1993,1,0,0,False,HIC,pre
+Belgium,1994,3,0,0,False,HIC,pre
+Belgium,1995,11,0,0,False,HIC,pre
+Belgium,1996,1,0,0,False,HIC,pre
+Belgium,2000,34,0,0,False,HIC,pre
+Belgium,2001,6,0,0,False,HIC,pre
+Belgium,2003,7,0,0,False,HIC,pre
+Belgium,2004,22,0,0,False,HIC,pre
+Belgium,2005,54,0,0,False,HIC,pre
+Belgium,2006,11,0,0,False,HIC,pre
+Belgium,2007,3,0,0,False,HIC,pre
+Belgium,2008,16,0,0,False,HIC,pre
+Belgium,2009,21,0,0,False,HIC,pre
+Belgium,2010,59,0,0,False,HIC,pre
+Belgium,2011,35,0,0,False,HIC,pre
+Belgium,2012,54,0,0,False,HIC,pre
+Belgium,2013,93,0,0,False,HIC,pre
+Belgium,2014,123,0,0,False,HIC,pre
+Belgium,2015,336,0,0,False,HIC,pre
+Belgium,2016,144,0,0,False,HIC,pre
+Belgium,2017,441,0,0,False,HIC,pre
+Belgium,2018,766,0,0,False,HIC,pre
+Belgium,2019,549,0,0,False,HIC,pre
+Belgium,2020,250,0,0,False,HIC,pre
+Belgium,2021,248,0,0,False,HIC,pre
+Belgium,2022,101,0,0,False,HIC,pre
+Belgium,2023,451,0,0,False,HIC,post
+Belgium,2024,493,0,0,False,HIC,post
+Belgium,2025,448,0,0,False,HIC,post
+Belgium,2026,477,0,0,False,HIC,post
+Belgium,,399,0,0,False,HIC,missing
+Benin,2019,17,0,0,False,LMIC (approx.),pre
+Benin,2020,12,0,0,False,LMIC (approx.),pre
+Benin,2021,1,0,0,False,LMIC (approx.),pre
+Benin,2022,7,0,0,False,LMIC (approx.),pre
+Benin,2023,14,0,0,False,LMIC (approx.),post
+Bhutan,2023,27,0,0,True,South Asia,post
+Bolivia,2007,7,0,0,False,LMIC (approx.),pre
+Bolivia,2008,1,0,0,False,LMIC (approx.),pre
+Bolivia,2013,8,0,0,False,LMIC (approx.),pre
+Bolivia,2014,25,0,0,False,LMIC (approx.),pre
+Bolivia,2016,16,0,0,False,LMIC (approx.),pre
+Bolivia,2018,18,0,0,False,LMIC (approx.),pre
+Bolivia,2019,2,0,0,False,LMIC (approx.),pre
+Bosnia and Herzegovina,2019,2,0,0,False,LMIC (approx.),pre
+Botswana,2012,1,1,1,False,LMIC (approx.),pre
+Botswana,2020,641,0,0,False,LMIC (approx.),pre
+Botswana,2022,8,0,0,False,LMIC (approx.),pre
+Brazil,1964,2,0,0,False,LMIC (approx.),pre
+Brazil,1965,1,0,0,False,LMIC (approx.),pre
+Brazil,1966,1,0,0,False,LMIC (approx.),pre
+Brazil,1974,3,0,0,False,LMIC (approx.),pre
+Brazil,1976,1,0,0,False,LMIC (approx.),pre
+Brazil,1977,4,0,0,False,LMIC (approx.),pre
+Brazil,1979,4,0,0,False,LMIC (approx.),pre
+Brazil,1980,1,0,0,False,LMIC (approx.),pre
+Brazil,1983,1,0,0,False,LMIC (approx.),pre
+Brazil,1985,7,0,0,False,LMIC (approx.),pre
+Brazil,1986,1,0,0,False,LMIC (approx.),pre
+Brazil,1989,22,0,0,False,LMIC (approx.),pre
+Brazil,1990,2,0,0,False,LMIC (approx.),pre
+Brazil,1991,1,0,0,False,LMIC (approx.),pre
+Brazil,1994,3,0,0,False,LMIC (approx.),pre
+Brazil,1997,2,0,0,False,LMIC (approx.),pre
+Brazil,1998,2,0,0,False,LMIC (approx.),pre
+Brazil,1999,4,0,0,False,LMIC (approx.),pre
+Brazil,2000,9,0,0,False,LMIC (approx.),pre
+Brazil,2001,4,0,0,False,LMIC (approx.),pre
+Brazil,2002,2,0,0,False,LMIC (approx.),pre
+Brazil,2003,6,0,0,False,LMIC (approx.),pre
+Brazil,2004,8,8,8,False,LMIC (approx.),pre
+Brazil,2005,2,0,0,False,LMIC (approx.),pre
+Brazil,2007,2,1,1,False,LMIC (approx.),pre
+Brazil,2008,4,2,2,False,LMIC (approx.),pre
+Brazil,2009,3,0,0,False,LMIC (approx.),pre
+Brazil,2010,15,2,2,False,LMIC (approx.),pre
+Brazil,2011,5,0,0,False,LMIC (approx.),pre
+Brazil,2012,57,1,1,False,LMIC (approx.),pre
+Brazil,2013,86,4,4,False,LMIC (approx.),pre
+Brazil,2014,50,1,1,False,LMIC (approx.),pre
+Brazil,2015,75,11,11,False,LMIC (approx.),pre
+Brazil,2016,107,3,3,False,LMIC (approx.),pre
+Brazil,2017,110,0,0,False,LMIC (approx.),pre
+Brazil,2018,93,4,4,False,LMIC (approx.),pre
+Brazil,2019,384,22,22,False,LMIC (approx.),pre
+Brazil,2020,198,0,0,False,LMIC (approx.),pre
+Brazil,2021,192,0,0,False,LMIC (approx.),pre
+Brazil,2022,95,0,0,False,LMIC (approx.),pre
+Brazil,2023,97,4,4,False,LMIC (approx.),post
+Brazil,2024,21,0,0,False,LMIC (approx.),post
+Brazil,2025,14,0,0,False,LMIC (approx.),post
+Brazil,2026,2,0,0,False,LMIC (approx.),post
+Brazil,,110,0,0,False,LMIC (approx.),missing
+Brunei,2016,1,0,0,False,HIC,pre
+Bulgaria,2008,1,0,0,False,HIC,pre
+Bulgaria,2012,1,0,0,False,HIC,pre
+Bulgaria,2013,1,0,0,False,HIC,pre
+Bulgaria,2014,6,0,0,False,HIC,pre
+Bulgaria,2015,2,0,0,False,HIC,pre
+Bulgaria,2016,10,0,0,False,HIC,pre
+Bulgaria,2018,12,0,0,False,HIC,pre
+Bulgaria,2019,20,0,0,False,HIC,pre
+Bulgaria,2020,23,0,0,False,HIC,pre
+Bulgaria,2021,9,0,0,False,HIC,pre
+Bulgaria,2022,12,0,0,False,HIC,pre
+Bulgaria,,3,0,0,False,HIC,missing
+Burkina Faso,2006,1,0,0,False,LMIC (approx.),pre
+Burkina Faso,2008,4,0,0,False,LMIC (approx.),pre
+Burkina Faso,2018,8,0,0,False,LMIC (approx.),pre
+Burkina Faso,2019,10,0,0,False,LMIC (approx.),pre
+Burkina Faso,2020,51,0,0,False,LMIC (approx.),pre
+Burkina Faso,2021,5,0,0,False,LMIC (approx.),pre
+Burkina Faso,2022,1,0,0,False,LMIC (approx.),pre
+Burkina Faso,2023,3,0,0,False,LMIC (approx.),post
+Burundi,1990,1,0,0,False,LMIC (approx.),pre
+Burundi,2024,21,0,0,False,LMIC (approx.),post
+Cambodia,2008,31,0,0,False,LMIC (approx.),pre
+Cambodia,2009,32,0,0,False,LMIC (approx.),pre
+Cambodia,2010,43,0,0,False,LMIC (approx.),pre
+Cambodia,2011,126,0,0,False,LMIC (approx.),pre
+Cambodia,2012,1,0,0,False,LMIC (approx.),pre
+Cambodia,2013,3,0,0,False,LMIC (approx.),pre
+Cambodia,2014,3,0,0,False,LMIC (approx.),pre
+Cambodia,2015,7,0,0,False,LMIC (approx.),pre
+Cambodia,2016,248,0,0,False,LMIC (approx.),pre
+Cambodia,2017,18,0,0,False,LMIC (approx.),pre
+Cambodia,2018,2,0,0,False,LMIC (approx.),pre
+Cambodia,2019,284,0,0,False,LMIC (approx.),pre
+Cambodia,2020,4,0,0,False,LMIC (approx.),pre
+Cambodia,2021,25,0,0,False,LMIC (approx.),pre
+Cambodia,2022,488,0,0,False,LMIC (approx.),pre
+Cambodia,2024,4,0,0,False,LMIC (approx.),post
+Cambodia,,124,0,0,False,LMIC (approx.),missing
+Cameroon,2016,7,0,0,False,LMIC (approx.),pre
+Cameroon,2020,4,0,0,False,LMIC (approx.),pre
+Cameroon,2021,1,0,0,False,LMIC (approx.),pre
+Cameroon,2022,76,0,0,False,LMIC (approx.),pre
+Cameroon,2023,57,0,0,False,LMIC (approx.),post
+Cameroon,2024,7,0,0,False,LMIC (approx.),post
+Canada,1905,22,0,0,False,HIC,pre
+Canada,1977,1,0,0,False,HIC,pre
+Canada,1980,3,0,0,False,HIC,pre
+Canada,1982,2,0,0,False,HIC,pre
+Canada,1983,1,0,0,False,HIC,pre
+Canada,1984,1,0,0,False,HIC,pre
+Canada,1985,2,0,0,False,HIC,pre
+Canada,1987,3,0,0,False,HIC,pre
+Canada,1988,28,0,0,False,HIC,pre
+Canada,1989,2,0,0,False,HIC,pre
+Canada,1990,8,0,0,False,HIC,pre
+Canada,1991,3,0,0,False,HIC,pre
+Canada,1992,7,0,0,False,HIC,pre
+Canada,1993,5,0,0,False,HIC,pre
+Canada,1994,2,0,0,False,HIC,pre
+Canada,1995,36,0,0,False,HIC,pre
+Canada,1996,60,0,0,False,HIC,pre
+Canada,1997,51,0,0,False,HIC,pre
+Canada,1998,14,0,0,False,HIC,pre
+Canada,1999,7,0,0,False,HIC,pre
+Canada,2000,19,0,0,False,HIC,pre
+Canada,2001,23,0,0,False,HIC,pre
+Canada,2002,25,0,0,False,HIC,pre
+Canada,2003,62,0,0,False,HIC,pre
+Canada,2004,29,0,0,False,HIC,pre
+Canada,2005,31,0,0,False,HIC,pre
+Canada,2006,92,0,0,False,HIC,pre
+Canada,2007,203,0,0,False,HIC,pre
+Canada,2008,242,0,0,False,HIC,pre
+Canada,2009,171,0,0,False,HIC,pre
+Canada,2010,259,0,0,False,HIC,pre
+Canada,2011,391,0,0,False,HIC,pre
+Canada,2012,1067,100,100,False,HIC,pre
+Canada,2013,3587,1028,1028,False,HIC,pre
+Canada,2014,1265,0,0,False,HIC,pre
+Canada,2015,1023,0,0,False,HIC,pre
+Canada,2016,861,0,0,False,HIC,pre
+Canada,2017,1107,148,148,False,HIC,pre
+Canada,2018,1089,10,10,False,HIC,pre
+Canada,2019,915,0,0,False,HIC,pre
+Canada,2020,555,0,0,False,HIC,pre
+Canada,2021,660,0,0,False,HIC,pre
+Canada,2022,728,0,0,False,HIC,pre
+Canada,2023,933,4,4,False,HIC,post
+Canada,2024,328,0,0,False,HIC,post
+Canada,2025,258,2,2,False,HIC,post
+Canada,2026,3,0,0,False,HIC,post
+Canada,,399,0,0,False,HIC,missing
+Central African Republic,2022,154,0,0,False,LMIC (approx.),pre
+Central African Republic,2023,4,0,0,False,LMIC (approx.),post
+Chile,1986,11,0,0,False,HIC,pre
+Chile,1988,1,0,0,False,HIC,pre
+Chile,1989,1,0,0,False,HIC,pre
+Chile,1995,2,0,0,False,HIC,pre
+Chile,1996,2,0,0,False,HIC,pre
+Chile,1997,3,0,0,False,HIC,pre
+Chile,2000,4,0,0,False,HIC,pre
+Chile,2003,16,0,0,False,HIC,pre
+Chile,2004,1,0,0,False,HIC,pre
+Chile,2005,2,0,0,False,HIC,pre
+Chile,2006,1,0,0,False,HIC,pre
+Chile,2007,8,0,0,False,HIC,pre
+Chile,2008,3,0,0,False,HIC,pre
+Chile,2009,10,0,0,False,HIC,pre
+Chile,2010,40,0,0,False,HIC,pre
+Chile,2011,14,0,0,False,HIC,pre
+Chile,2012,3,0,0,False,HIC,pre
+Chile,2013,4,0,0,False,HIC,pre
+Chile,2014,1,0,0,False,HIC,pre
+Chile,2016,3,0,0,False,HIC,pre
+Chile,2017,10,0,0,False,HIC,pre
+Chile,2018,73,0,0,False,HIC,pre
+Chile,2019,497,0,0,False,HIC,pre
+Chile,2020,104,0,0,False,HIC,pre
+Chile,2021,55,4,4,False,HIC,pre
+Chile,2022,328,9,9,False,HIC,pre
+Chile,2023,230,0,0,False,HIC,post
+Chile,2024,38,0,0,False,HIC,post
+Chile,2025,2,0,0,False,HIC,post
+Chile,,135,0,0,False,HIC,missing
+China,1952,2,0,0,False,LMIC (approx.),pre
+China,1954,3,0,0,False,LMIC (approx.),pre
+China,1956,19,0,0,False,LMIC (approx.),pre
+China,1958,4,0,0,False,LMIC (approx.),pre
+China,1959,15,0,0,False,LMIC (approx.),pre
+China,1960,3,0,0,False,LMIC (approx.),pre
+China,1962,2,0,0,False,LMIC (approx.),pre
+China,1964,7,0,0,False,LMIC (approx.),pre
+China,1965,33,0,0,False,LMIC (approx.),pre
+China,1975,1,0,0,False,LMIC (approx.),pre
+China,1976,1,0,0,False,LMIC (approx.),pre
+China,1979,3,0,0,False,LMIC (approx.),pre
+China,1980,6,0,0,False,LMIC (approx.),pre
+China,1981,12,0,0,False,LMIC (approx.),pre
+China,1982,2,0,0,False,LMIC (approx.),pre
+China,1983,5,0,0,False,LMIC (approx.),pre
+China,1984,5,0,0,False,LMIC (approx.),pre
+China,1986,2,0,0,False,LMIC (approx.),pre
+China,1987,3,0,0,False,LMIC (approx.),pre
+China,1988,1,0,0,False,LMIC (approx.),pre
+China,1989,1,0,0,False,LMIC (approx.),pre
+China,1991,1,0,0,False,LMIC (approx.),pre
+China,1992,1,0,0,False,LMIC (approx.),pre
+China,1995,28,0,0,False,LMIC (approx.),pre
+China,1996,2,0,0,False,LMIC (approx.),pre
+China,1997,2,0,0,False,LMIC (approx.),pre
+China,1998,5,0,0,False,LMIC (approx.),pre
+China,1999,6,0,0,False,LMIC (approx.),pre
+China,2000,17,0,0,False,LMIC (approx.),pre
+China,2001,6,0,0,False,LMIC (approx.),pre
+China,2002,60,0,0,False,LMIC (approx.),pre
+China,2003,28,0,0,False,LMIC (approx.),pre
+China,2004,43,0,0,False,LMIC (approx.),pre
+China,2005,79,0,0,False,LMIC (approx.),pre
+China,2006,135,0,0,False,LMIC (approx.),pre
+China,2007,124,0,0,False,LMIC (approx.),pre
+China,2008,117,0,0,False,LMIC (approx.),pre
+China,2009,169,0,0,False,LMIC (approx.),pre
+China,2010,252,0,0,False,LMIC (approx.),pre
+China,2011,448,0,0,False,LMIC (approx.),pre
+China,2012,754,0,0,False,LMIC (approx.),pre
+China,2013,510,1,1,False,LMIC (approx.),pre
+China,2014,655,0,0,False,LMIC (approx.),pre
+China,2015,949,0,0,False,LMIC (approx.),pre
+China,2016,1782,0,0,False,LMIC (approx.),pre
+China,2017,2023,0,0,False,LMIC (approx.),pre
+China,2018,1848,0,0,False,LMIC (approx.),pre
+China,2019,2694,0,0,False,LMIC (approx.),pre
+China,2020,2285,0,0,False,LMIC (approx.),pre
+China,2021,3776,0,0,False,LMIC (approx.),pre
+China,2022,1811,0,0,False,LMIC (approx.),pre
+China,2023,3531,0,0,False,LMIC (approx.),post
+China,2024,1501,0,0,False,LMIC (approx.),post
+China,2025,551,0,0,False,LMIC (approx.),post
+China,2026,6,0,0,False,LMIC (approx.),post
+China,,1125,0,0,False,LMIC (approx.),missing
+Colombia,1900,13,0,0,False,LMIC (approx.),pre
+Colombia,2000,1,0,0,False,LMIC (approx.),pre
+Colombia,2008,4,0,0,False,LMIC (approx.),pre
+Colombia,2009,5,0,0,False,LMIC (approx.),pre
+Colombia,2010,4,0,0,False,LMIC (approx.),pre
+Colombia,2011,6,0,0,False,LMIC (approx.),pre
+Colombia,2012,15,0,0,False,LMIC (approx.),pre
+Colombia,2013,6,0,0,False,LMIC (approx.),pre
+Colombia,2014,13,0,0,False,LMIC (approx.),pre
+Colombia,2015,9,0,0,False,LMIC (approx.),pre
+Colombia,2016,20,0,0,False,LMIC (approx.),pre
+Colombia,2017,14,0,0,False,LMIC (approx.),pre
+Colombia,2018,2,0,0,False,LMIC (approx.),pre
+Colombia,2019,117,0,0,False,LMIC (approx.),pre
+Colombia,2020,113,0,0,False,LMIC (approx.),pre
+Colombia,2021,68,0,0,False,LMIC (approx.),pre
+Colombia,2022,66,0,0,False,LMIC (approx.),pre
+Colombia,2023,24,0,0,False,LMIC (approx.),post
+Colombia,2024,49,0,0,False,LMIC (approx.),post
+Costa Rica,1990,1,0,0,False,LMIC (approx.),pre
+Costa Rica,2002,6,0,0,False,LMIC (approx.),pre
+Costa Rica,2003,5,0,0,False,LMIC (approx.),pre
+Costa Rica,2004,6,0,0,False,LMIC (approx.),pre
+Costa Rica,2005,3,0,0,False,LMIC (approx.),pre
+Costa Rica,2006,5,0,0,False,LMIC (approx.),pre
+Costa Rica,2007,6,0,0,False,LMIC (approx.),pre
+Costa Rica,2008,9,0,0,False,LMIC (approx.),pre
+Costa Rica,2009,5,0,0,False,LMIC (approx.),pre
+Costa Rica,2010,3,0,0,False,LMIC (approx.),pre
+Costa Rica,2013,15,0,0,False,LMIC (approx.),pre
+Costa Rica,2014,1,0,0,False,LMIC (approx.),pre
+Costa Rica,2015,4,0,0,False,LMIC (approx.),pre
+Costa Rica,2016,2,0,0,False,LMIC (approx.),pre
+Costa Rica,2017,31,0,0,False,LMIC (approx.),pre
+Costa Rica,2018,5,0,0,False,LMIC (approx.),pre
+Costa Rica,2019,46,0,0,False,LMIC (approx.),pre
+Costa Rica,2020,2,0,0,False,LMIC (approx.),pre
+Costa Rica,2021,10,0,0,False,LMIC (approx.),pre
+Cote d'Ivoire,2012,1,0,0,False,LMIC (approx.),pre
+Croatia,2015,23,0,0,False,HIC,pre
+Croatia,2016,30,0,0,False,HIC,pre
+Croatia,2017,29,0,0,False,HIC,pre
+Croatia,2018,31,0,0,False,HIC,pre
+Croatia,2019,22,0,0,False,HIC,pre
+Croatia,2020,17,0,0,False,HIC,pre
+Croatia,2021,4,0,0,False,HIC,pre
+Croatia,2022,7,0,0,False,HIC,pre
+Croatia,2023,16,0,0,False,HIC,post
+Croatia,2024,6,0,0,False,HIC,post
+Croatia,,3,0,0,False,HIC,missing
+Cuba,2003,1,0,0,False,LMIC (approx.),pre
+Cuba,2013,2,0,0,False,LMIC (approx.),pre
+Cuba,2014,8,0,0,False,LMIC (approx.),pre
+Cuba,2015,9,0,0,False,LMIC (approx.),pre
+Cuba,2016,4,0,0,False,LMIC (approx.),pre
+Cuba,2017,3,0,0,False,LMIC (approx.),pre
+Cuba,2018,7,0,0,False,LMIC (approx.),pre
+Cuba,,2,0,0,False,LMIC (approx.),missing
+Cyprus,2014,14,0,0,False,HIC,pre
+Cyprus,2018,3,0,0,False,HIC,pre
+Cyprus,2019,3,0,0,False,HIC,pre
+Cyprus,2020,28,0,0,False,HIC,pre
+Cyprus,2022,4,0,0,False,HIC,pre
+Czech Republic,1956,1,0,0,False,HIC,pre
+Czech Republic,1978,1,0,0,False,HIC,pre
+Czech Republic,1980,1,0,0,False,HIC,pre
+Czech Republic,2001,1,0,0,False,HIC,pre
+Czech Republic,2005,19,0,0,False,HIC,pre
+Czech Republic,2006,7,0,0,False,HIC,pre
+Czech Republic,2007,85,0,0,False,HIC,pre
+Czech Republic,2008,102,0,0,False,HIC,pre
+Czech Republic,2009,112,0,0,False,HIC,pre
+Czech Republic,2010,100,0,0,False,HIC,pre
+Czech Republic,2011,96,0,0,False,HIC,pre
+Czech Republic,2012,150,0,0,False,HIC,pre
+Czech Republic,2013,110,0,0,False,HIC,pre
+Czech Republic,2014,158,0,0,False,HIC,pre
+Czech Republic,2015,14,0,0,False,HIC,pre
+Czech Republic,2016,167,0,0,False,HIC,pre
+Czech Republic,2017,24,0,0,False,HIC,pre
+Czech Republic,2018,209,0,0,False,HIC,pre
+Czech Republic,2019,252,0,0,False,HIC,pre
+Czech Republic,2020,506,0,0,False,HIC,pre
+Czech Republic,2021,424,0,0,False,HIC,pre
+Czech Republic,2022,61,0,0,False,HIC,pre
+Czech Republic,2023,5,0,0,False,HIC,post
+Czech Republic,,4,0,0,False,HIC,missing
+Czechia,2007,37,0,0,False,HIC,pre
+Czechia,2008,9,0,0,False,HIC,pre
+Czechia,2009,9,0,0,False,HIC,pre
+Czechia,2010,3,0,0,False,HIC,pre
+Czechia,2011,13,0,0,False,HIC,pre
+Czechia,2012,22,0,0,False,HIC,pre
+Czechia,2013,21,0,0,False,HIC,pre
+Czechia,2014,38,0,0,False,HIC,pre
+Czechia,2015,19,0,0,False,HIC,pre
+Czechia,2016,61,0,0,False,HIC,pre
+Czechia,2017,79,0,0,False,HIC,pre
+Czechia,2018,64,0,0,False,HIC,pre
+Czechia,2019,259,0,0,False,HIC,pre
+Czechia,2020,163,0,0,False,HIC,pre
+Czechia,2021,35,0,0,False,HIC,pre
+Czechia,2022,595,0,0,False,HIC,pre
+Czechia,2023,203,0,0,False,HIC,post
+Czechia,2024,5,0,0,False,HIC,post
+Czechia,,2,0,0,False,HIC,missing
+Czechoslovakia,1953,10,0,0,False,LMIC (approx.),pre
+Democratic Republic of the Congo,1989,1,0,0,False,LMIC (approx.),pre
+Democratic Republic of the Congo,2007,2,0,0,False,LMIC (approx.),pre
+Democratic Republic of the Congo,2014,16,0,0,False,LMIC (approx.),pre
+Democratic Republic of the Congo,2017,11,0,0,False,LMIC (approx.),pre
+Denmark,1940,2,0,0,False,HIC,pre
+Denmark,1944,2,0,0,False,HIC,pre
+Denmark,1970,1,0,0,False,HIC,pre
+Denmark,1974,1,0,0,False,HIC,pre
+Denmark,1976,2,0,0,False,HIC,pre
+Denmark,1978,1,0,0,False,HIC,pre
+Denmark,1988,1,0,0,False,HIC,pre
+Denmark,1989,4,0,0,False,HIC,pre
+Denmark,1990,2,0,0,False,HIC,pre
+Denmark,1991,3,0,0,False,HIC,pre
+Denmark,1992,3,0,0,False,HIC,pre
+Denmark,1996,1,0,0,False,HIC,pre
+Denmark,1997,1,0,0,False,HIC,pre
+Denmark,1999,4,0,0,False,HIC,pre
+Denmark,2000,22,0,0,False,HIC,pre
+Denmark,2001,4,0,0,False,HIC,pre
+Denmark,2003,106,0,0,False,HIC,pre
+Denmark,2004,99,0,0,False,HIC,pre
+Denmark,2005,16,0,0,False,HIC,pre
+Denmark,2006,22,0,0,False,HIC,pre
+Denmark,2007,9,0,0,False,HIC,pre
+Denmark,2008,11,0,0,False,HIC,pre
+Denmark,2009,36,0,0,False,HIC,pre
+Denmark,2010,96,0,0,False,HIC,pre
+Denmark,2011,71,0,0,False,HIC,pre
+Denmark,2012,69,0,0,False,HIC,pre
+Denmark,2013,35,0,0,False,HIC,pre
+Denmark,2014,231,0,0,False,HIC,pre
+Denmark,2015,602,0,0,False,HIC,pre
+Denmark,2016,436,0,0,False,HIC,pre
+Denmark,2017,407,0,0,False,HIC,pre
+Denmark,2018,1336,0,0,False,HIC,pre
+Denmark,2019,471,0,0,False,HIC,pre
+Denmark,2020,401,0,0,False,HIC,pre
+Denmark,2021,478,0,0,False,HIC,pre
+Denmark,2022,488,0,0,False,HIC,pre
+Denmark,2023,422,0,0,False,HIC,post
+Denmark,2024,298,0,0,False,HIC,post
+Denmark,2025,2,0,0,False,HIC,post
+Denmark,,2120,0,0,False,HIC,missing
+Djibouti,2013,1,0,0,False,LMIC (approx.),pre
+Dominican Republic,2006,1,0,0,False,LMIC (approx.),pre
+Dominican Republic,2018,5,0,0,False,LMIC (approx.),pre
+Dominican Republic,2019,69,0,0,False,LMIC (approx.),pre
+Dominican Republic,2022,2,0,0,False,LMIC (approx.),pre
+Ecuador,2014,233,0,0,False,LMIC (approx.),pre
+Ecuador,2015,141,0,0,False,LMIC (approx.),pre
+Ecuador,2016,3,0,0,False,LMIC (approx.),pre
+Ecuador,2018,461,0,0,False,LMIC (approx.),pre
+Ecuador,2019,108,1,1,False,LMIC (approx.),pre
+Ecuador,2020,71,0,0,False,LMIC (approx.),pre
+Ecuador,2021,1232,3,3,False,LMIC (approx.),pre
+Ecuador,2022,3,0,0,False,LMIC (approx.),pre
+Ecuador,2023,91,0,0,False,LMIC (approx.),post
+Ecuador,2024,47,0,0,False,LMIC (approx.),post
+Ecuador,,34,0,0,False,LMIC (approx.),missing
+Egypt,1996,1,0,0,False,LMIC (approx.),pre
+Egypt,1997,11,0,0,False,LMIC (approx.),pre
+Egypt,1999,4,0,0,False,LMIC (approx.),pre
+Egypt,2000,5,0,0,False,LMIC (approx.),pre
+Egypt,2001,6,0,0,False,LMIC (approx.),pre
+Egypt,2005,1,0,0,False,LMIC (approx.),pre
+Egypt,2006,3,0,0,False,LMIC (approx.),pre
+Egypt,2014,1,0,0,False,LMIC (approx.),pre
+Egypt,2015,26,0,0,False,LMIC (approx.),pre
+Egypt,2016,64,0,0,False,LMIC (approx.),pre
+Egypt,2017,16,0,0,False,LMIC (approx.),pre
+Egypt,2018,1,0,0,False,LMIC (approx.),pre
+Egypt,2019,36,0,0,False,LMIC (approx.),pre
+Egypt,2020,56,0,0,False,LMIC (approx.),pre
+Egypt,2021,81,0,0,False,LMIC (approx.),pre
+Egypt,2022,80,5,5,False,LMIC (approx.),pre
+Egypt,2023,31,0,0,False,LMIC (approx.),post
+Egypt,2024,26,0,0,False,LMIC (approx.),post
+Egypt,,36,0,0,False,LMIC (approx.),missing
+Estonia,2005,1,0,0,False,HIC,pre
+Estonia,2012,156,0,0,False,HIC,pre
+Estonia,2013,6,0,0,False,HIC,pre
+Estonia,2014,13,0,0,False,HIC,pre
+Estonia,2016,1,0,0,False,HIC,pre
+Estonia,2018,3,0,0,False,HIC,pre
+Estonia,2019,18,0,0,False,HIC,pre
+Estonia,2020,12,0,0,False,HIC,pre
+Estonia,2021,2,0,0,False,HIC,pre
+Estonia,2022,5,0,0,False,HIC,pre
+Estonia,2023,8,0,0,False,HIC,post
+Estonia,2024,27,0,0,False,HIC,post
+Estonia,2025,21,0,0,False,HIC,post
+Estonia,2026,20,0,0,False,HIC,post
+Ethiopia,2016,128,0,0,False,LMIC (approx.),pre
+Ethiopia,2018,22,0,0,False,LMIC (approx.),pre
+Ethiopia,2019,72,0,0,False,LMIC (approx.),pre
+Ethiopia,2020,32,0,0,False,LMIC (approx.),pre
+Ethiopia,2021,158,0,0,False,LMIC (approx.),pre
+Ethiopia,2022,275,0,0,False,LMIC (approx.),pre
+Ethiopia,2023,41,0,0,False,LMIC (approx.),post
+Ethiopia,2024,175,0,0,False,LMIC (approx.),post
+Ethiopia,2025,60,0,0,False,LMIC (approx.),post
+Ethiopia,,12,0,0,False,LMIC (approx.),missing
+Fiji,2020,51,0,0,False,LMIC (approx.),pre
+Fiji,2021,37,0,0,False,LMIC (approx.),pre
+Fiji,2022,145,0,0,False,LMIC (approx.),pre
+Fiji,2023,59,0,0,False,LMIC (approx.),post
+Fiji,2024,1,0,0,False,LMIC (approx.),post
+Finland,1975,1,0,0,False,HIC,pre
+Finland,1976,3,0,0,False,HIC,pre
+Finland,1977,3,0,0,False,HIC,pre
+Finland,1987,1,0,0,False,HIC,pre
+Finland,1997,1,0,0,False,HIC,pre
+Finland,2000,6,0,0,False,HIC,pre
+Finland,2001,9,0,0,False,HIC,pre
+Finland,2002,9,0,0,False,HIC,pre
+Finland,2003,4,0,0,False,HIC,pre
+Finland,2004,4,0,0,False,HIC,pre
+Finland,2005,13,0,0,False,HIC,pre
+Finland,2006,9,0,0,False,HIC,pre
+Finland,2007,4,0,0,False,HIC,pre
+Finland,2008,4,0,0,False,HIC,pre
+Finland,2009,17,0,0,False,HIC,pre
+Finland,2010,13,0,0,False,HIC,pre
+Finland,2011,23,0,0,False,HIC,pre
+Finland,2012,28,0,0,False,HIC,pre
+Finland,2013,100,0,0,False,HIC,pre
+Finland,2014,64,0,0,False,HIC,pre
+Finland,2015,115,0,0,False,HIC,pre
+Finland,2016,67,0,0,False,HIC,pre
+Finland,2017,51,0,0,False,HIC,pre
+Finland,2018,61,0,0,False,HIC,pre
+Finland,2019,40,0,0,False,HIC,pre
+Finland,2020,41,0,0,False,HIC,pre
+Finland,2021,124,0,0,False,HIC,pre
+Finland,2022,15,0,0,False,HIC,pre
+Finland,2023,3,0,0,False,HIC,post
+Finland,,20,0,0,False,HIC,missing
+France,1900,1,0,0,False,HIC,pre
+France,1958,6,0,0,False,HIC,pre
+France,1959,1,0,0,False,HIC,pre
+France,1963,1,0,0,False,HIC,pre
+France,1966,1,0,0,False,HIC,pre
+France,1973,1,0,0,False,HIC,pre
+France,1974,3,0,0,False,HIC,pre
+France,1977,3,0,0,False,HIC,pre
+France,1979,2,0,0,False,HIC,pre
+France,1980,50,0,0,False,HIC,pre
+France,1982,1,0,0,False,HIC,pre
+France,1986,1,0,0,False,HIC,pre
+France,1989,1,0,0,False,HIC,pre
+France,1995,13,0,0,False,HIC,pre
+France,1996,6,0,0,False,HIC,pre
+France,1997,18,0,0,False,HIC,pre
+France,1998,5,0,0,False,HIC,pre
+France,1999,5,0,0,False,HIC,pre
+France,2000,54,0,0,False,HIC,pre
+France,2001,66,0,0,False,HIC,pre
+France,2002,68,0,0,False,HIC,pre
+France,2003,22,0,0,False,HIC,pre
+France,2004,36,0,0,False,HIC,pre
+France,2005,397,0,0,False,HIC,pre
+France,2006,47,0,0,False,HIC,pre
+France,2007,69,0,0,False,HIC,pre
+France,2008,69,0,0,False,HIC,pre
+France,2009,89,0,0,False,HIC,pre
+France,2010,191,0,0,False,HIC,pre
+France,2011,182,1,0,False,HIC,pre
+France,2012,282,0,0,False,HIC,pre
+France,2013,347,0,0,False,HIC,pre
+France,2014,446,0,0,False,HIC,pre
+France,2015,834,0,0,False,HIC,pre
+France,2016,681,0,0,False,HIC,pre
+France,2017,678,0,0,False,HIC,pre
+France,2018,1493,0,0,False,HIC,pre
+France,2019,1730,0,0,False,HIC,pre
+France,2020,682,0,0,False,HIC,pre
+France,2021,938,0,0,False,HIC,pre
+France,2022,1029,0,0,False,HIC,pre
+France,2023,435,0,0,False,HIC,post
+France,2024,221,0,0,False,HIC,post
+France,2025,75,0,0,False,HIC,post
+France,2026,17,0,0,False,HIC,post
+France,,1283,0,0,False,HIC,missing
+France and Algeria,2011,1,0,0,False,LMIC (approx.),pre
+French Guiana,1998,1,0,0,False,HIC,pre
+French Guiana,2006,1,0,0,False,HIC,pre
+French Guiana,,1,0,0,False,HIC,missing
+Gabon,2002,9,0,0,False,LMIC (approx.),pre
+Gabon,2009,1,0,0,False,LMIC (approx.),pre
+Gambia,2007,17,0,0,False,LMIC (approx.),pre
+Gambia,2008,82,0,0,False,LMIC (approx.),pre
+Gambia,2009,75,0,0,False,LMIC (approx.),pre
+Gambia,2010,45,0,0,False,LMIC (approx.),pre
+Gambia,2011,1,0,0,False,LMIC (approx.),pre
+Gambia,2012,2,0,0,False,LMIC (approx.),pre
+Gambia,2016,76,0,0,False,LMIC (approx.),pre
+Gambia,2017,45,0,0,False,LMIC (approx.),pre
+Gambia,2018,88,0,0,False,LMIC (approx.),pre
+Gambia,2019,52,0,0,False,LMIC (approx.),pre
+Gambia,,193,0,0,False,LMIC (approx.),missing
+Gaza Strip,2021,8,0,0,False,LMIC (approx.),pre
+Georgia,2009,1,0,0,False,LMIC (approx.),pre
+Georgia,2015,2,0,0,False,LMIC (approx.),pre
+Georgia,2016,1,0,0,False,LMIC (approx.),pre
+Georgia,2018,9,0,0,False,LMIC (approx.),pre
+Georgia,2019,8,0,0,False,LMIC (approx.),pre
+Germany,1905,5,0,0,False,HIC,pre
+Germany,1911,1,0,0,False,HIC,pre
+Germany,1917,2,0,0,False,HIC,pre
+Germany,1929,2,0,0,False,HIC,pre
+Germany,1931,1,0,0,False,HIC,pre
+Germany,1936,3,0,0,False,HIC,pre
+Germany,1937,1,0,0,False,HIC,pre
+Germany,1938,1,0,0,False,HIC,pre
+Germany,1950,1,0,0,False,HIC,pre
+Germany,1953,1,0,0,False,HIC,pre
+Germany,1954,12,0,0,False,HIC,pre
+Germany,1955,2,0,0,False,HIC,pre
+Germany,1966,1,0,0,False,HIC,pre
+Germany,1980,3,0,0,False,HIC,pre
+Germany,1984,1,0,0,False,HIC,pre
+Germany,1985,45,0,0,False,HIC,pre
+Germany,1986,4,0,0,False,HIC,pre
+Germany,1987,5,0,0,False,HIC,pre
+Germany,1988,1,0,0,False,HIC,pre
+Germany,1989,4,0,0,False,HIC,pre
+Germany,1990,10,0,0,False,HIC,pre
+Germany,1991,5,0,0,False,HIC,pre
+Germany,1992,1,0,0,False,HIC,pre
+Germany,1993,1,0,0,False,HIC,pre
+Germany,1994,1,0,0,False,HIC,pre
+Germany,1996,5,0,0,False,HIC,pre
+Germany,1997,7,0,0,False,HIC,pre
+Germany,1998,12,0,0,False,HIC,pre
+Germany,1999,3,0,0,False,HIC,pre
+Germany,2000,10,0,0,False,HIC,pre
+Germany,2001,8,0,0,False,HIC,pre
+Germany,2002,17,0,0,False,HIC,pre
+Germany,2003,14,0,0,False,HIC,pre
+Germany,2004,66,0,0,False,HIC,pre
+Germany,2005,62,0,0,False,HIC,pre
+Germany,2006,52,0,0,False,HIC,pre
+Germany,2007,123,0,0,False,HIC,pre
+Germany,2008,133,0,0,False,HIC,pre
+Germany,2009,168,0,0,False,HIC,pre
+Germany,2010,326,0,0,False,HIC,pre
+Germany,2011,153,0,0,False,HIC,pre
+Germany,2012,275,13,12,False,HIC,pre
+Germany,2013,256,78,78,False,HIC,pre
+Germany,2014,348,0,0,False,HIC,pre
+Germany,2015,678,0,0,False,HIC,pre
+Germany,2016,1038,0,0,False,HIC,pre
+Germany,2017,1375,0,0,False,HIC,pre
+Germany,2018,939,0,0,False,HIC,pre
+Germany,2019,882,0,0,False,HIC,pre
+Germany,2020,762,0,0,False,HIC,pre
+Germany,2021,828,0,0,False,HIC,pre
+Germany,2022,507,0,0,False,HIC,pre
+Germany,2023,588,0,0,False,HIC,post
+Germany,2024,100,0,0,False,HIC,post
+Germany,2025,18,0,0,False,HIC,post
+Germany,,275,0,0,False,HIC,missing
+"Germany, , Tübingen",,13,0,0,False,LMIC (approx.),missing
+"Germany, B4, Tübingen",,5,0,0,False,LMIC (approx.),missing
+"Germany, B5, Tübingen",,1,0,0,False,LMIC (approx.),missing
+"Germany, B6, Tübingen",,1,0,0,False,LMIC (approx.),missing
+Ghana,2009,1,0,0,False,LMIC (approx.),pre
+Ghana,2014,8,0,0,False,LMIC (approx.),pre
+Ghana,2015,2,0,0,False,LMIC (approx.),pre
+Ghana,2016,19,0,0,False,LMIC (approx.),pre
+Ghana,2017,12,0,0,False,LMIC (approx.),pre
+Ghana,2018,2,0,0,False,LMIC (approx.),pre
+Ghana,2020,42,0,0,False,LMIC (approx.),pre
+Ghana,2021,164,0,0,False,LMIC (approx.),pre
+Ghana,2022,116,0,0,False,LMIC (approx.),pre
+Ghana,2023,57,0,0,False,LMIC (approx.),post
+Ghana,2024,86,0,0,False,LMIC (approx.),post
+Ghana,2025,60,0,0,False,LMIC (approx.),post
+Ghana,,84,0,0,False,LMIC (approx.),missing
+Greece,2000,1,0,0,False,HIC,pre
+Greece,2007,4,0,0,False,HIC,pre
+Greece,2014,1,0,0,False,HIC,pre
+Greece,2015,1,0,0,False,HIC,pre
+Greece,2016,7,0,0,False,HIC,pre
+Greece,2017,5,3,3,False,HIC,pre
+Greece,2018,11,2,2,False,HIC,pre
+Greece,2019,73,1,1,False,HIC,pre
+Greece,2020,41,0,0,False,HIC,pre
+Greece,2021,6,2,2,False,HIC,pre
+Greece,2022,41,0,0,False,HIC,pre
+Greece,2023,13,0,0,False,HIC,post
+Greece,2024,2,0,0,False,HIC,post
+Greece,2025,10,0,0,False,HIC,post
+Greenland,2020,23,0,0,False,HIC,pre
+Guadeloupe,2013,17,10,10,False,HIC,pre
+Guadeloupe,2014,19,18,18,False,HIC,pre
+Guadeloupe,2015,15,0,0,False,HIC,pre
+Guadeloupe,2018,4,0,0,False,HIC,pre
+Guadeloupe,2019,73,0,0,False,HIC,pre
+Guadeloupe,2021,59,0,0,False,HIC,pre
+Guadeloupe,2023,10,0,0,False,HIC,post
+Guatemala,1900,3,0,0,False,LMIC (approx.),pre
+Guatemala,1969,1,0,0,False,LMIC (approx.),pre
+Guatemala,1998,1,0,0,False,LMIC (approx.),pre
+Guatemala,1999,2,0,0,False,LMIC (approx.),pre
+Guatemala,2000,12,0,0,False,LMIC (approx.),pre
+Guatemala,2001,4,0,0,False,LMIC (approx.),pre
+Guatemala,2002,9,0,0,False,LMIC (approx.),pre
+Guatemala,2003,21,0,0,False,LMIC (approx.),pre
+Guatemala,2004,1,0,0,False,LMIC (approx.),pre
+Guatemala,2011,5,0,0,False,LMIC (approx.),pre
+Guatemala,2012,22,0,0,False,LMIC (approx.),pre
+Guatemala,2015,8,0,0,False,LMIC (approx.),pre
+Guatemala,2016,5,0,0,False,LMIC (approx.),pre
+Guatemala,2019,104,0,0,False,LMIC (approx.),pre
+Guatemala,2020,317,0,0,False,LMIC (approx.),pre
+Guatemala,2021,997,0,0,False,LMIC (approx.),pre
+Guatemala,2022,40,0,0,False,LMIC (approx.),pre
+Guatemala,,3,0,0,False,LMIC (approx.),missing
+Guinea,2015,3,0,0,False,LMIC (approx.),pre
+Guinea,2019,1,0,0,False,LMIC (approx.),pre
+Guinea,2020,37,0,0,False,LMIC (approx.),pre
+Guinea,2022,9,0,0,False,LMIC (approx.),pre
+Guinea-Bissau,1990,2,0,0,False,LMIC (approx.),pre
+Guinea-Bissau,1996,5,0,0,False,LMIC (approx.),pre
+Guinea-Bissau,1997,16,0,0,False,LMIC (approx.),pre
+Guinea-Bissau,1998,1,0,0,False,LMIC (approx.),pre
+Guinea-Bissau,,3,0,0,False,LMIC (approx.),missing
+Guyana,2006,253,0,0,False,HIC,pre
+Guyana,2013,2,0,0,False,HIC,pre
+Haiti,2006,1,0,0,False,LMIC (approx.),pre
+Haiti,,10,0,0,False,LMIC (approx.),missing
+Honduras,2014,49,0,0,False,LMIC (approx.),pre
+Hong Kong,2004,3,0,0,False,HIC,pre
+Hong Kong,2009,4,0,0,False,HIC,pre
+Hong Kong,2010,3,0,0,False,HIC,pre
+Hong Kong,2012,5,0,0,False,HIC,pre
+Hong Kong,2013,8,0,0,False,HIC,pre
+Hong Kong,2014,6,1,1,False,HIC,pre
+Hong Kong,2015,4,0,0,False,HIC,pre
+Hong Kong,2016,18,0,0,False,HIC,pre
+Hong Kong,2017,16,0,0,False,HIC,pre
+Hong Kong,2018,81,0,0,False,HIC,pre
+Hong Kong,2019,1,0,0,False,HIC,pre
+Hong Kong,2020,49,0,0,False,HIC,pre
+Hong Kong,2021,3,0,0,False,HIC,pre
+Hong Kong,2023,53,0,0,False,HIC,post
+Hong Kong,2024,67,0,0,False,HIC,post
+Hungary,1954,1,0,0,False,HIC,pre
+Hungary,1955,1,0,0,False,HIC,pre
+Hungary,1958,1,0,0,False,HIC,pre
+Hungary,1961,9,0,0,False,HIC,pre
+Hungary,1969,1,0,0,False,HIC,pre
+Hungary,1988,14,0,0,False,HIC,pre
+Hungary,1994,1,0,0,False,HIC,pre
+Hungary,1998,8,0,0,False,HIC,pre
+Hungary,1999,7,0,0,False,HIC,pre
+Hungary,2002,4,0,0,False,HIC,pre
+Hungary,2003,1,0,0,False,HIC,pre
+Hungary,2009,1,0,0,False,HIC,pre
+Hungary,2010,9,0,0,False,HIC,pre
+Hungary,2012,2,0,0,False,HIC,pre
+Hungary,2013,34,0,0,False,HIC,pre
+Hungary,2014,16,0,0,False,HIC,pre
+Hungary,2015,7,0,0,False,HIC,pre
+Hungary,2016,33,0,0,False,HIC,pre
+Hungary,2017,29,0,0,False,HIC,pre
+Hungary,2018,114,0,0,False,HIC,pre
+Hungary,2019,29,0,0,False,HIC,pre
+Hungary,2020,80,0,0,False,HIC,pre
+Hungary,2021,45,0,0,False,HIC,pre
+Hungary,2022,205,0,0,False,HIC,pre
+Hungary,2023,34,0,0,False,HIC,post
+Hungary,2025,53,0,0,False,HIC,post
+Hungary,,5,0,0,False,HIC,missing
+Iceland,2014,6,0,0,False,HIC,pre
+Iceland,2019,8,0,0,False,HIC,pre
+Iceland,2020,1,0,0,False,HIC,pre
+India,1905,2,0,0,True,South Asia,pre
+India,1965,1,0,0,True,South Asia,pre
+India,1972,1,0,0,True,South Asia,pre
+India,1984,1,0,0,True,South Asia,pre
+India,1989,10,0,0,True,South Asia,pre
+India,1990,6,0,0,True,South Asia,pre
+India,1992,1,0,0,True,South Asia,pre
+India,1999,1,0,0,True,South Asia,pre
+India,2001,1,0,0,True,South Asia,pre
+India,2002,2,0,0,True,South Asia,pre
+India,2003,9,0,0,True,South Asia,pre
+India,2004,5,0,0,True,South Asia,pre
+India,2005,1,0,0,True,South Asia,pre
+India,2006,2,0,0,True,South Asia,pre
+India,2007,16,0,0,True,South Asia,pre
+India,2008,57,0,0,True,South Asia,pre
+India,2009,86,0,0,True,South Asia,pre
+India,2010,68,0,0,True,South Asia,pre
+India,2011,24,0,0,True,South Asia,pre
+India,2012,34,0,0,True,South Asia,pre
+India,2013,28,0,0,True,South Asia,pre
+India,2014,122,0,0,True,South Asia,pre
+India,2015,94,0,0,True,South Asia,pre
+India,2016,140,2,2,True,South Asia,pre
+India,2017,129,0,0,True,South Asia,pre
+India,2018,97,0,0,True,South Asia,pre
+India,2019,443,0,0,True,South Asia,pre
+India,2020,320,0,0,True,South Asia,pre
+India,2021,353,0,0,True,South Asia,pre
+India,2022,189,0,0,True,South Asia,pre
+India,2023,478,0,0,True,South Asia,post
+India,2024,241,0,0,True,South Asia,post
+India,2025,257,0,0,True,South Asia,post
+India,2026,18,0,0,True,South Asia,post
+India,,893,0,0,True,South Asia,missing
+Indonesia,1990,12,0,0,False,LMIC (approx.),pre
+Indonesia,1994,3,0,0,False,LMIC (approx.),pre
+Indonesia,1996,2,0,0,False,LMIC (approx.),pre
+Indonesia,1997,5,0,0,False,LMIC (approx.),pre
+Indonesia,2017,1,0,0,False,LMIC (approx.),pre
+Indonesia,2018,118,0,0,False,LMIC (approx.),pre
+Indonesia,2019,172,0,0,False,LMIC (approx.),pre
+Indonesia,2020,1,0,0,False,LMIC (approx.),pre
+Indonesia,2021,200,0,0,False,LMIC (approx.),pre
+Indonesia,2022,1,0,0,False,LMIC (approx.),pre
+Indonesia,2023,110,0,0,False,LMIC (approx.),post
+Indonesia,2024,10,0,0,False,LMIC (approx.),post
+Indonesia,2025,61,0,0,False,LMIC (approx.),post
+Indonesia,,18,0,0,False,LMIC (approx.),missing
+Iran,1963,1,0,0,False,LMIC (approx.),pre
+Iran,2003,1,0,0,False,LMIC (approx.),pre
+Iran,2006,1,0,0,False,LMIC (approx.),pre
+Iran,2015,52,0,0,False,LMIC (approx.),pre
+Iran,2016,20,0,0,False,LMIC (approx.),pre
+Iran,2020,3,0,0,False,LMIC (approx.),pre
+Iran,2022,3,0,0,False,LMIC (approx.),pre
+Iran,2024,2,0,0,False,LMIC (approx.),post
+Iran,2026,1,0,0,False,LMIC (approx.),post
+Iraq,2016,2,0,0,False,LMIC (approx.),pre
+Iraq,2021,1,0,0,False,LMIC (approx.),pre
+Iraq,2022,3,0,0,False,LMIC (approx.),pre
+Iraq,2023,4,0,0,False,LMIC (approx.),post
+Iraq,2024,4,0,0,False,LMIC (approx.),post
+Iraq,2025,4,0,0,False,LMIC (approx.),post
+Iraq,2026,1,0,0,False,LMIC (approx.),post
+Ireland,1957,1,0,0,False,HIC,pre
+Ireland,2007,12,0,0,False,HIC,pre
+Ireland,2009,2,0,0,False,HIC,pre
+Ireland,2010,8,0,0,False,HIC,pre
+Ireland,2012,6,0,0,False,HIC,pre
+Ireland,2014,13,0,0,False,HIC,pre
+Ireland,2015,22,0,0,False,HIC,pre
+Ireland,2016,151,0,0,False,HIC,pre
+Ireland,2017,234,0,0,False,HIC,pre
+Ireland,2018,381,0,0,False,HIC,pre
+Ireland,2019,384,9,7,False,HIC,pre
+Ireland,2020,212,2,1,False,HIC,pre
+Ireland,2021,103,2,2,False,HIC,pre
+Ireland,2022,171,8,8,False,HIC,pre
+Ireland,2023,27,3,2,False,HIC,post
+Ireland,2024,18,1,0,False,HIC,post
+Ireland,2025,7,6,0,False,HIC,post
+Ireland,2026,1,0,0,False,HIC,post
+Ireland,,700,0,0,False,HIC,missing
+Israel,1971,1,0,0,False,HIC,pre
+Israel,1973,1,0,0,False,HIC,pre
+Israel,1990,1,0,0,False,HIC,pre
+Israel,1992,19,0,0,False,HIC,pre
+Israel,2000,17,0,0,False,HIC,pre
+Israel,2001,15,0,0,False,HIC,pre
+Israel,2002,26,0,0,False,HIC,pre
+Israel,2003,13,0,0,False,HIC,pre
+Israel,2004,17,0,0,False,HIC,pre
+Israel,2005,2,0,0,False,HIC,pre
+Israel,2006,10,0,0,False,HIC,pre
+Israel,2007,4,0,0,False,HIC,pre
+Israel,2008,28,0,0,False,HIC,pre
+Israel,2009,30,0,0,False,HIC,pre
+Israel,2010,16,0,0,False,HIC,pre
+Israel,2012,66,0,0,False,HIC,pre
+Israel,2013,2,0,0,False,HIC,pre
+Israel,2014,64,0,0,False,HIC,pre
+Israel,2015,27,0,0,False,HIC,pre
+Israel,2016,26,0,0,False,HIC,pre
+Israel,2017,6,0,0,False,HIC,pre
+Israel,2018,57,0,0,False,HIC,pre
+Israel,2019,159,0,0,False,HIC,pre
+Israel,2020,180,0,0,False,HIC,pre
+Israel,2021,153,0,0,False,HIC,pre
+Israel,2022,71,0,0,False,HIC,pre
+Israel,2023,8,0,0,False,HIC,post
+Israel,2024,34,0,0,False,HIC,post
+Israel,,21,0,0,False,HIC,missing
+Italy,1989,3,0,0,False,HIC,pre
+Italy,1990,10,0,0,False,HIC,pre
+Italy,1991,3,0,0,False,HIC,pre
+Italy,1992,1,0,0,False,HIC,pre
+Italy,1994,1,0,0,False,HIC,pre
+Italy,1995,10,0,0,False,HIC,pre
+Italy,1997,5,0,0,False,HIC,pre
+Italy,1998,2,0,0,False,HIC,pre
+Italy,1999,7,0,0,False,HIC,pre
+Italy,2000,3,0,0,False,HIC,pre
+Italy,2001,1,0,0,False,HIC,pre
+Italy,2002,2,0,0,False,HIC,pre
+Italy,2004,3,0,0,False,HIC,pre
+Italy,2005,2,0,0,False,HIC,pre
+Italy,2006,7,0,0,False,HIC,pre
+Italy,2007,9,0,0,False,HIC,pre
+Italy,2008,12,0,0,False,HIC,pre
+Italy,2009,8,0,0,False,HIC,pre
+Italy,2010,83,0,0,False,HIC,pre
+Italy,2011,266,0,0,False,HIC,pre
+Italy,2012,69,0,0,False,HIC,pre
+Italy,2013,15,0,0,False,HIC,pre
+Italy,2014,89,0,0,False,HIC,pre
+Italy,2015,61,0,0,False,HIC,pre
+Italy,2016,157,0,0,False,HIC,pre
+Italy,2017,217,0,0,False,HIC,pre
+Italy,2018,261,0,0,False,HIC,pre
+Italy,2019,179,0,0,False,HIC,pre
+Italy,2020,165,0,0,False,HIC,pre
+Italy,2021,159,0,0,False,HIC,pre
+Italy,2022,176,0,0,False,HIC,pre
+Italy,2023,211,0,0,False,HIC,post
+Italy,2024,134,0,0,False,HIC,post
+Italy,2025,41,0,0,False,HIC,post
+Italy,2026,1,1,1,False,HIC,post
+Italy,,87,0,0,False,HIC,missing
+Jamaica,2021,1,0,0,False,LMIC (approx.),pre
+Japan,1954,1,0,0,False,HIC,pre
+Japan,1972,1,0,0,False,HIC,pre
+Japan,1983,4,0,0,False,HIC,pre
+Japan,1987,6,0,0,False,HIC,pre
+Japan,1994,4,0,0,False,HIC,pre
+Japan,1995,2,0,0,False,HIC,pre
+Japan,1996,20,0,0,False,HIC,pre
+Japan,1997,27,0,0,False,HIC,pre
+Japan,1998,37,0,0,False,HIC,pre
+Japan,1999,27,0,0,False,HIC,pre
+Japan,2000,25,0,0,False,HIC,pre
+Japan,2001,33,0,0,False,HIC,pre
+Japan,2002,36,0,0,False,HIC,pre
+Japan,2003,58,0,0,False,HIC,pre
+Japan,2004,51,0,0,False,HIC,pre
+Japan,2005,79,0,0,False,HIC,pre
+Japan,2006,139,0,0,False,HIC,pre
+Japan,2007,106,0,0,False,HIC,pre
+Japan,2008,132,0,0,False,HIC,pre
+Japan,2009,152,0,0,False,HIC,pre
+Japan,2010,183,0,0,False,HIC,pre
+Japan,2011,192,0,0,False,HIC,pre
+Japan,2012,276,0,0,False,HIC,pre
+Japan,2013,309,0,0,False,HIC,pre
+Japan,2014,769,0,0,False,HIC,pre
+Japan,2015,699,0,0,False,HIC,pre
+Japan,2016,447,0,0,False,HIC,pre
+Japan,2017,709,0,0,False,HIC,pre
+Japan,2018,1014,0,0,False,HIC,pre
+Japan,2019,2668,0,0,False,HIC,pre
+Japan,2020,1377,0,0,False,HIC,pre
+Japan,2021,1218,0,0,False,HIC,pre
+Japan,2022,726,0,0,False,HIC,pre
+Japan,2023,601,0,0,False,HIC,post
+Japan,2024,512,0,0,False,HIC,post
+Japan,2025,60,0,0,False,HIC,post
+Japan,2026,1,0,0,False,HIC,post
+Japan,,261,0,0,False,HIC,missing
+Jordan,2012,10,0,0,False,LMIC (approx.),pre
+Jordan,2013,23,0,0,False,LMIC (approx.),pre
+Jordan,2014,27,0,0,False,LMIC (approx.),pre
+Jordan,2015,39,0,0,False,LMIC (approx.),pre
+Jordan,2016,51,0,0,False,LMIC (approx.),pre
+Jordan,2017,5,0,0,False,LMIC (approx.),pre
+Jordan,2018,6,0,0,False,LMIC (approx.),pre
+Jordan,2019,6,0,0,False,LMIC (approx.),pre
+Jordan,,2,0,0,False,LMIC (approx.),missing
+Kazakhstan,2018,1,0,0,False,LMIC (approx.),pre
+Kazakhstan,2019,2,2,2,False,LMIC (approx.),pre
+Kazakhstan,2021,3,3,3,False,LMIC (approx.),pre
+Kazakhstan,2022,1,1,1,False,LMIC (approx.),pre
+Kazakhstan,2024,1,0,0,False,LMIC (approx.),post
+Kazakhstan,2025,8,0,0,False,LMIC (approx.),post
+Kazakhstan,2026,1,0,0,False,LMIC (approx.),post
+Kenya,1905,38,0,0,False,LMIC (approx.),pre
+Kenya,2004,1,0,0,False,LMIC (approx.),pre
+Kenya,2007,13,0,0,False,LMIC (approx.),pre
+Kenya,2008,86,0,0,False,LMIC (approx.),pre
+Kenya,2009,99,0,0,False,LMIC (approx.),pre
+Kenya,2010,61,0,0,False,LMIC (approx.),pre
+Kenya,2012,5,0,0,False,LMIC (approx.),pre
+Kenya,2013,2,0,0,False,LMIC (approx.),pre
+Kenya,2015,599,0,0,False,LMIC (approx.),pre
+Kenya,2016,1115,0,0,False,LMIC (approx.),pre
+Kenya,2017,39,0,0,False,LMIC (approx.),pre
+Kenya,2018,149,0,0,False,LMIC (approx.),pre
+Kenya,2019,1210,0,0,False,LMIC (approx.),pre
+Kenya,2020,353,0,0,False,LMIC (approx.),pre
+Kenya,2021,272,0,0,False,LMIC (approx.),pre
+Kenya,2022,91,0,0,False,LMIC (approx.),pre
+Kenya,2023,85,0,0,False,LMIC (approx.),post
+Kenya,2024,1,0,0,False,LMIC (approx.),post
+Kenya,,326,0,0,False,LMIC (approx.),missing
+Korea,2004,1,0,0,False,LMIC (approx.),pre
+Korea,2005,1,0,0,False,LMIC (approx.),pre
+Korea,2014,1,0,0,False,LMIC (approx.),pre
+Korea,2017,8,0,0,False,LMIC (approx.),pre
+Korea,2018,2,0,0,False,LMIC (approx.),pre
+Korea,2019,5,0,0,False,LMIC (approx.),pre
+Korea,2023,2,0,0,False,LMIC (approx.),post
+Kosovo,2015,4,0,0,False,LMIC (approx.),pre
+Kosovo,2016,1,0,0,False,LMIC (approx.),pre
+Kuwait,2015,19,0,0,False,HIC,pre
+Kuwait,2016,2,0,0,False,HIC,pre
+Kuwait,2017,4,0,0,False,HIC,pre
+Kuwait,2018,62,0,0,False,HIC,pre
+Kuwait,2019,13,0,0,False,HIC,pre
+Kyrgyzstan,1963,1,0,0,False,LMIC (approx.),pre
+Laos,2004,1,0,0,False,LMIC (approx.),pre
+Laos,2006,4,0,0,False,LMIC (approx.),pre
+Laos,2007,5,0,0,False,LMIC (approx.),pre
+Laos,2008,9,0,0,False,LMIC (approx.),pre
+Laos,2009,2,0,0,False,LMIC (approx.),pre
+Laos,2011,1,0,0,False,LMIC (approx.),pre
+Laos,2014,4,0,0,False,LMIC (approx.),pre
+Laos,2015,166,0,0,False,LMIC (approx.),pre
+Laos,2016,4,0,0,False,LMIC (approx.),pre
+Laos,2017,2,0,0,False,LMIC (approx.),pre
+Laos,2018,284,0,0,False,LMIC (approx.),pre
+Laos,2019,4,0,0,False,LMIC (approx.),pre
+Laos,2020,7,0,0,False,LMIC (approx.),pre
+Latvia,2012,109,0,0,False,HIC,pre
+Latvia,2014,17,0,0,False,HIC,pre
+Latvia,2016,3,0,0,False,HIC,pre
+Latvia,2018,1,0,0,False,HIC,pre
+Latvia,2019,4,0,0,False,HIC,pre
+Latvia,2020,10,0,0,False,HIC,pre
+Latvia,2021,3,0,0,False,HIC,pre
+Latvia,2022,5,0,0,False,HIC,pre
+Lebanon,2004,1,0,0,False,LMIC (approx.),pre
+Lebanon,2007,1,0,0,False,LMIC (approx.),pre
+Lebanon,2009,7,0,0,False,LMIC (approx.),pre
+Lebanon,2010,11,0,0,False,LMIC (approx.),pre
+Lebanon,2011,5,0,0,False,LMIC (approx.),pre
+Lebanon,2012,19,0,0,False,LMIC (approx.),pre
+Lebanon,2013,30,0,0,False,LMIC (approx.),pre
+Lebanon,2014,14,0,0,False,LMIC (approx.),pre
+Lebanon,2015,20,0,0,False,LMIC (approx.),pre
+Lebanon,2016,24,0,0,False,LMIC (approx.),pre
+Lebanon,2017,61,0,0,False,LMIC (approx.),pre
+Lebanon,2018,191,0,0,False,LMIC (approx.),pre
+Lebanon,2019,54,0,0,False,LMIC (approx.),pre
+Lebanon,2020,53,0,0,False,LMIC (approx.),pre
+Lebanon,2021,61,0,0,False,LMIC (approx.),pre
+Lebanon,2022,100,0,0,False,LMIC (approx.),pre
+Lebanon,2023,132,0,0,False,LMIC (approx.),post
+Lebanon,2025,3,0,0,False,LMIC (approx.),post
+Lebanon,,7,0,0,False,LMIC (approx.),missing
+Liberia,1984,1,0,0,False,LMIC (approx.),pre
+Libya,2022,5,0,0,False,LMIC (approx.),pre
+Lithuania,2012,37,0,0,False,HIC,pre
+Lithuania,2014,8,0,0,False,HIC,pre
+Lithuania,2016,18,0,0,False,HIC,pre
+Lithuania,2018,7,0,0,False,HIC,pre
+Lithuania,2019,1,0,0,False,HIC,pre
+Lithuania,2020,17,0,0,False,HIC,pre
+Lithuania,2021,7,0,0,False,HIC,pre
+Lithuania,2022,3,0,0,False,HIC,pre
+Luxembourg,2016,1,0,0,False,HIC,pre
+Luxembourg,2018,2,0,0,False,HIC,pre
+Luxembourg,2019,7,0,0,False,HIC,pre
+Luxembourg,2020,5,0,0,False,HIC,pre
+Luxembourg,2022,1,0,0,False,HIC,pre
+Macedonia,1993,1,0,0,False,LMIC (approx.),pre
+Macedonia,2019,3,0,0,False,LMIC (approx.),pre
+Madagascar,1998,2,0,0,False,LMIC (approx.),pre
+Madagascar,2000,1,0,0,False,LMIC (approx.),pre
+Madagascar,2018,576,0,0,False,LMIC (approx.),pre
+Madagascar,2019,75,0,0,False,LMIC (approx.),pre
+Madagascar,2023,205,0,0,False,LMIC (approx.),post
+Madagascar,,193,0,0,False,LMIC (approx.),missing
+Malawi,1996,14,0,0,False,LMIC (approx.),pre
+Malawi,1997,6,0,0,False,LMIC (approx.),pre
+Malawi,1998,42,0,0,False,LMIC (approx.),pre
+Malawi,1999,66,0,0,False,LMIC (approx.),pre
+Malawi,2000,4,0,0,False,LMIC (approx.),pre
+Malawi,2001,1,0,0,False,LMIC (approx.),pre
+Malawi,2002,1,0,0,False,LMIC (approx.),pre
+Malawi,2004,56,0,0,False,LMIC (approx.),pre
+Malawi,2005,130,0,0,False,LMIC (approx.),pre
+Malawi,2006,124,0,0,False,LMIC (approx.),pre
+Malawi,2007,94,0,0,False,LMIC (approx.),pre
+Malawi,2008,79,0,0,False,LMIC (approx.),pre
+Malawi,2009,76,0,0,False,LMIC (approx.),pre
+Malawi,2010,90,0,0,False,LMIC (approx.),pre
+Malawi,2011,60,0,0,False,LMIC (approx.),pre
+Malawi,2012,41,0,0,False,LMIC (approx.),pre
+Malawi,2013,52,0,0,False,LMIC (approx.),pre
+Malawi,2014,73,0,0,False,LMIC (approx.),pre
+Malawi,2015,51,0,0,False,LMIC (approx.),pre
+Malawi,2016,111,0,0,False,LMIC (approx.),pre
+Malawi,2017,11,0,0,False,LMIC (approx.),pre
+Malawi,2018,8,0,0,False,LMIC (approx.),pre
+Malawi,2019,1,0,0,False,LMIC (approx.),pre
+Malawi,2020,5,0,0,False,LMIC (approx.),pre
+Malawi,2021,40,0,0,False,LMIC (approx.),pre
+Malawi,2022,23,0,0,False,LMIC (approx.),pre
+Malawi,2023,228,0,0,False,LMIC (approx.),post
+Malawi,2024,376,0,0,False,LMIC (approx.),post
+Malawi,2025,205,0,0,False,LMIC (approx.),post
+Malawi,,3297,0,0,False,LMIC (approx.),missing
+Malaysia,1997,2,0,0,False,LMIC (approx.),pre
+Malaysia,2004,1,0,0,False,LMIC (approx.),pre
+Malaysia,2006,1,0,0,False,LMIC (approx.),pre
+Malaysia,2010,1,0,0,False,LMIC (approx.),pre
+Malaysia,2013,19,0,0,False,LMIC (approx.),pre
+Malaysia,2014,3,0,0,False,LMIC (approx.),pre
+Malaysia,2015,46,0,0,False,LMIC (approx.),pre
+Malaysia,2016,5,0,0,False,LMIC (approx.),pre
+Malaysia,2017,3,0,0,False,LMIC (approx.),pre
+Malaysia,2018,38,0,0,False,LMIC (approx.),pre
+Malaysia,2019,9,0,0,False,LMIC (approx.),pre
+Malaysia,2020,8,0,0,False,LMIC (approx.),pre
+Malaysia,2022,26,0,0,False,LMIC (approx.),pre
+Malaysia,2023,97,0,0,False,LMIC (approx.),post
+Malaysia,2024,23,0,0,False,LMIC (approx.),post
+Malaysia,2025,2,0,0,False,LMIC (approx.),post
+Maldives,2016,17,0,0,True,South Asia,pre
+Maldives,2017,103,0,0,True,South Asia,pre
+Mali,2007,13,0,0,False,LMIC (approx.),pre
+Mali,2008,45,0,0,False,LMIC (approx.),pre
+Mali,2009,53,0,0,False,LMIC (approx.),pre
+Mali,2010,35,0,0,False,LMIC (approx.),pre
+Mali,2011,4,0,0,False,LMIC (approx.),pre
+Mali,2014,20,0,0,False,LMIC (approx.),pre
+Mali,2015,1,0,0,False,LMIC (approx.),pre
+Mali,2016,5,0,0,False,LMIC (approx.),pre
+Mali,2021,4,0,0,False,LMIC (approx.),pre
+Mali,2022,12,0,0,False,LMIC (approx.),pre
+Mali,2023,8,0,0,False,LMIC (approx.),post
+Mali,,149,0,0,False,LMIC (approx.),missing
+Malta,2019,1,0,0,False,HIC,pre
+Malta,2020,3,0,0,False,HIC,pre
+Malta,2022,5,0,0,False,HIC,pre
+Mauritius,2007,1,0,0,False,LMIC (approx.),pre
+Mayotte,2016,5,0,0,False,HIC,pre
+Mayotte,2017,3,0,0,False,HIC,pre
+Mayotte,2018,11,0,0,False,HIC,pre
+Mayotte,2019,4,0,0,False,HIC,pre
+Mayotte,2020,13,0,0,False,HIC,pre
+Mexico,1974,1,0,0,False,LMIC (approx.),pre
+Mexico,1986,1,0,0,False,LMIC (approx.),pre
+Mexico,1987,1,0,0,False,LMIC (approx.),pre
+Mexico,1988,3,0,0,False,LMIC (approx.),pre
+Mexico,1990,103,0,0,False,LMIC (approx.),pre
+Mexico,1991,16,0,0,False,LMIC (approx.),pre
+Mexico,1998,5,0,0,False,LMIC (approx.),pre
+Mexico,1999,10,0,0,False,LMIC (approx.),pre
+Mexico,2000,9,0,0,False,LMIC (approx.),pre
+Mexico,2001,2,0,0,False,LMIC (approx.),pre
+Mexico,2002,39,0,0,False,LMIC (approx.),pre
+Mexico,2004,1,0,0,False,LMIC (approx.),pre
+Mexico,2007,1,0,0,False,LMIC (approx.),pre
+Mexico,2009,11,0,0,False,LMIC (approx.),pre
+Mexico,2010,15,0,0,False,LMIC (approx.),pre
+Mexico,2011,14,0,0,False,LMIC (approx.),pre
+Mexico,2012,11,0,0,False,LMIC (approx.),pre
+Mexico,2013,8,0,0,False,LMIC (approx.),pre
+Mexico,2014,3,0,0,False,LMIC (approx.),pre
+Mexico,2015,85,0,0,False,LMIC (approx.),pre
+Mexico,2016,20,0,0,False,LMIC (approx.),pre
+Mexico,2017,66,0,0,False,LMIC (approx.),pre
+Mexico,2018,7,0,0,False,LMIC (approx.),pre
+Mexico,2019,56,0,0,False,LMIC (approx.),pre
+Mexico,2020,65,0,0,False,LMIC (approx.),pre
+Mexico,2021,85,0,0,False,LMIC (approx.),pre
+Mexico,2022,17,0,0,False,LMIC (approx.),pre
+Mexico,2023,262,154,154,False,LMIC (approx.),post
+Mexico,2024,75,0,0,False,LMIC (approx.),post
+Mexico,2025,34,0,0,False,LMIC (approx.),post
+Mexico,2026,1,0,0,False,LMIC (approx.),post
+Mexico,,4,0,0,False,LMIC (approx.),missing
+Moldova,2023,1,0,0,False,LMIC (approx.),post
+Mongolia,2017,49,0,0,False,LMIC (approx.),pre
+Montenegro,2021,6,0,0,False,LMIC (approx.),pre
+Morocco,1997,2,0,0,False,LMIC (approx.),pre
+Morocco,2005,1,0,0,False,LMIC (approx.),pre
+Morocco,2006,2,0,0,False,LMIC (approx.),pre
+Morocco,2012,3,0,0,False,LMIC (approx.),pre
+Morocco,2015,2,0,0,False,LMIC (approx.),pre
+Morocco,2016,4,0,0,False,LMIC (approx.),pre
+Morocco,2017,1,0,0,False,LMIC (approx.),pre
+Morocco,2018,1,0,0,False,LMIC (approx.),pre
+Morocco,2019,1,0,0,False,LMIC (approx.),pre
+Morocco,2021,2,0,0,False,LMIC (approx.),pre
+Morocco,2022,16,0,0,False,LMIC (approx.),pre
+Morocco,2023,5,0,0,False,LMIC (approx.),post
+Morocco,2024,35,0,0,False,LMIC (approx.),post
+Morocco,,18,0,0,False,LMIC (approx.),missing
+Mozambique,2007,14,0,0,False,LMIC (approx.),pre
+Mozambique,2008,28,0,0,False,LMIC (approx.),pre
+Mozambique,2009,19,0,0,False,LMIC (approx.),pre
+Mozambique,2010,12,0,0,False,LMIC (approx.),pre
+Mozambique,2011,3,0,0,False,LMIC (approx.),pre
+Mozambique,2012,12,0,0,False,LMIC (approx.),pre
+Mozambique,2017,35,0,0,False,LMIC (approx.),pre
+Mozambique,2018,1,0,0,False,LMIC (approx.),pre
+Mozambique,2020,12,0,0,False,LMIC (approx.),pre
+Mozambique,2021,40,0,0,False,LMIC (approx.),pre
+Mozambique,2022,37,0,0,False,LMIC (approx.),pre
+Mozambique,,145,0,0,False,LMIC (approx.),missing
+Myanmar,1989,1,0,0,False,LMIC (approx.),pre
+Myanmar,2014,3,0,0,False,LMIC (approx.),pre
+Myanmar,2015,14,0,0,False,LMIC (approx.),pre
+Myanmar,2016,52,0,0,False,LMIC (approx.),pre
+Myanmar,2017,19,0,0,False,LMIC (approx.),pre
+Myanmar,2018,24,0,0,False,LMIC (approx.),pre
+Myanmar,2022,8,0,0,False,LMIC (approx.),pre
+Myanmar,2023,2,0,0,False,LMIC (approx.),post
+Myanmar,2024,3,0,0,False,LMIC (approx.),post
+Myanmar,2025,5,0,0,False,LMIC (approx.),post
+Myanmar,,3,0,0,False,LMIC (approx.),missing
+Namibia,2023,11,0,0,False,LMIC (approx.),post
+Namibia,2024,8,0,0,False,LMIC (approx.),post
+Nepal,1996,2,0,0,True,South Asia,pre
+Nepal,2006,1,0,0,True,South Asia,pre
+Nepal,2008,1,0,0,True,South Asia,pre
+Nepal,2009,2,0,0,True,South Asia,pre
+Nepal,2010,7,0,0,True,South Asia,pre
+Nepal,2011,3,0,0,True,South Asia,pre
+Nepal,2012,7,0,0,True,South Asia,pre
+Nepal,2013,39,0,0,True,South Asia,pre
+Nepal,2014,56,0,0,True,South Asia,pre
+Nepal,2017,2,0,0,True,South Asia,pre
+Nepal,2022,111,8,8,True,South Asia,pre
+Nepal,2023,43,0,0,True,South Asia,post
+Netherlands,1975,7,0,0,False,HIC,pre
+Netherlands,1976,25,0,0,False,HIC,pre
+Netherlands,1977,18,0,0,False,HIC,pre
+Netherlands,1978,48,0,0,False,HIC,pre
+Netherlands,1979,46,0,0,False,HIC,pre
+Netherlands,1980,37,0,0,False,HIC,pre
+Netherlands,1981,48,0,0,False,HIC,pre
+Netherlands,1982,39,0,0,False,HIC,pre
+Netherlands,1983,67,0,0,False,HIC,pre
+Netherlands,1984,45,0,0,False,HIC,pre
+Netherlands,1985,41,0,0,False,HIC,pre
+Netherlands,1986,47,0,0,False,HIC,pre
+Netherlands,1987,40,0,0,False,HIC,pre
+Netherlands,1988,46,0,0,False,HIC,pre
+Netherlands,1989,47,0,0,False,HIC,pre
+Netherlands,1990,46,0,0,False,HIC,pre
+Netherlands,1991,35,0,0,False,HIC,pre
+Netherlands,1992,34,0,0,False,HIC,pre
+Netherlands,1993,29,0,0,False,HIC,pre
+Netherlands,1994,39,0,0,False,HIC,pre
+Netherlands,1995,12,0,0,False,HIC,pre
+Netherlands,1996,37,0,0,False,HIC,pre
+Netherlands,1997,53,0,0,False,HIC,pre
+Netherlands,1998,29,0,0,False,HIC,pre
+Netherlands,1999,29,0,0,False,HIC,pre
+Netherlands,2000,24,0,0,False,HIC,pre
+Netherlands,2001,38,0,0,False,HIC,pre
+Netherlands,2002,46,0,0,False,HIC,pre
+Netherlands,2003,37,0,0,False,HIC,pre
+Netherlands,2004,19,0,0,False,HIC,pre
+Netherlands,2005,37,0,0,False,HIC,pre
+Netherlands,2006,41,0,0,False,HIC,pre
+Netherlands,2007,48,0,0,False,HIC,pre
+Netherlands,2008,54,0,0,False,HIC,pre
+Netherlands,2009,186,0,0,False,HIC,pre
+Netherlands,2010,95,0,0,False,HIC,pre
+Netherlands,2011,89,0,0,False,HIC,pre
+Netherlands,2012,132,0,0,False,HIC,pre
+Netherlands,2013,514,0,0,False,HIC,pre
+Netherlands,2014,624,5,0,False,HIC,pre
+Netherlands,2015,614,15,0,False,HIC,pre
+Netherlands,2016,753,20,0,False,HIC,pre
+Netherlands,2017,689,58,0,False,HIC,pre
+Netherlands,2018,1091,6,0,False,HIC,pre
+Netherlands,2019,845,0,0,False,HIC,pre
+Netherlands,2020,465,0,0,False,HIC,pre
+Netherlands,2021,528,338,338,False,HIC,pre
+Netherlands,2022,680,0,0,False,HIC,pre
+Netherlands,2023,796,0,0,False,HIC,post
+Netherlands,2024,585,0,0,False,HIC,post
+Netherlands,2025,7,0,0,False,HIC,post
+Netherlands,2026,10,0,0,False,HIC,post
+Netherlands,,3136,66,0,False,HIC,missing
+New Caledonia,2013,2,0,0,False,HIC,pre
+New Caledonia,2014,6,0,0,False,HIC,pre
+New Caledonia,2018,1,0,0,False,HIC,pre
+New Caledonia,2021,12,0,0,False,HIC,pre
+New Caledonia,2022,20,0,0,False,HIC,pre
+New Zealand,1900,54,0,0,False,HIC,pre
+New Zealand,1985,1,0,0,False,HIC,pre
+New Zealand,1997,7,0,0,False,HIC,pre
+New Zealand,1998,5,0,0,False,HIC,pre
+New Zealand,1999,8,0,0,False,HIC,pre
+New Zealand,2000,12,0,0,False,HIC,pre
+New Zealand,2001,63,0,0,False,HIC,pre
+New Zealand,2002,149,0,0,False,HIC,pre
+New Zealand,2003,2,0,0,False,HIC,pre
+New Zealand,2004,14,0,0,False,HIC,pre
+New Zealand,2005,12,0,0,False,HIC,pre
+New Zealand,2006,13,0,0,False,HIC,pre
+New Zealand,2007,152,0,0,False,HIC,pre
+New Zealand,2008,26,0,0,False,HIC,pre
+New Zealand,2009,36,0,0,False,HIC,pre
+New Zealand,2010,35,0,0,False,HIC,pre
+New Zealand,2011,25,0,0,False,HIC,pre
+New Zealand,2012,25,0,0,False,HIC,pre
+New Zealand,2013,293,0,0,False,HIC,pre
+New Zealand,2014,197,0,0,False,HIC,pre
+New Zealand,2015,125,0,0,False,HIC,pre
+New Zealand,2016,607,0,0,False,HIC,pre
+New Zealand,2017,648,0,0,False,HIC,pre
+New Zealand,2018,459,0,0,False,HIC,pre
+New Zealand,2019,935,0,0,False,HIC,pre
+New Zealand,2020,1168,0,0,False,HIC,pre
+New Zealand,2021,775,0,0,False,HIC,pre
+New Zealand,2022,725,0,0,False,HIC,pre
+New Zealand,2023,52,0,0,False,HIC,post
+New Zealand,2024,25,0,0,False,HIC,post
+New Zealand,,7,0,0,False,HIC,missing
+Nicaragua,2005,2,0,0,False,LMIC (approx.),pre
+Niger,2016,209,0,0,False,LMIC (approx.),pre
+Niger,2017,110,0,0,False,LMIC (approx.),pre
+Niger,2020,2,0,0,False,LMIC (approx.),pre
+Niger,2025,3,0,0,False,LMIC (approx.),post
+Nigeria,1973,1,0,0,False,LMIC (approx.),pre
+Nigeria,1984,1,0,0,False,LMIC (approx.),pre
+Nigeria,2003,1,0,0,False,LMIC (approx.),pre
+Nigeria,2011,1,0,0,False,LMIC (approx.),pre
+Nigeria,2012,3,0,0,False,LMIC (approx.),pre
+Nigeria,2013,7,0,0,False,LMIC (approx.),pre
+Nigeria,2014,8,0,0,False,LMIC (approx.),pre
+Nigeria,2015,164,0,0,False,LMIC (approx.),pre
+Nigeria,2016,56,0,0,False,LMIC (approx.),pre
+Nigeria,2017,122,0,0,False,LMIC (approx.),pre
+Nigeria,2018,43,0,0,False,LMIC (approx.),pre
+Nigeria,2019,146,1,1,False,LMIC (approx.),pre
+Nigeria,2020,181,0,0,False,LMIC (approx.),pre
+Nigeria,2021,138,0,0,False,LMIC (approx.),pre
+Nigeria,2022,20,4,4,False,LMIC (approx.),pre
+Nigeria,2023,36,0,0,False,LMIC (approx.),post
+Nigeria,2024,17,0,0,False,LMIC (approx.),post
+Nigeria,2025,4,0,0,False,LMIC (approx.),post
+Nigeria,2026,4,0,0,False,LMIC (approx.),post
+Nigeria,,45,2,2,False,LMIC (approx.),missing
+Norway,1998,3,0,0,False,HIC,pre
+Norway,1999,2,0,0,False,HIC,pre
+Norway,2000,3,0,0,False,HIC,pre
+Norway,2001,1,0,0,False,HIC,pre
+Norway,2002,11,0,0,False,HIC,pre
+Norway,2003,1,0,0,False,HIC,pre
+Norway,2004,3,0,0,False,HIC,pre
+Norway,2005,2,0,0,False,HIC,pre
+Norway,2006,41,0,0,False,HIC,pre
+Norway,2007,12,0,0,False,HIC,pre
+Norway,2008,3,0,0,False,HIC,pre
+Norway,2009,48,0,0,False,HIC,pre
+Norway,2010,31,0,0,False,HIC,pre
+Norway,2011,46,0,0,False,HIC,pre
+Norway,2012,162,0,0,False,HIC,pre
+Norway,2013,53,0,0,False,HIC,pre
+Norway,2014,454,0,0,False,HIC,pre
+Norway,2015,334,0,0,False,HIC,pre
+Norway,2016,369,0,0,False,HIC,pre
+Norway,2017,160,0,0,False,HIC,pre
+Norway,2018,412,0,0,False,HIC,pre
+Norway,2019,906,0,0,False,HIC,pre
+Norway,2020,503,0,0,False,HIC,pre
+Norway,2021,441,0,0,False,HIC,pre
+Norway,2022,375,0,0,False,HIC,pre
+Norway,2023,52,0,0,False,HIC,post
+Norway,2024,32,0,0,False,HIC,post
+Norway,,262,0,0,False,HIC,missing
+OUTPATIENT,2013,1,0,0,False,LMIC (approx.),pre
+Oman,2015,35,0,0,False,HIC,pre
+Oman,2019,37,0,0,False,HIC,pre
+Oman,2023,11,0,0,False,HIC,post
+Pacific Ocean,2012,1,0,0,False,LMIC (approx.),pre
+Pakistan,1984,6,0,0,True,South Asia,pre
+Pakistan,2002,3,0,0,True,South Asia,pre
+Pakistan,2003,4,0,0,True,South Asia,pre
+Pakistan,2007,32,0,0,True,South Asia,pre
+Pakistan,2008,76,0,0,True,South Asia,pre
+Pakistan,2009,59,0,0,True,South Asia,pre
+Pakistan,2010,70,0,0,True,South Asia,pre
+Pakistan,2011,8,0,0,True,South Asia,pre
+Pakistan,2012,39,0,0,True,South Asia,pre
+Pakistan,2013,2,0,0,True,South Asia,pre
+Pakistan,2014,20,0,0,True,South Asia,pre
+Pakistan,2015,3,1,1,True,South Asia,pre
+Pakistan,2016,234,1,1,True,South Asia,pre
+Pakistan,2017,33,0,0,True,South Asia,pre
+Pakistan,2018,88,0,0,True,South Asia,pre
+Pakistan,2019,483,0,0,True,South Asia,pre
+Pakistan,2020,160,0,0,True,South Asia,pre
+Pakistan,2021,44,0,0,True,South Asia,pre
+Pakistan,2022,74,55,54,True,South Asia,pre
+Pakistan,2023,17,0,0,True,South Asia,post
+Pakistan,2024,23,2,0,True,South Asia,post
+Pakistan,2025,4,0,0,True,South Asia,post
+Pakistan,,246,1,1,True,South Asia,missing
+Panama,2010,1,0,0,False,HIC,pre
+Panama,2023,19,0,0,False,HIC,post
+Papua New Guinea,2008,1,0,0,False,LMIC (approx.),pre
+Papua New Guinea,,3,0,0,False,LMIC (approx.),missing
+Paraguay,2003,2,0,0,False,LMIC (approx.),pre
+Paraguay,2004,1,0,0,False,LMIC (approx.),pre
+Paraguay,2008,5,0,0,False,LMIC (approx.),pre
+Paraguay,2009,2,0,0,False,LMIC (approx.),pre
+Paraguay,2010,1,0,0,False,LMIC (approx.),pre
+Paraguay,2011,4,0,0,False,LMIC (approx.),pre
+Paraguay,2012,68,0,0,False,LMIC (approx.),pre
+Paraguay,2013,14,0,0,False,LMIC (approx.),pre
+Paraguay,2014,1,0,0,False,LMIC (approx.),pre
+Paraguay,2015,1,0,0,False,LMIC (approx.),pre
+Paraguay,2016,26,0,0,False,LMIC (approx.),pre
+Paraguay,2017,1,0,0,False,LMIC (approx.),pre
+Paraguay,2018,1,0,0,False,LMIC (approx.),pre
+Paraguay,2020,135,0,0,False,LMIC (approx.),pre
+Peru,1983,1,0,0,False,LMIC (approx.),pre
+Peru,1993,1,0,0,False,LMIC (approx.),pre
+Peru,1999,16,0,0,False,LMIC (approx.),pre
+Peru,2000,1,0,0,False,LMIC (approx.),pre
+Peru,2005,4,0,0,False,LMIC (approx.),pre
+Peru,2006,5,0,0,False,LMIC (approx.),pre
+Peru,2007,13,0,0,False,LMIC (approx.),pre
+Peru,2008,5,0,0,False,LMIC (approx.),pre
+Peru,2009,3,0,0,False,LMIC (approx.),pre
+Peru,2010,5,0,0,False,LMIC (approx.),pre
+Peru,2011,12,0,0,False,LMIC (approx.),pre
+Peru,2012,62,0,0,False,LMIC (approx.),pre
+Peru,2013,85,0,0,False,LMIC (approx.),pre
+Peru,2014,36,0,0,False,LMIC (approx.),pre
+Peru,2015,20,0,0,False,LMIC (approx.),pre
+Peru,2016,5,0,0,False,LMIC (approx.),pre
+Peru,2017,116,0,0,False,LMIC (approx.),pre
+Peru,2018,172,0,0,False,LMIC (approx.),pre
+Peru,2019,135,0,0,False,LMIC (approx.),pre
+Peru,2020,15,0,0,False,LMIC (approx.),pre
+Peru,2021,46,0,0,False,LMIC (approx.),pre
+Peru,2022,99,0,0,False,LMIC (approx.),pre
+Peru,2023,132,0,0,False,LMIC (approx.),post
+Peru,2024,23,0,0,False,LMIC (approx.),post
+Peru,2025,16,0,0,False,LMIC (approx.),post
+Peru,,1,0,0,False,LMIC (approx.),missing
+Philippines,1979,1,0,0,False,LMIC (approx.),pre
+Philippines,2016,4,0,0,False,LMIC (approx.),pre
+Philippines,2017,2,0,0,False,LMIC (approx.),pre
+Philippines,2018,2,0,0,False,LMIC (approx.),pre
+Philippines,2023,1,0,0,False,LMIC (approx.),post
+Philippines,2024,7,0,0,False,LMIC (approx.),post
+Poland,1991,1,0,0,False,HIC,pre
+Poland,1993,2,0,0,False,HIC,pre
+Poland,2003,1,0,0,False,HIC,pre
+Poland,2004,1,0,0,False,HIC,pre
+Poland,2005,1,0,0,False,HIC,pre
+Poland,2006,1,0,0,False,HIC,pre
+Poland,2007,1,0,0,False,HIC,pre
+Poland,2008,4,0,0,False,HIC,pre
+Poland,2009,9,0,0,False,HIC,pre
+Poland,2010,12,0,0,False,HIC,pre
+Poland,2011,3,0,0,False,HIC,pre
+Poland,2012,15,0,0,False,HIC,pre
+Poland,2013,34,0,0,False,HIC,pre
+Poland,2014,67,0,0,False,HIC,pre
+Poland,2015,156,0,0,False,HIC,pre
+Poland,2016,185,0,0,False,HIC,pre
+Poland,2017,57,0,0,False,HIC,pre
+Poland,2018,54,0,0,False,HIC,pre
+Poland,2019,69,0,0,False,HIC,pre
+Poland,2020,69,0,0,False,HIC,pre
+Poland,2021,51,0,0,False,HIC,pre
+Poland,2022,27,0,0,False,HIC,pre
+Poland,2023,81,0,0,False,HIC,post
+Poland,2024,1,0,0,False,HIC,post
+Poland,,15,0,0,False,HIC,missing
+Portugal,1990,14,0,0,False,HIC,pre
+Portugal,1991,4,0,0,False,HIC,pre
+Portugal,1994,128,0,0,False,HIC,pre
+Portugal,1995,12,0,0,False,HIC,pre
+Portugal,1996,27,0,0,False,HIC,pre
+Portugal,1997,30,0,0,False,HIC,pre
+Portugal,1999,2,0,0,False,HIC,pre
+Portugal,2000,2,0,0,False,HIC,pre
+Portugal,2002,1,0,0,False,HIC,pre
+Portugal,2006,4,0,0,False,HIC,pre
+Portugal,2007,8,0,0,False,HIC,pre
+Portugal,2008,15,0,0,False,HIC,pre
+Portugal,2009,5,0,0,False,HIC,pre
+Portugal,2011,7,0,0,False,HIC,pre
+Portugal,2012,2,0,0,False,HIC,pre
+Portugal,2013,5,0,0,False,HIC,pre
+Portugal,2014,6,0,0,False,HIC,pre
+Portugal,2015,13,2,2,False,HIC,pre
+Portugal,2016,6,0,0,False,HIC,pre
+Portugal,2017,42,7,7,False,HIC,pre
+Portugal,2018,78,5,5,False,HIC,pre
+Portugal,2019,185,3,3,False,HIC,pre
+Portugal,2020,121,3,3,False,HIC,pre
+Portugal,2021,120,9,9,False,HIC,pre
+Portugal,2022,151,10,10,False,HIC,pre
+Portugal,2023,118,0,0,False,HIC,post
+Portugal,2024,54,0,0,False,HIC,post
+Portugal,2025,58,0,0,False,HIC,post
+Portugal,2026,13,0,0,False,HIC,post
+Portugal,,30,0,0,False,HIC,missing
+Puerto Rico,2012,1,0,0,False,HIC,pre
+Puerto Rico,2015,2,0,0,False,HIC,pre
+Puerto Rico,2016,1,0,0,False,HIC,pre
+Puerto Rico,2023,1,0,0,False,HIC,post
+Qatar,2015,10,0,0,False,HIC,pre
+Qatar,2016,15,0,0,False,HIC,pre
+Qatar,2017,29,0,0,False,HIC,pre
+Qatar,2018,266,0,0,False,HIC,pre
+Qatar,2019,69,0,0,False,HIC,pre
+Qatar,2020,13,0,0,False,HIC,pre
+Qatar,2021,13,0,0,False,HIC,pre
+Qatar,2022,20,0,0,False,HIC,pre
+Qatar,2023,24,0,0,False,HIC,post
+Qatar,2024,43,0,0,False,HIC,post
+Qatar,2025,1,0,0,False,HIC,post
+Republic of the Congo,2010,1,0,0,False,LMIC (approx.),pre
+Reunion,2013,10,0,0,False,HIC,pre
+Reunion,2014,1,0,0,False,HIC,pre
+Reunion,2015,5,0,0,False,HIC,pre
+Reunion,2016,4,0,0,False,HIC,pre
+Reunion,2017,9,0,0,False,HIC,pre
+Reunion,2018,34,0,0,False,HIC,pre
+Reunion,2019,17,0,0,False,HIC,pre
+Reunion,2020,11,0,0,False,HIC,pre
+Reunion,2024,1,0,0,False,HIC,post
+Reunion,,1,0,0,False,HIC,missing
+Romania,1955,12,0,0,False,HIC,pre
+Romania,1978,1,0,0,False,HIC,pre
+Romania,2000,1,0,0,False,HIC,pre
+Romania,2011,110,0,0,False,HIC,pre
+Romania,2014,5,0,0,False,HIC,pre
+Romania,2016,25,0,0,False,HIC,pre
+Romania,2017,2,0,0,False,HIC,pre
+Romania,2018,22,0,0,False,HIC,pre
+Romania,2019,19,0,0,False,HIC,pre
+Romania,2020,41,0,0,False,HIC,pre
+Romania,2021,7,0,0,False,HIC,pre
+Romania,2022,24,0,0,False,HIC,pre
+Romania,2023,13,0,0,False,HIC,post
+Romania,,172,0,0,False,HIC,missing
+Russia,1985,1,0,0,False,HIC,pre
+Russia,1987,1,0,0,False,HIC,pre
+Russia,2005,1,0,0,False,HIC,pre
+Russia,2006,3,0,0,False,HIC,pre
+Russia,2007,1,0,0,False,HIC,pre
+Russia,2011,1,0,0,False,HIC,pre
+Russia,2012,146,0,0,False,HIC,pre
+Russia,2013,17,0,0,False,HIC,pre
+Russia,2014,4,0,0,False,HIC,pre
+Russia,2015,20,0,0,False,HIC,pre
+Russia,2016,29,0,0,False,HIC,pre
+Russia,2017,103,0,0,False,HIC,pre
+Russia,2018,49,0,0,False,HIC,pre
+Russia,2019,55,0,0,False,HIC,pre
+Russia,2020,18,0,0,False,HIC,pre
+Russia,2021,42,0,0,False,HIC,pre
+Russia,2022,48,0,0,False,HIC,pre
+Russia,2023,89,0,0,False,HIC,post
+Russia,2024,35,0,0,False,HIC,post
+Russia,2025,8,0,0,False,HIC,post
+Russia,2026,3,0,0,False,HIC,post
+Russia,,199,0,0,False,HIC,missing
+Rwanda,2014,133,0,0,False,LMIC (approx.),pre
+Rwanda,2021,53,0,0,False,LMIC (approx.),pre
+Rwanda,2023,1,0,0,False,LMIC (approx.),post
+Rwanda,,17,0,0,False,LMIC (approx.),missing
+Saint Kitts and Nevis,2023,4,0,0,False,HIC,post
+Saint Kitts and Nevis,2024,1,0,0,False,HIC,post
+Samoa,,3,0,0,False,LMIC (approx.),missing
+Sao Tome and Principe,2022,21,0,0,False,LMIC (approx.),pre
+Sao Tome and Principe,2023,87,0,0,False,LMIC (approx.),post
+Saudi Arabia,1991,1,0,0,False,HIC,pre
+Saudi Arabia,2012,1,0,0,False,HIC,pre
+Saudi Arabia,2013,1,0,0,False,HIC,pre
+Saudi Arabia,2014,20,0,0,False,HIC,pre
+Saudi Arabia,2015,1,0,0,False,HIC,pre
+Saudi Arabia,2016,3,0,0,False,HIC,pre
+Saudi Arabia,2017,16,0,0,False,HIC,pre
+Saudi Arabia,2019,36,0,0,False,HIC,pre
+Saudi Arabia,2020,36,0,0,False,HIC,pre
+Saudi Arabia,2021,8,0,0,False,HIC,pre
+Saudi Arabia,2022,9,0,0,False,HIC,pre
+Saudi Arabia,2023,1,0,0,False,HIC,post
+Saudi Arabia,2024,37,0,0,False,HIC,post
+Saudi Arabia,,5,0,0,False,HIC,missing
+Senegal,2006,1,0,0,False,LMIC (approx.),pre
+Senegal,2015,1,0,0,False,LMIC (approx.),pre
+Senegal,2018,2,0,0,False,LMIC (approx.),pre
+Senegal,2019,15,0,0,False,LMIC (approx.),pre
+Senegal,2020,11,0,0,False,LMIC (approx.),pre
+Senegal,2021,25,0,0,False,LMIC (approx.),pre
+Senegal,2022,130,0,0,False,LMIC (approx.),pre
+Senegal,2023,42,0,0,False,LMIC (approx.),post
+Senegal,2024,11,0,0,False,LMIC (approx.),post
+Senegal,2025,1,0,0,False,LMIC (approx.),post
+Senegal,,1,0,0,False,LMIC (approx.),missing
+Serbia,2007,1,0,0,False,LMIC (approx.),pre
+Serbia,2010,4,0,0,False,LMIC (approx.),pre
+Serbia,2015,1,0,0,False,LMIC (approx.),pre
+Serbia,2019,10,0,0,False,LMIC (approx.),pre
+Serbia,2020,5,0,0,False,LMIC (approx.),pre
+Singapore,1900,1,0,0,False,HIC,pre
+Singapore,2010,5,0,0,False,HIC,pre
+Singapore,2011,18,0,0,False,HIC,pre
+Singapore,2012,54,0,0,False,HIC,pre
+Singapore,2013,62,0,0,False,HIC,pre
+Singapore,2014,175,0,0,False,HIC,pre
+Singapore,2015,243,0,0,False,HIC,pre
+Singapore,2016,88,0,0,False,HIC,pre
+Singapore,2017,257,0,0,False,HIC,pre
+Singapore,2018,576,0,0,False,HIC,pre
+Singapore,2019,69,0,0,False,HIC,pre
+Singapore,2020,12,0,0,False,HIC,pre
+Singapore,2021,62,0,0,False,HIC,pre
+Singapore,2022,19,0,0,False,HIC,pre
+Singapore,2023,1,0,0,False,HIC,post
+Singapore,2024,50,0,0,False,HIC,post
+Singapore,,718,0,0,False,HIC,missing
+Slovakia,1990,1,0,0,False,HIC,pre
+Slovakia,2005,1,0,0,False,HIC,pre
+Slovakia,2010,1,0,0,False,HIC,pre
+Slovakia,2013,1,0,0,False,HIC,pre
+Slovakia,2014,12,0,0,False,HIC,pre
+Slovakia,2016,5,0,0,False,HIC,pre
+Slovakia,2017,1,0,0,False,HIC,pre
+Slovakia,2018,5,0,0,False,HIC,pre
+Slovakia,2019,1,0,0,False,HIC,pre
+Slovakia,2020,4,0,0,False,HIC,pre
+Slovakia,2021,3,0,0,False,HIC,pre
+Slovakia,2022,8,0,0,False,HIC,pre
+Slovakia,2024,7,0,0,False,HIC,post
+Slovakia,2025,31,0,0,False,HIC,post
+Slovakia,2026,9,0,0,False,HIC,post
+Slovakia,,1,0,0,False,HIC,missing
+Slovenia,2002,10,0,0,False,HIC,pre
+Slovenia,2003,1,0,0,False,HIC,pre
+Slovenia,2016,1,0,0,False,HIC,pre
+Slovenia,2018,6,0,0,False,HIC,pre
+Slovenia,2019,13,0,0,False,HIC,pre
+Slovenia,2020,5,0,0,False,HIC,pre
+Slovenia,2022,13,0,0,False,HIC,pre
+Slovenia,2023,957,0,0,False,HIC,post
+Slovenia,2024,615,0,0,False,HIC,post
+Slovenia,2025,172,0,0,False,HIC,post
+Slovenia,,3,0,0,False,HIC,missing
+Somalia,,4,0,0,False,LMIC (approx.),missing
+South Africa,2005,1,0,0,False,LMIC (approx.),pre
+South Africa,2008,2,0,0,False,LMIC (approx.),pre
+South Africa,2009,3,0,0,False,LMIC (approx.),pre
+South Africa,2010,3,0,0,False,LMIC (approx.),pre
+South Africa,2011,103,0,0,False,LMIC (approx.),pre
+South Africa,2012,101,0,0,False,LMIC (approx.),pre
+South Africa,2013,128,0,0,False,LMIC (approx.),pre
+South Africa,2014,103,0,0,False,LMIC (approx.),pre
+South Africa,2015,88,0,0,False,LMIC (approx.),pre
+South Africa,2016,71,0,0,False,LMIC (approx.),pre
+South Africa,2017,139,0,0,False,LMIC (approx.),pre
+South Africa,2018,113,2,2,False,LMIC (approx.),pre
+South Africa,2019,226,0,0,False,LMIC (approx.),pre
+South Africa,2020,116,0,0,False,LMIC (approx.),pre
+South Africa,2021,148,0,0,False,LMIC (approx.),pre
+South Africa,2022,21,0,0,False,LMIC (approx.),pre
+South Africa,2023,287,0,0,False,LMIC (approx.),post
+South Africa,2024,69,0,0,False,LMIC (approx.),post
+South Africa,2025,90,0,0,False,LMIC (approx.),post
+South Africa,2026,20,0,0,False,LMIC (approx.),post
+South Africa,,14,0,0,False,LMIC (approx.),missing
+South Korea,1979,1,0,0,False,HIC,pre
+South Korea,1980,1,0,0,False,HIC,pre
+South Korea,1981,1,0,0,False,HIC,pre
+South Korea,1982,3,0,0,False,HIC,pre
+South Korea,1983,1,0,0,False,HIC,pre
+South Korea,1985,1,0,0,False,HIC,pre
+South Korea,1987,1,0,0,False,HIC,pre
+South Korea,1991,1,0,0,False,HIC,pre
+South Korea,1994,1,0,0,False,HIC,pre
+South Korea,1996,3,0,0,False,HIC,pre
+South Korea,1998,1,0,0,False,HIC,pre
+South Korea,1999,2,0,0,False,HIC,pre
+South Korea,2000,5,0,0,False,HIC,pre
+South Korea,2001,2,0,0,False,HIC,pre
+South Korea,2002,2,0,0,False,HIC,pre
+South Korea,2003,15,0,0,False,HIC,pre
+South Korea,2004,4,0,0,False,HIC,pre
+South Korea,2005,2,0,0,False,HIC,pre
+South Korea,2007,1,0,0,False,HIC,pre
+South Korea,2008,9,0,0,False,HIC,pre
+South Korea,2009,10,0,0,False,HIC,pre
+South Korea,2010,20,0,0,False,HIC,pre
+South Korea,2011,29,0,0,False,HIC,pre
+South Korea,2012,62,0,0,False,HIC,pre
+South Korea,2013,63,0,0,False,HIC,pre
+South Korea,2014,64,0,0,False,HIC,pre
+South Korea,2015,79,0,0,False,HIC,pre
+South Korea,2016,250,0,0,False,HIC,pre
+South Korea,2017,288,0,0,False,HIC,pre
+South Korea,2018,161,0,0,False,HIC,pre
+South Korea,2019,124,0,0,False,HIC,pre
+South Korea,2020,105,0,0,False,HIC,pre
+South Korea,2021,111,0,0,False,HIC,pre
+South Korea,2022,201,0,0,False,HIC,pre
+South Korea,2023,213,0,0,False,HIC,post
+South Korea,2024,14,0,0,False,HIC,post
+South Korea,2025,14,0,0,False,HIC,post
+South Korea,2026,5,0,0,False,HIC,post
+South Korea,,12,0,0,False,HIC,missing
+South Sudan,2013,1,0,0,False,LMIC (approx.),pre
+South Sudan,2014,6,0,0,False,LMIC (approx.),pre
+Spain,1988,2,0,0,False,HIC,pre
+Spain,1989,5,0,0,False,HIC,pre
+Spain,1992,1,0,0,False,HIC,pre
+Spain,1993,1,0,0,False,HIC,pre
+Spain,1994,1,0,0,False,HIC,pre
+Spain,1995,2,0,0,False,HIC,pre
+Spain,1996,3,0,0,False,HIC,pre
+Spain,1997,6,0,0,False,HIC,pre
+Spain,1998,1,0,0,False,HIC,pre
+Spain,1999,3,0,0,False,HIC,pre
+Spain,2000,6,0,0,False,HIC,pre
+Spain,2001,3,0,0,False,HIC,pre
+Spain,2002,5,0,0,False,HIC,pre
+Spain,2003,17,0,0,False,HIC,pre
+Spain,2004,5,0,0,False,HIC,pre
+Spain,2005,12,0,0,False,HIC,pre
+Spain,2006,27,0,0,False,HIC,pre
+Spain,2007,59,0,0,False,HIC,pre
+Spain,2008,58,0,0,False,HIC,pre
+Spain,2009,74,0,0,False,HIC,pre
+Spain,2010,96,0,0,False,HIC,pre
+Spain,2011,111,0,0,False,HIC,pre
+Spain,2012,38,0,0,False,HIC,pre
+Spain,2013,160,0,0,False,HIC,pre
+Spain,2014,197,0,0,False,HIC,pre
+Spain,2015,515,1,1,False,HIC,pre
+Spain,2016,364,0,0,False,HIC,pre
+Spain,2017,435,0,0,False,HIC,pre
+Spain,2018,530,0,0,False,HIC,pre
+Spain,2019,262,0,0,False,HIC,pre
+Spain,2020,464,0,0,False,HIC,pre
+Spain,2021,470,0,0,False,HIC,pre
+Spain,2022,237,0,0,False,HIC,pre
+Spain,2023,236,0,0,False,HIC,post
+Spain,2024,56,0,0,False,HIC,post
+Spain,2025,130,0,0,False,HIC,post
+Spain,2026,2,0,0,False,HIC,post
+Spain,,181,0,0,False,HIC,missing
+Sri Lanka,1965,1,0,0,True,South Asia,pre
+Sri Lanka,1986,1,0,0,True,South Asia,pre
+Sri Lanka,2002,2,0,0,True,South Asia,pre
+Sri Lanka,2003,2,0,0,True,South Asia,pre
+Sri Lanka,2004,1,0,0,True,South Asia,pre
+Sri Lanka,2005,2,0,0,True,South Asia,pre
+Sri Lanka,2006,1,0,0,True,South Asia,pre
+Sri Lanka,2015,1,0,0,True,South Asia,pre
+Sri Lanka,2017,63,0,0,True,South Asia,pre
+Sudan,2007,1,0,0,False,LMIC (approx.),pre
+Sudan,2008,1,0,0,False,LMIC (approx.),pre
+Sudan,2009,2,0,0,False,LMIC (approx.),pre
+Sudan,2010,2,0,0,False,LMIC (approx.),pre
+Sudan,2011,2,0,0,False,LMIC (approx.),pre
+Sudan,2013,1,0,0,False,LMIC (approx.),pre
+Sudan,2019,1,0,0,False,LMIC (approx.),pre
+Sudan,2020,7,0,0,False,LMIC (approx.),pre
+Sudan,2021,1,0,0,False,LMIC (approx.),pre
+Sudan,2022,1,0,0,False,LMIC (approx.),pre
+Svalbard,2017,4,0,0,False,LMIC (approx.),pre
+Swaziland,2021,5,0,0,False,LMIC (approx.),pre
+Swaziland,2022,10,0,0,False,LMIC (approx.),pre
+Sweden,1943,1,0,0,False,HIC,pre
+Sweden,1944,1,0,0,False,HIC,pre
+Sweden,1945,3,0,0,False,HIC,pre
+Sweden,1947,1,0,0,False,HIC,pre
+Sweden,1973,1,0,0,False,HIC,pre
+Sweden,1975,19,0,0,False,HIC,pre
+Sweden,1979,1,0,0,False,HIC,pre
+Sweden,1983,1,0,0,False,HIC,pre
+Sweden,1992,2,0,0,False,HIC,pre
+Sweden,1993,1,0,0,False,HIC,pre
+Sweden,1994,1,0,0,False,HIC,pre
+Sweden,1995,57,0,0,False,HIC,pre
+Sweden,1996,39,0,0,False,HIC,pre
+Sweden,1997,19,0,0,False,HIC,pre
+Sweden,1999,15,0,0,False,HIC,pre
+Sweden,2000,14,0,0,False,HIC,pre
+Sweden,2002,15,0,0,False,HIC,pre
+Sweden,2003,13,0,0,False,HIC,pre
+Sweden,2004,20,0,0,False,HIC,pre
+Sweden,2005,33,0,0,False,HIC,pre
+Sweden,2006,12,0,0,False,HIC,pre
+Sweden,2007,24,0,0,False,HIC,pre
+Sweden,2008,23,0,0,False,HIC,pre
+Sweden,2009,181,0,0,False,HIC,pre
+Sweden,2010,17,0,0,False,HIC,pre
+Sweden,2011,76,0,0,False,HIC,pre
+Sweden,2012,148,0,0,False,HIC,pre
+Sweden,2013,294,1,1,False,HIC,pre
+Sweden,2014,234,0,0,False,HIC,pre
+Sweden,2015,205,0,0,False,HIC,pre
+Sweden,2016,162,0,0,False,HIC,pre
+Sweden,2017,63,0,0,False,HIC,pre
+Sweden,2018,128,0,0,False,HIC,pre
+Sweden,2019,106,0,0,False,HIC,pre
+Sweden,2020,122,0,0,False,HIC,pre
+Sweden,2021,171,0,0,False,HIC,pre
+Sweden,2022,258,0,0,False,HIC,pre
+Sweden,2023,360,0,0,False,HIC,post
+Sweden,2024,143,0,0,False,HIC,post
+Sweden,,189,0,0,False,HIC,missing
+Switzerland,1951,1,0,0,False,HIC,pre
+Switzerland,1952,1,0,0,False,HIC,pre
+Switzerland,1988,1,0,0,False,HIC,pre
+Switzerland,1997,1,0,0,False,HIC,pre
+Switzerland,1998,1,0,0,False,HIC,pre
+Switzerland,1999,4,0,0,False,HIC,pre
+Switzerland,2000,2,0,0,False,HIC,pre
+Switzerland,2001,2,0,0,False,HIC,pre
+Switzerland,2002,2,0,0,False,HIC,pre
+Switzerland,2003,1,0,0,False,HIC,pre
+Switzerland,2007,1,0,0,False,HIC,pre
+Switzerland,2008,4,0,0,False,HIC,pre
+Switzerland,2009,1,0,0,False,HIC,pre
+Switzerland,2010,17,0,0,False,HIC,pre
+Switzerland,2011,43,0,0,False,HIC,pre
+Switzerland,2012,61,0,0,False,HIC,pre
+Switzerland,2013,61,0,0,False,HIC,pre
+Switzerland,2014,356,0,0,False,HIC,pre
+Switzerland,2015,67,0,0,False,HIC,pre
+Switzerland,2016,43,0,0,False,HIC,pre
+Switzerland,2017,144,0,0,False,HIC,pre
+Switzerland,2018,586,0,0,False,HIC,pre
+Switzerland,2019,738,0,0,False,HIC,pre
+Switzerland,2020,574,0,0,False,HIC,pre
+Switzerland,2021,337,0,0,False,HIC,pre
+Switzerland,2022,854,0,0,False,HIC,pre
+Switzerland,2023,305,0,0,False,HIC,post
+Switzerland,2024,36,0,0,False,HIC,post
+Switzerland,2025,7,0,0,False,HIC,post
+Switzerland,2026,1,0,0,False,HIC,post
+Switzerland,,180,0,0,False,HIC,missing
+Syria,2017,1,0,0,False,LMIC (approx.),pre
+Syria,2022,1,0,0,False,LMIC (approx.),pre
+Taiwan,2000,1,0,0,False,HIC,pre
+Taiwan,2007,2,0,0,False,HIC,pre
+Taiwan,2011,4,0,0,False,HIC,pre
+Taiwan,2012,1,0,0,False,HIC,pre
+Taiwan,2013,7,0,0,False,HIC,pre
+Taiwan,2014,5,0,0,False,HIC,pre
+Taiwan,2015,22,0,0,False,HIC,pre
+Taiwan,2016,12,1,1,False,HIC,pre
+Taiwan,2017,37,0,0,False,HIC,pre
+Taiwan,2018,5,0,0,False,HIC,pre
+Taiwan,2019,174,0,0,False,HIC,pre
+Taiwan,2020,173,0,0,False,HIC,pre
+Taiwan,2021,204,0,0,False,HIC,pre
+Taiwan,2022,76,0,0,False,HIC,pre
+Taiwan,2023,25,0,0,False,HIC,post
+Taiwan,2024,13,0,0,False,HIC,post
+Taiwan,2025,10,0,0,False,HIC,post
+Tajikistan,2017,1,0,0,False,LMIC (approx.),pre
+Tanzania,2001,5,0,0,False,LMIC (approx.),pre
+Tanzania,2002,25,0,0,False,LMIC (approx.),pre
+Tanzania,2004,1,0,0,False,LMIC (approx.),pre
+Tanzania,2006,2,0,0,False,LMIC (approx.),pre
+Tanzania,2007,7,0,0,False,LMIC (approx.),pre
+Tanzania,2008,11,0,0,False,LMIC (approx.),pre
+Tanzania,2009,229,0,0,False,LMIC (approx.),pre
+Tanzania,2011,3,0,0,False,LMIC (approx.),pre
+Tanzania,2012,5,0,0,False,LMIC (approx.),pre
+Tanzania,2013,19,0,0,False,LMIC (approx.),pre
+Tanzania,2014,19,0,0,False,LMIC (approx.),pre
+Tanzania,2015,95,0,0,False,LMIC (approx.),pre
+Tanzania,2016,3,0,0,False,LMIC (approx.),pre
+Tanzania,2017,30,0,0,False,LMIC (approx.),pre
+Tanzania,2018,65,0,0,False,LMIC (approx.),pre
+Tanzania,2019,22,0,0,False,LMIC (approx.),pre
+Tanzania,2020,140,0,0,False,LMIC (approx.),pre
+Tanzania,2021,537,0,0,False,LMIC (approx.),pre
+Tanzania,2022,45,0,0,False,LMIC (approx.),pre
+Tanzania,2023,23,0,0,False,LMIC (approx.),post
+Tanzania,2026,1,0,0,False,LMIC (approx.),post
+Tanzania,,536,0,0,False,LMIC (approx.),missing
+Thailand,1980,4,0,0,False,LMIC (approx.),pre
+Thailand,1984,1,0,0,False,LMIC (approx.),pre
+Thailand,1985,1,0,0,False,LMIC (approx.),pre
+Thailand,2007,2,0,0,False,LMIC (approx.),pre
+Thailand,2008,18,0,0,False,LMIC (approx.),pre
+Thailand,2009,29,0,0,False,LMIC (approx.),pre
+Thailand,2010,40,0,0,False,LMIC (approx.),pre
+Thailand,2011,58,0,0,False,LMIC (approx.),pre
+Thailand,2012,4,0,0,False,LMIC (approx.),pre
+Thailand,2013,7,2,2,False,LMIC (approx.),pre
+Thailand,2014,77,23,22,False,LMIC (approx.),pre
+Thailand,2015,254,16,14,False,LMIC (approx.),pre
+Thailand,2016,189,37,24,False,LMIC (approx.),pre
+Thailand,2017,367,27,22,False,LMIC (approx.),pre
+Thailand,2018,663,1,1,False,LMIC (approx.),pre
+Thailand,2019,715,1,1,False,LMIC (approx.),pre
+Thailand,2020,193,1,1,False,LMIC (approx.),pre
+Thailand,2021,345,0,0,False,LMIC (approx.),pre
+Thailand,2022,194,0,0,False,LMIC (approx.),pre
+Thailand,2023,103,0,0,False,LMIC (approx.),post
+Thailand,2024,42,0,0,False,LMIC (approx.),post
+Thailand,2025,13,0,0,False,LMIC (approx.),post
+Thailand,,81,0,0,False,LMIC (approx.),missing
+Togo,2016,1,0,0,False,LMIC (approx.),pre
+Togo,2022,154,0,0,False,LMIC (approx.),pre
+Tonga,1982,2,0,0,False,LMIC (approx.),pre
+Tonga,,1,0,0,False,LMIC (approx.),missing
+Tunisia,2015,4,0,0,False,LMIC (approx.),pre
+Tunisia,2016,13,0,0,False,LMIC (approx.),pre
+Tunisia,2018,2,2,2,False,LMIC (approx.),pre
+Tunisia,2019,3,1,1,False,LMIC (approx.),pre
+Tunisia,2021,48,0,0,False,LMIC (approx.),pre
+Tunisia,2022,63,0,0,False,LMIC (approx.),pre
+Tunisia,2023,36,0,0,False,LMIC (approx.),post
+Tunisia,2024,36,0,0,False,LMIC (approx.),post
+Tunisia,2025,3,0,0,False,LMIC (approx.),post
+Turkey,1991,1,0,0,False,LMIC (approx.),pre
+Turkey,2000,1,0,0,False,LMIC (approx.),pre
+Turkey,2004,1,0,0,False,LMIC (approx.),pre
+Turkey,2012,2,0,0,False,LMIC (approx.),pre
+Turkey,2014,18,0,0,False,LMIC (approx.),pre
+Turkey,2015,57,0,0,False,LMIC (approx.),pre
+Turkey,2016,30,0,0,False,LMIC (approx.),pre
+Turkey,2017,8,0,0,False,LMIC (approx.),pre
+Turkey,2018,13,0,0,False,LMIC (approx.),pre
+Turkey,2019,81,0,0,False,LMIC (approx.),pre
+Turkey,2020,62,0,0,False,LMIC (approx.),pre
+Turkey,2021,17,0,0,False,LMIC (approx.),pre
+Turkey,2022,146,0,0,False,LMIC (approx.),pre
+Turkey,2023,23,0,0,False,LMIC (approx.),post
+Turkey,2024,3,0,0,False,LMIC (approx.),post
+Turkey,2025,1,0,0,False,LMIC (approx.),post
+Turkey,,1,0,0,False,LMIC (approx.),missing
+UAE,,27,0,0,False,LMIC (approx.),missing
+USA,1900,1,0,0,False,HIC,pre
+USA,1905,50,0,0,False,HIC,pre
+USA,1922,4,0,0,False,HIC,pre
+USA,1930,1,0,0,False,HIC,pre
+USA,1944,6,0,0,False,HIC,pre
+USA,1946,2,0,0,False,HIC,pre
+USA,1947,15,0,0,False,HIC,pre
+USA,1949,1,0,0,False,HIC,pre
+USA,1950,1,0,0,False,HIC,pre
+USA,1952,1,0,0,False,HIC,pre
+USA,1953,2,0,0,False,HIC,pre
+USA,1954,2,0,0,False,HIC,pre
+USA,1955,4,0,0,False,HIC,pre
+USA,1956,4,0,0,False,HIC,pre
+USA,1958,2,0,0,False,HIC,pre
+USA,1961,1,0,0,False,HIC,pre
+USA,1963,1,0,0,False,HIC,pre
+USA,1965,8,0,0,False,HIC,pre
+USA,1966,1,0,0,False,HIC,pre
+USA,1967,1,0,0,False,HIC,pre
+USA,1968,2,0,0,False,HIC,pre
+USA,1970,22,0,0,False,HIC,pre
+USA,1971,11,0,0,False,HIC,pre
+USA,1972,16,0,0,False,HIC,pre
+USA,1973,7,0,0,False,HIC,pre
+USA,1974,4,0,0,False,HIC,pre
+USA,1975,96,0,0,False,HIC,pre
+USA,1976,41,0,0,False,HIC,pre
+USA,1977,20,0,0,False,HIC,pre
+USA,1978,46,0,0,False,HIC,pre
+USA,1979,109,0,0,False,HIC,pre
+USA,1980,124,0,0,False,HIC,pre
+USA,1981,108,0,0,False,HIC,pre
+USA,1982,441,0,0,False,HIC,pre
+USA,1983,157,0,0,False,HIC,pre
+USA,1984,86,0,0,False,HIC,pre
+USA,1985,363,0,0,False,HIC,pre
+USA,1986,151,0,0,False,HIC,pre
+USA,1987,190,0,0,False,HIC,pre
+USA,1988,222,0,0,False,HIC,pre
+USA,1989,66,0,0,False,HIC,pre
+USA,1990,244,0,0,False,HIC,pre
+USA,1991,120,0,0,False,HIC,pre
+USA,1992,154,0,0,False,HIC,pre
+USA,1993,242,0,0,False,HIC,pre
+USA,1994,107,0,0,False,HIC,pre
+USA,1995,239,0,0,False,HIC,pre
+USA,1996,209,0,0,False,HIC,pre
+USA,1997,150,0,0,False,HIC,pre
+USA,1998,285,0,0,False,HIC,pre
+USA,1999,426,0,0,False,HIC,pre
+USA,2000,981,0,0,False,HIC,pre
+USA,2001,411,0,0,False,HIC,pre
+USA,2002,610,0,0,False,HIC,pre
+USA,2003,428,0,0,False,HIC,pre
+USA,2004,183,0,0,False,HIC,pre
+USA,2005,339,0,0,False,HIC,pre
+USA,2006,844,0,0,False,HIC,pre
+USA,2007,743,0,0,False,HIC,pre
+USA,2008,959,0,0,False,HIC,pre
+USA,2009,1923,0,0,False,HIC,pre
+USA,2010,2536,0,0,False,HIC,pre
+USA,2011,1122,35,35,False,HIC,pre
+USA,2012,4344,45,45,False,HIC,pre
+USA,2013,2293,20,17,False,HIC,pre
+USA,2014,3699,124,124,False,HIC,pre
+USA,2015,5337,68,68,False,HIC,pre
+USA,2016,7104,111,111,False,HIC,pre
+USA,2017,10142,785,785,False,HIC,pre
+USA,2018,15219,717,717,False,HIC,pre
+USA,2019,19213,1866,1866,False,HIC,pre
+USA,2020,13825,1565,1565,False,HIC,pre
+USA,2021,15988,1,1,False,HIC,pre
+USA,2022,16182,156,156,False,HIC,pre
+USA,2023,15185,482,482,False,HIC,post
+USA,2024,13293,38,38,False,HIC,post
+USA,2025,19907,0,0,False,HIC,post
+USA,2026,17924,0,0,False,HIC,post
+USA,,10478,18,18,False,HIC,missing
+USSR,1949,4,0,0,False,LMIC (approx.),pre
+USSR,1956,1,0,0,False,LMIC (approx.),pre
+USSR,1957,6,0,0,False,LMIC (approx.),pre
+USSR,1958,2,0,0,False,LMIC (approx.),pre
+USSR,1959,30,0,0,False,LMIC (approx.),pre
+Uganda,2013,2,0,0,False,LMIC (approx.),pre
+Uganda,2014,3,0,0,False,LMIC (approx.),pre
+Uganda,2015,21,0,0,False,LMIC (approx.),pre
+Uganda,2016,25,0,0,False,LMIC (approx.),pre
+Uganda,2017,16,0,0,False,LMIC (approx.),pre
+Uganda,2018,205,0,0,False,LMIC (approx.),pre
+Uganda,2019,60,0,0,False,LMIC (approx.),pre
+Uganda,2020,88,0,0,False,LMIC (approx.),pre
+Uganda,2021,58,0,0,False,LMIC (approx.),pre
+Uganda,2022,67,0,0,False,LMIC (approx.),pre
+Uganda,2023,52,0,0,False,LMIC (approx.),post
+Uganda,2024,148,0,0,False,LMIC (approx.),post
+Uganda,2025,66,0,0,False,LMIC (approx.),post
+Uganda,,66,0,0,False,LMIC (approx.),missing
+Ukraine,2015,3,0,0,False,LMIC (approx.),pre
+Ukraine,2016,17,0,0,False,LMIC (approx.),pre
+Ukraine,2018,4,0,0,False,LMIC (approx.),pre
+Ukraine,2019,10,0,0,False,LMIC (approx.),pre
+Ukraine,2020,2,0,0,False,LMIC (approx.),pre
+Ukraine,2022,13,0,0,False,LMIC (approx.),pre
+Ukraine,2023,22,0,0,False,LMIC (approx.),post
+United Arab Emirates,2005,2,0,0,False,HIC,pre
+United Arab Emirates,2009,1,1,1,False,HIC,pre
+United Arab Emirates,2012,1,0,0,False,HIC,pre
+United Arab Emirates,2018,15,0,0,False,HIC,pre
+United Arab Emirates,2019,103,0,0,False,HIC,pre
+United Arab Emirates,2020,20,0,0,False,HIC,pre
+United Arab Emirates,2021,24,0,0,False,HIC,pre
+United Arab Emirates,2022,31,0,0,False,HIC,pre
+United Arab Emirates,2023,109,0,0,False,HIC,post
+United Arab Emirates,2024,22,0,0,False,HIC,post
+United Arab Emirates,2025,99,0,0,False,HIC,post
+United Arab Emirates,,34,0,0,False,HIC,missing
+United Kingdom,1900,4,0,0,False,HIC,pre
+United Kingdom,1905,4,0,0,False,HIC,pre
+United Kingdom,1934,2,0,0,False,HIC,pre
+United Kingdom,1935,1,0,0,False,HIC,pre
+United Kingdom,1942,1,0,0,False,HIC,pre
+United Kingdom,1946,10,0,0,False,HIC,pre
+United Kingdom,1947,2,0,0,False,HIC,pre
+United Kingdom,1948,1,0,0,False,HIC,pre
+United Kingdom,1949,3,0,0,False,HIC,pre
+United Kingdom,1950,2,0,0,False,HIC,pre
+United Kingdom,1951,2,0,0,False,HIC,pre
+United Kingdom,1952,5,0,0,False,HIC,pre
+United Kingdom,1954,1,0,0,False,HIC,pre
+United Kingdom,1955,1,0,0,False,HIC,pre
+United Kingdom,1958,1,0,0,False,HIC,pre
+United Kingdom,1967,3,0,0,False,HIC,pre
+United Kingdom,1969,7,0,0,False,HIC,pre
+United Kingdom,1974,1,0,0,False,HIC,pre
+United Kingdom,1975,1,0,0,False,HIC,pre
+United Kingdom,1976,10,0,0,False,HIC,pre
+United Kingdom,1978,1,0,0,False,HIC,pre
+United Kingdom,1979,2,0,0,False,HIC,pre
+United Kingdom,1985,1,0,0,False,HIC,pre
+United Kingdom,1986,1,0,0,False,HIC,pre
+United Kingdom,1990,2,0,0,False,HIC,pre
+United Kingdom,1991,4,0,0,False,HIC,pre
+United Kingdom,1992,1,0,0,False,HIC,pre
+United Kingdom,1994,28,0,0,False,HIC,pre
+United Kingdom,1995,10,0,0,False,HIC,pre
+United Kingdom,1996,5,0,0,False,HIC,pre
+United Kingdom,1997,14,0,0,False,HIC,pre
+United Kingdom,1999,4,0,0,False,HIC,pre
+United Kingdom,2000,1,0,0,False,HIC,pre
+United Kingdom,2001,2,0,0,False,HIC,pre
+United Kingdom,2002,65,0,0,False,HIC,pre
+United Kingdom,2003,50,0,0,False,HIC,pre
+United Kingdom,2004,36,0,0,False,HIC,pre
+United Kingdom,2005,96,0,0,False,HIC,pre
+United Kingdom,2006,107,0,0,False,HIC,pre
+United Kingdom,2007,89,0,0,False,HIC,pre
+United Kingdom,2008,213,0,0,False,HIC,pre
+United Kingdom,2009,280,0,0,False,HIC,pre
+United Kingdom,2010,455,0,0,False,HIC,pre
+United Kingdom,2011,454,0,0,False,HIC,pre
+United Kingdom,2012,591,0,0,False,HIC,pre
+United Kingdom,2013,1592,0,0,False,HIC,pre
+United Kingdom,2014,2777,0,0,False,HIC,pre
+United Kingdom,2015,4812,0,0,False,HIC,pre
+United Kingdom,2016,4460,0,0,False,HIC,pre
+United Kingdom,2017,5429,0,0,False,HIC,pre
+United Kingdom,2018,6377,0,0,False,HIC,pre
+United Kingdom,2019,5858,0,0,False,HIC,pre
+United Kingdom,2020,4699,0,0,False,HIC,pre
+United Kingdom,2021,3496,0,0,False,HIC,pre
+United Kingdom,2022,7069,0,0,False,HIC,pre
+United Kingdom,2023,9285,0,0,False,HIC,post
+United Kingdom,2024,9286,0,0,False,HIC,post
+United Kingdom,2025,7649,0,0,False,HIC,post
+United Kingdom,2026,6560,0,0,False,HIC,post
+United Kingdom,,2914,0,0,False,HIC,missing
+Uruguay,2000,1,0,0,False,HIC,pre
+Uruguay,2001,1,0,0,False,HIC,pre
+Uruguay,2002,1,0,0,False,HIC,pre
+Uruguay,2003,6,0,0,False,HIC,pre
+Uruguay,2004,5,0,0,False,HIC,pre
+Uruguay,2005,4,0,0,False,HIC,pre
+Uruguay,2006,1,0,0,False,HIC,pre
+Uruguay,2007,2,0,0,False,HIC,pre
+Uruguay,2009,2,0,0,False,HIC,pre
+Uruguay,2010,7,0,0,False,HIC,pre
+Uruguay,2011,3,0,0,False,HIC,pre
+Uruguay,2016,1,0,0,False,HIC,pre
+Uruguay,2017,1,0,0,False,HIC,pre
+Uruguay,2018,6,0,0,False,HIC,pre
+Uruguay,2019,22,0,0,False,HIC,pre
+Uruguay,2020,9,0,0,False,HIC,pre
+Uruguay,2022,8,0,0,False,HIC,pre
+Uruguay,2023,2,0,0,False,HIC,post
+Uzbekistan,2005,1,0,0,False,LMIC (approx.),pre
+Uzbekistan,2007,3,0,0,False,LMIC (approx.),pre
+Venezuela,1990,3,0,0,False,LMIC (approx.),pre
+Venezuela,1997,3,0,0,False,LMIC (approx.),pre
+Venezuela,1998,6,0,0,False,LMIC (approx.),pre
+Venezuela,1999,6,0,0,False,LMIC (approx.),pre
+Venezuela,2000,28,0,0,False,LMIC (approx.),pre
+Venezuela,2010,1,0,0,False,LMIC (approx.),pre
+Venezuela,2014,3,0,0,False,LMIC (approx.),pre
+Venezuela,2015,1,0,0,False,LMIC (approx.),pre
+Viet Nam,1956,1,0,0,False,LMIC (approx.),pre
+Viet Nam,1995,1,0,0,False,LMIC (approx.),pre
+Viet Nam,1996,1,0,0,False,LMIC (approx.),pre
+Viet Nam,2000,3,0,0,False,LMIC (approx.),pre
+Viet Nam,2001,2,0,0,False,LMIC (approx.),pre
+Viet Nam,2002,6,0,0,False,LMIC (approx.),pre
+Viet Nam,2003,6,0,0,False,LMIC (approx.),pre
+Viet Nam,2006,2,0,0,False,LMIC (approx.),pre
+Viet Nam,2008,2,0,0,False,LMIC (approx.),pre
+Viet Nam,2010,3,0,0,False,LMIC (approx.),pre
+Viet Nam,2011,4,0,0,False,LMIC (approx.),pre
+Viet Nam,2012,76,0,0,False,LMIC (approx.),pre
+Viet Nam,2013,101,0,0,False,LMIC (approx.),pre
+Viet Nam,2014,60,0,0,False,LMIC (approx.),pre
+Viet Nam,2015,80,0,0,False,LMIC (approx.),pre
+Viet Nam,2016,51,0,0,False,LMIC (approx.),pre
+Viet Nam,2017,83,0,0,False,LMIC (approx.),pre
+Viet Nam,2018,112,0,0,False,LMIC (approx.),pre
+Viet Nam,2019,75,0,0,False,LMIC (approx.),pre
+Viet Nam,2020,26,0,0,False,LMIC (approx.),pre
+Viet Nam,2021,9,0,0,False,LMIC (approx.),pre
+Viet Nam,2023,45,0,0,False,LMIC (approx.),post
+Viet Nam,2024,146,0,0,False,LMIC (approx.),post
+Viet Nam,2025,9,0,0,False,LMIC (approx.),post
+Viet Nam,,157,0,0,False,LMIC (approx.),missing
+West Bank,2020,17,0,0,False,LMIC (approx.),pre
+Zaire,,1,0,0,False,LMIC (approx.),missing
+Zambia,2016,18,0,0,False,LMIC (approx.),pre
+Zambia,2020,50,0,0,False,LMIC (approx.),pre
+Zambia,2021,92,0,0,False,LMIC (approx.),pre
+Zambia,2022,60,36,36,False,LMIC (approx.),pre
+Zambia,2023,5,0,0,False,LMIC (approx.),post
+Zambia,2024,2,0,0,False,LMIC (approx.),post
+Zambia,2025,11,0,0,False,LMIC (approx.),post
+Zimbabwe,2012,9,0,0,False,LMIC (approx.),pre
+Zimbabwe,2014,6,0,0,False,LMIC (approx.),pre
+Zimbabwe,2020,5,0,0,False,LMIC (approx.),pre
+Zimbabwe,2021,12,0,0,False,LMIC (approx.),pre
+Zimbabwe,2022,67,0,0,False,LMIC (approx.),pre
+Zimbabwe,2023,8,0,0,False,LMIC (approx.),post
+not determined,,28,0,0,False,LMIC (approx.),missing

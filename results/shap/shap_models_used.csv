@@ -1,0 +1,6 @@
+antibiotic,explained_model,tier,oof_pr_auc_lightgbm,oof_pr_auc_xgboost,overall_top_tree_model
+ciprofloxacin,xgboost,tier2,0.9608,0.9634,random_forest
+ceftriaxone,xgboost,tier2,0.967,0.9693,xgboost
+gentamicin,xgboost,tier2,0.9482,0.952,random_forest
+trimethoprim-sulfamethoxazole,xgboost,tier2,0.9556,0.9565,xgboost
+ampicillin,xgboost,tier2,0.9848,0.9855,xgboost
